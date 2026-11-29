@@ -44,8 +44,8 @@
     },
     {
       "path": "evidence/correction-sources.json",
-      "bytes": 6880,
-      "sha256": "9769314997f684055d7e223d20659769d7f85c88b25453136053a4a60ac0a76a"
+      "bytes": 30284,
+      "sha256": "90fafc04b4b2cf57942e2cde39b81c6b48e5cbff689a8ec07df785c6ffae80f8"
     },
     {
       "path": "evidence/cross-run-request-comparison.json",
@@ -149,13 +149,13 @@
     },
     {
       "path": "research/2026-report.md",
-      "bytes": 16028,
-      "sha256": "f26a171e6412710d8155e7f7b7c9ffd4530748140131868de6fa899c9ed4a12a"
+      "bytes": 16190,
+      "sha256": "d13689d108cc3f27e20cf7f600b619392d80d50f4fd7f467a5f62d2442de5e79"
     },
     {
       "path": "research/client-state-and-recovery.md",
-      "bytes": 6301,
-      "sha256": "6d7a5513db9799d08c071e515e99136a59049faf153f08db618c91855cf1ecfc"
+      "bytes": 6432,
+      "sha256": "1c13f7888a882b5521ab60dcd370600f6339841e2bdd099dbe5437fc18bf60be"
     },
     {
       "path": "research/community-evidence.md",
@@ -169,18 +169,18 @@
     },
     {
       "path": "research/expanded-findings.md",
-      "bytes": 32739,
-      "sha256": "19610c854d7bd85eae9ac199972ac32baa1614a3c827e4993b9400cea050c2c9"
+      "bytes": 36711,
+      "sha256": "5ab074f4fdd8fec0e22c63bfca156fb362188b831ca976616c4bf20e83172da6"
     },
     {
       "path": "research/formatting-and-reproducibility.md",
-      "bytes": 4841,
-      "sha256": "81f56ee4b2271986bf91fe38dc4fd46a5d89b35f59aa773aa59ba47c97493aac"
+      "bytes": 5848,
+      "sha256": "b472e63b05bcea099e378eb9c2b3b6275c43b175aec852dad760dd639e7e3b69"
     },
     {
       "path": "research/integration-case-studies.md",
-      "bytes": 6461,
-      "sha256": "06d0dba3dd4446b10daab50b56993c84ff18727ab4be07c5b2dc3d5982962228"
+      "bytes": 6564,
+      "sha256": "6a1d498689692dd1b88e48051174eda36c82b6636e4cfa8bfcd8bfefe122b046"
     },
     {
       "path": "research/measurement-protocol.md",
@@ -194,8 +194,8 @@
     },
     {
       "path": "research/publication-corrections.md",
-      "bytes": 3936,
-      "sha256": "a7415241ca50b105f7a84b453ba306ce80c067c17e3e0b72435dc71f952854ec"
+      "bytes": 8989,
+      "sha256": "147fe38d0c7776cc552022f09400526d360f97aeca1d835e5d7dce23a74221fc"
     },
     {
       "path": "research/reliability-case-studies.md",
@@ -239,8 +239,8 @@
     },
     {
       "path": "VALIDATION.md",
-      "bytes": 6390,
-      "sha256": "5772392469ce5e32b5d791d627946a2783b122eb7eef4890d10ba7f5f21da252"
+      "bytes": 6918,
+      "sha256": "408ffecec0b6531d19951a089019309d98fdb6e74610131703da3c04718c9956"
     }
   ]
 }

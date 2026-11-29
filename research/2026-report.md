@@ -74,7 +74,7 @@ The PDF-specific configuration is not a general recommendation for chat, vision,
 
 ## Vision and parent/child reading
 
-The native-vision work separated conversion integrity, preprocessing, direct API function, and full CLI behavior. The archived checks compared source/destination values and preprocessing outputs, followed by limited image trials. A finite value comparison does not establish correctness on arbitrary images. The direct checks did not by themselves complete the parent/child workflow. [S04]
+The native-vision work separated conversion integrity, preprocessing, direct API function, and full CLI behavior. Qwen's projector-value comparison and DeepSeek's zero-copy references to visual tensors were separate records; the latter was not a full visual-tensor value comparison. The retained report describes the same two still PNGs on both models in the completed direct trials. An initial monitored Qwen attempt made no image request. These checks do not establish correctness on arbitrary images or complete the parent/child CLI workflow. [S04]
 
 The later C-series investigated that workflow. The child was intended to receive the original question and source image, without the parent's generated answer or the hidden expected answer. This prevents an apparent agreement from being merely answer copying. Communication capture, completion markers, content grading, and resource release were treated as separate evidence.
 

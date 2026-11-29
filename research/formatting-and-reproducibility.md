@@ -2,7 +2,11 @@
 
 The archived child (reviewer) produced valid, multiline JSON without an explicit line-break instruction. A parent (coordinator) failure used one line and omitted its final brace. Both prompts contained the same single-line JSON example. This observation was missing from the earlier publication.
 
-The full system messages differed, so this is not a controlled test of parent versus child roles. Two saved child records have identical request bodies and assembled answer bytes; this establishes repeated byte equality, not statistical independence. A successful parent answer was also single-line. Layout alone therefore does not separate success from failure.
+The full system messages differed, so this is not a controlled test of parent versus child roles. The repeated child records inspected in runs 039 and 046 have identical request bodies and assembled answer bytes; this establishes repeated byte equality, not statistical independence.
+
+In a separate October 30 comparison of an early natural success and a later natural failure (A13), the child request and answer were also byte-identical. In that comparison, the CLI versions differed in seven changed Python files and one added file; the parent's tool return, generated history and final input length differed. This version comparison concerns the October 30 pair, not runs 039 and 046.
+
+Layout alone does not separate success from failure: in A2, the four valid parent answers in the B and P arms were also single-line.
 
 ## The formatting counterexample
 
@@ -23,7 +27,7 @@ During this publication review, a separate reviewer reconstructed the retained A
 
 The original natural failure had 12,134 cached prompt tokens. A later replay of its body failed with zero observed prefix reuse and succeeded on the following request with reuse. The original API cache field and the diagnostic native counter are different observations. The evidence does not support a cold-only failure.
 
-The vocabulary contained a token for `}}}`, but no exact token for the tested quote-plus-three-braces or LF-plus-brace strings. This lookup does not reveal the model's chosen segmentation, token scores or reason for ending. Similarly, a local history-window check did not support the proposed direct penalty on a single closing-brace token; the installed binary and other possible effects remain unverified.
+The vocabulary contained a token for `}}}`, but no exact token for the tested quote-plus-three-braces or LF-plus-brace strings. This lookup does not reveal the model's chosen segmentation, token scores or reason for ending. In failing replay request 01, the inspected 64-token history window lacked the single-brace token; each of passing requests 02–04 contained it in the generated window before EOS. The API supplied the window-size default. The local check therefore rejected the proposed direct penalty on that token at that point in request 01; correspondence with the installed binary and indirect effects remain unverified.
 
 ## Correcting the denominator
 
@@ -37,6 +41,8 @@ All sixteen A3 responses parsed as JSON. The original pair table remains in [mea
 An older internal account selected A2 P1/P2 and the four A3 P zero-reuse responses, calling all six cold. That was incorrect: five had zero observed reuse and one had positive reuse. Across **all ten** A2/A3 P responses, seven share the selected content hash: five zero-reuse and two positive-reuse. The selected six and the matching seven are different sets.
 
 Here, zero reuse means the recorded prefix counter was zero. It does not certify cold disk, driver, image or optional-slot caches. These fixed-order observations do not estimate failure probability or establish a causal cache effect.
+
+Separately, the earlier A diagnostic's saved launch arguments contained no added conversation disk/RAM cache flags or slot-save path. The source note specified keeping and checking that same condition for A2. This earlier observation and later requirement do not establish a completed argument check for every A2/A3 run.
 
 ## How to use this result
 

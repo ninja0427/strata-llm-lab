@@ -19,3 +19,44 @@ The [correction source catalog](../evidence/correction-sources.json) identifies 
 The earlier review used five perspectives and selected-source reading. The archive has not been exhaustively read, and omissions may remain. Inventories, hash matching and structure checks are not substitutes for full source reading; an earlier publication-completion statement must not be read as proof of exhaustive coverage or absence of omissions.
 
 Earlier independent reviews missed these issues. Their approvals remain records of the checks performed at that time, not guarantees that every claim or omission had been found. The [coverage account](evidence-and-coverage.md) and [validation record](../VALIDATION.md) retain the distinction between source reading, publication checks and historical experiments. The previously published memory, PDF, vision and performance findings remain in this collection.
+
+## Further source-correspondence corrections
+
+A later review of the remaining register entries found incorrect subjects, merged run/version boundaries, overstatements and missing conditions. The revisions below were checked against selected lines of retained originals or hash-identified archive extractions. C IDs refer to the [correction source catalog](../evidence/correction-sources.json), which includes the reviewed line ranges. This is source correspondence checking, not exhaustive archive reading or new inference testing.
+
+| Finding | Correction | Sources |
+|---|---|---|
+| A08 | Limit the missing single-brace token to failing request 01; distinguish passing windows and the API-filled default. | C20 |
+| A12 | Scope the saved optional-cache and slot-path arguments to the earlier A diagnostic; the same condition for A2 was a requirement, not proof of a completed check of all A2/A3 runs. | C21 |
+| A13 | Add the changed CLI versions to the October 30 parent-input comparison. On the formatting page, distinguish that pair from the repeated child records in runs 039 and 046. | C22, C64 |
+| Formatting page | Attribute the single-line successful parent answers to A2 (four valid answers in the B and P arms) instead of leaving them unattributed. | C17 |
+| A14 | Name the proposal's excluded service loop, live transport, socket and loading paths; remove an unsupported later-evidence attribution. | C23 |
+| BC07 | Record review 041's post-apply pass, retained false-positive receipt and unexercised fallback. | C24 |
+| BC08 | Preserve four named live attempts and the conflicting letter's count of five. The existence of a fifth live attempt remains unresolved. | C25, C27, C28, C62, C63 |
+| BC09 | A later monitor gap followed the exception path; their causal relationship was unresolved. | C25 |
+| BC21 | The rejected object was live approval text 076, not a preparation receipt. No receipt was created before reissued approval 079. | C26, C27 |
+| BC22 | Treat a self-held lock as a hypothesis for the separate C4 live failure, not its established cause. | C28 |
+| BC29 | Attribute zero forbidden operations to the passing rerun; retain the first attempt's guard rejections. | C29 |
+| S04 | The controller saved no traceback; the later call-site diagnosis was code inspection. | C30 |
+| S05 | Describe the fixed version order and identical conditions rather than an unexplained order-effect claim. | C31 |
+| S10 | Keep input binding in the proposed design and state that same-task resume was not integrated. | C32, C33 |
+| S14 | Separate run 170's sample gaps, diagnostic 186's inferred timing and rehearsal 175's disk reads. | C34, C35 |
+| S15 | A late save did not extend the deadline; bounded rereading was a separate unimplemented proposal. | C36, C37 |
+| S19 | Use the delivery receipt boundary, distinguish claim revisions and retain the fake-inbox test. | C38–C40 |
+| S25 | Distinguish the writer's completion counter from the audit and retain the audit's exclusions. | C41, C42 |
+| S28 | State that run 170's exit record was not created, rather than suggesting a missing retained receipt. | C43 |
+| O05 | Name the lead's rejected workaround and the later observed cycle entries; remove an unsupported acceptance attribution. | C44 |
+| O06 | Range-bearing tags did not match at all; the parser did not merely ignore their range. | C45 |
+| O07 | Separate the documented unknown-outcome rule from the successful saved-run test. | C46 |
+| O08 | Name the skipped map schemas and later archive packet instead of a manifest shape. | C47, C48 |
+| O09 | Report the historical note's own inconsistent warning rather than claim a verified persona failure. | C49 |
+| O10 | Distinguish unimplemented readers/judges from an unconnected event adapter. | C51, C52 |
+| O16 | Scope the matrix to plan v2 and the model-slot cap to the user branch; distinguish logical jobs and generation capacity. | C53–C55 |
+| O18 | Separate the earlier voice note's unspecified agreement measure from Strata's local worker source. | C49, C50 |
+| O19 | Retain the UI-only notification policy's lack of external I/O and real-event connection. | C51, C52 |
+| O20 | Describe agent roles on the Strata machine rather than infer separation between machines. | C56, C57 |
+| O22 | The v1–v4 labels were revisions of one task's plan, not model versions; retain the scoped missing-log result. | C58, C59 |
+| O24 | Remove the unsupported description of the weights as private; distinguish fingerprints, full hashes and output equivalence. | C60 |
+| O25 | Use still PNGs and distinguish Qwen value comparison from DeepSeek zero-copy tensor references. | C61 |
+
+The same corrections were carried into the formatting, client-state, integration and main-report pages where applicable. The coverage table's C-series reading acceptance refers to a different case from BC07 and is retained. Previously published measurements and executable examples are unchanged. Source checks still do not establish absence of omissions, present-release compatibility or upstream adoption.

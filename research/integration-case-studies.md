@@ -14,7 +14,7 @@ The CPU rehearsal used generated fixture answers. It was not evidence that the m
 
 ## When monitoring and setup fail at different boundaries
 
-One setup run recorded a process disappearing while the guard queried CPU time. In another setup, the revised guard recorded an exit during sampling and continued, while the controller separately stopped with `NoSuchProcess`, no deep stack and a null guard-error field. A separate observation error and a successful snapshot-publish retry did not identify that controller call site.
+One setup run recorded a process disappearing while the guard queried CPU time. In run 170, the revised guard logged an exit during sampling and continued. The controller separately stopped with `NoSuchProcess`; the guard-error field was null. The controller saved the exception type, message and phase only, without a traceback. Later code inspection identified two candidate call sites but did not establish which one failed. A snapshot-publish retry did not identify that call site.
 
 A short-lived process test found 28 failures in 30 trials for the older version and none in 30 for the revision. The revision still recorded 46 handled capture errors, so zero failed trials did not mean zero capture errors. Versions ran in fixed order on lightweight CPU fixtures. This difference does not identify the original failure line or validate heavy native shutdown.
 

@@ -167,6 +167,9 @@
       "findings": [
         "A09"
       ],
+      "publication_corrections": [
+        "Formatting page: four valid single-line parent answers in A2's B and P arms."
+      ],
       "title": "All-arm A2 result summary",
       "original_sha256": "476a78b394d377db48b2c67188bbcc44943255622e2fbe20fecd26112cab22fd",
       "original_bytes": 53772,
@@ -191,6 +194,785 @@
       "original_sha256": "b7bf78b5ae76388323cb93354a6e7f95d0fb26935ce0937dd0ee40d5d1d3cb98",
       "original_bytes": 14603,
       "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C20",
+      "findings": [
+        "A08"
+      ],
+      "title": "Penalty-window diagnostic scope",
+      "original_sha256": "ddb2a231bb462de1c541c9e7d224bfeb2bde78db5f1cfa89da2b1001ee04ead0",
+      "original_bytes": 10645,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          24,
+          39
+        ]
+      ]
+    },
+    {
+      "id": "C21",
+      "findings": [
+        "A12"
+      ],
+      "title": "Recorded launch flags and cache limits",
+      "original_sha256": "94966856cbb9f8f96a614854e7aaad92f8cbd050a75de07b69ba53a022777b0c",
+      "original_bytes": 9376,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          11,
+          17
+        ]
+      ]
+    },
+    {
+      "id": "C22",
+      "findings": [
+        "A13"
+      ],
+      "title": "Version differences in source-only child comparison",
+      "original_sha256": "b941c652663272c4b15c6d82f47dd9027ebe1f69a275d4992139ef97bf727096",
+      "original_bytes": 6180,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          8,
+          28
+        ]
+      ]
+    },
+    {
+      "id": "C23",
+      "findings": [
+        "A14"
+      ],
+      "title": "CPU extraction proposal boundary",
+      "original_sha256": "86ce97b70baddbb895857b752b4b35fdd44a60f7f7df583a3d94697c5159c080",
+      "original_bytes": 7094,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          32,
+          51
+        ]
+      ],
+      "original_catalog_id": "X055"
+    },
+    {
+      "id": "C24",
+      "findings": [
+        "BC07"
+      ],
+      "title": "Post-apply acceptance and retained false-positive receipt",
+      "original_sha256": "7774aa3c8b9e783563bbf8f0eaa6d9b05d385b096279f4d2366232424ca30245",
+      "original_bytes": 6794,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          9,
+          19
+        ]
+      ]
+    },
+    {
+      "id": "C25",
+      "findings": [
+        "BC09"
+      ],
+      "title": "C5 source identity and later monitor gap",
+      "original_sha256": "a6eca3ec77df853f1e7172aea973a8141b23121395bcc0a94e53e6792dfd4230",
+      "original_bytes": 5384,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          10,
+          19
+        ]
+      ]
+    },
+    {
+      "id": "C26",
+      "findings": [
+        "BC21"
+      ],
+      "title": "Approval text rejected before creation of go receipt",
+      "original_sha256": "4bb8ef80461f4bab1e2797aff6dd70ad50a3aca5a200afbce4a4552bc0d97f10",
+      "original_bytes": 3605,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          10,
+          19
+        ]
+      ]
+    },
+    {
+      "id": "C27",
+      "findings": [
+        "BC21",
+        "BC08"
+      ],
+      "title": "C2 reissued approval and log-open failure",
+      "original_sha256": "f2d8fb39ac457fa60745211d271f32887a2ca142e41eef994cf044a783394519",
+      "original_bytes": 8923,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          13
+        ]
+      ]
+    },
+    {
+      "id": "C28",
+      "findings": [
+        "BC22",
+        "BC08"
+      ],
+      "title": "C4 live pre-send failure and untested lock hypothesis",
+      "original_sha256": "6bbcf5cb77ef93068827ce22031344b4cc5b08e90210b40c2f4eb464e743cf98",
+      "original_bytes": 20393,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          3,
+          24
+        ]
+      ]
+    },
+    {
+      "id": "C29",
+      "findings": [
+        "BC29"
+      ],
+      "title": "Broad regression first attempt and passing rerun",
+      "original_sha256": "228b17293442edef1253bd5f7cd82664c07e023208b02a9523c489b7bf67a26a",
+      "original_bytes": 3463,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          24
+        ]
+      ]
+    },
+    {
+      "id": "C30",
+      "findings": [
+        "S04"
+      ],
+      "title": "Controller exception persistence and candidate call sites",
+      "original_sha256": "9eb87704bc864419a06becdc13b27146fa427442cc155b4a3280535d532bea9b",
+      "original_bytes": 15955,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          14,
+          25
+        ]
+      ]
+    },
+    {
+      "id": "C31",
+      "findings": [
+        "S05"
+      ],
+      "title": "Fixed-order short-lived process comparison",
+      "original_sha256": "b01c5ab2a1703e0f7caad9c2daae063c7ac02ef05ce50d3a02abaee14f7fd256",
+      "original_bytes": 9836,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          23,
+          34
+        ]
+      ]
+    },
+    {
+      "id": "C32",
+      "findings": [
+        "S10"
+      ],
+      "title": "Proposed input bindings and accepted layout",
+      "original_sha256": "dbc861e122ebcda51dd78f7066b302288cf0cc03a7af1227b8cc25a875655940",
+      "original_bytes": 14891,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          7
+        ],
+        [
+          26,
+          39
+        ]
+      ]
+    },
+    {
+      "id": "C33",
+      "findings": [
+        "S10"
+      ],
+      "title": "Unintegrated same-task follow-up consumer",
+      "original_sha256": "a33d8217300268111e9a24838ac42dd4a03a0f34d04861195b0a3bc31c30881c",
+      "original_bytes": 7882,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          39,
+          46
+        ]
+      ]
+    },
+    {
+      "id": "C34",
+      "findings": [
+        "S14"
+      ],
+      "title": "Run 170 sample-gap observation",
+      "original_sha256": "0638cb0faa5c909b688de69e66db1122037ce321cdf76cee14962f8b747a61cb",
+      "original_bytes": 8968,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          51,
+          58
+        ]
+      ]
+    },
+    {
+      "id": "C35",
+      "findings": [
+        "S14"
+      ],
+      "title": "Later diagnostic timing and rehearsal correction",
+      "original_sha256": "8473b90941dca7c69b20acf365e626695e106880792373dea406bb77e4176b53",
+      "original_bytes": 5974,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          15,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "C36",
+      "findings": [
+        "S15"
+      ],
+      "title": "Late save time and stop budget",
+      "original_sha256": "122735317df83ce5b9e545f4b6580fbb7b757219cb4af89947ec63a84fae3e7b",
+      "original_bytes": 2412,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          10,
+          19
+        ]
+      ]
+    },
+    {
+      "id": "C37",
+      "findings": [
+        "S15"
+      ],
+      "title": "Unimplemented bounded-reader proposal",
+      "original_sha256": "af365249ef6270cabca525edd075e119f262ef5c7c60ed03044dfc158cc5591b",
+      "original_bytes": 7362,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          32,
+          41
+        ]
+      ]
+    },
+    {
+      "id": "C38",
+      "findings": [
+        "S19"
+      ],
+      "title": "Early delivery claim correction",
+      "original_sha256": "c28f45c5fc57aa31131b2a025fb52e7f2748ecdaac5860bf463d3bb1e2bea0fb",
+      "original_bytes": 1722,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          4,
+          13
+        ]
+      ]
+    },
+    {
+      "id": "C39",
+      "findings": [
+        "S19"
+      ],
+      "title": "Fake-inbox interruption test",
+      "original_sha256": "af5b7cca7ad51cf52b34e7ba76bf202359d8a4f126e715cbe1d07311154be9d9",
+      "original_bytes": 1435,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          3,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "C40",
+      "findings": [
+        "S19"
+      ],
+      "title": "Later flushed delivery claim",
+      "original_sha256": "858281ba01bdb75ac52738484eeb1b2e63522413802fbef80827b5f7c0768a02",
+      "original_bytes": 2633,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          12,
+          22
+        ]
+      ]
+    },
+    {
+      "id": "C41",
+      "findings": [
+        "S25"
+      ],
+      "title": "Writer-session counts and audit exclusions",
+      "original_sha256": "d106c1e0b3038f403af7c221889e8b50f636789892c2c285fed3257b24671b75",
+      "original_bytes": 102426,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1813,
+          1814
+        ],
+        [
+          1816,
+          1827
+        ],
+        [
+          1843,
+          1850
+        ],
+        [
+          2168,
+          2180
+        ]
+      ]
+    },
+    {
+      "id": "C42",
+      "findings": [
+        "S25"
+      ],
+      "title": "Reconstructed skill-body hash result",
+      "original_sha256": "45887abdc27bd91f306e7cbb51439bb6d1f08a669f3f26a7e080d10536dd1c8b",
+      "original_bytes": 2847,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          17,
+          25
+        ]
+      ]
+    },
+    {
+      "id": "C43",
+      "findings": [
+        "S28"
+      ],
+      "title": "Missing exit record in run 170",
+      "original_sha256": "cd73ce9e31cdc17dc2efb0e127953cf8a01eb367f2d9ec4cea39d382aca15e8e",
+      "original_bytes": 9970,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          19,
+          28
+        ]
+      ]
+    },
+    {
+      "id": "C44",
+      "findings": [
+        "O05"
+      ],
+      "title": "Historical ledger promise and rejected lead workaround",
+      "original_sha256": "f5c00b5934666d3150467c10391155f0935600ccd1d22bf805bea16c7f1bf305",
+      "original_bytes": 13054,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          31,
+          43
+        ],
+        [
+          62,
+          69
+        ]
+      ]
+    },
+    {
+      "id": "C45",
+      "findings": [
+        "O06"
+      ],
+      "title": "Read-tag mismatch with range arguments",
+      "original_sha256": "687baeef13f58612776047a65ab49c98039baee9dd26830f8edbe5fbd865cf78",
+      "original_bytes": 35655,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          142,
+          151
+        ]
+      ]
+    },
+    {
+      "id": "C46",
+      "findings": [
+        "O07"
+      ],
+      "title": "Designed uncertain-outcome block and saved-run test",
+      "original_sha256": "e1dc92c14ff6678dd2c0dd7409a85090d2e00ed97c0f598ee0fe0e989d6eebca",
+      "original_bytes": 28656,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          234,
+          242
+        ],
+        [
+          326,
+          334
+        ]
+      ]
+    },
+    {
+      "id": "C47",
+      "findings": [
+        "O08"
+      ],
+      "title": "Unknown map schemas skipped twice",
+      "original_sha256": "77c8d2cdd86c7c86979221fd22e89559c1c3c44e6b30678353d1e69a330428a2",
+      "original_bytes": 3173,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          20,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "C48",
+      "findings": [
+        "O08"
+      ],
+      "title": "Later skipped archive shape",
+      "original_sha256": "95acf65f5ac9b74292dc10568fc8bad96be0f94faa50a7742171acf5ebc85eed",
+      "original_bytes": 3068,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          19,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "C49",
+      "findings": [
+        "O09",
+        "O18"
+      ],
+      "title": "Historical voice note and contradictory reminder claim",
+      "original_sha256": "5f661abb49822b925a030c586113b4bd9ed2aa0a940af95e69c68dd53b5667c4",
+      "original_bytes": 10650,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          12,
+          18
+        ],
+        [
+          30,
+          36
+        ],
+        [
+          98,
+          111
+        ],
+        [
+          126,
+          139
+        ]
+      ]
+    },
+    {
+      "id": "C50",
+      "findings": [
+        "O18"
+      ],
+      "title": "Separate Strata local voice-worker source",
+      "original_sha256": "7d01b6cc3bf255e20c7d4c3560dbc6896bbdf02dd103995fc357bd5c7f3d664f",
+      "original_bytes": 9177,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "C51",
+      "findings": [
+        "O10",
+        "O19"
+      ],
+      "title": "Display prototype and UI-only notification policy",
+      "original_sha256": "938d270265c9ae58977ee2685662d9f491cad1154b822f3ed84e9a1687679468",
+      "original_bytes": 5235,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          13,
+          35
+        ]
+      ]
+    },
+    {
+      "id": "C52",
+      "findings": [
+        "O10",
+        "O19"
+      ],
+      "title": "Display architecture and missing event adapter",
+      "original_sha256": "425d7126582567e08e94205a0b9c99d346dd92a6afd9beac2b1a11c0a39fe974",
+      "original_bytes": 9116,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          18,
+          25
+        ],
+        [
+          32,
+          45
+        ],
+        [
+          75,
+          82
+        ]
+      ]
+    },
+    {
+      "id": "C53",
+      "findings": [
+        "O16"
+      ],
+      "title": "Plan v2 I/O matrix boundary",
+      "original_sha256": "3a1de658c9c70ba682d33db62f25fc1e48b325a535e7d03787ce257cdf4f68ae",
+      "original_bytes": 31526,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          34,
+          50
+        ]
+      ]
+    },
+    {
+      "id": "C54",
+      "findings": [
+        "O16"
+      ],
+      "title": "User-branch model-slot clarification",
+      "original_sha256": "e4a4f756564398e3600bdd968bfe4859f8a57d2d59845123f4bab9c12475de8c",
+      "original_bytes": 4608,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          7,
+          16
+        ]
+      ]
+    },
+    {
+      "id": "C55",
+      "findings": [
+        "O16"
+      ],
+      "title": "Logical child jobs and physical generation slot",
+      "original_sha256": "16bd644a172284610c9dec0d3813de2eaae228f72ec2c4b04fb30ea1132c42b1",
+      "original_bytes": 2461,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          7,
+          17
+        ]
+      ]
+    },
+    {
+      "id": "C56",
+      "findings": [
+        "O20"
+      ],
+      "title": "Reviewer role on the Strata machine",
+      "original_sha256": "33c73e41daaf544363195f680d503efdc03f48749c086773f79a7740d4a53eb4",
+      "original_bytes": 2166,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "C57",
+      "findings": [
+        "O20"
+      ],
+      "title": "Read-only review scope and synchronization",
+      "original_sha256": "79d535ef97a03620e7c3ba5d05342f6a0bb859c1ec9acc6c950313ac7f2ff8d3",
+      "original_bytes": 4511,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          10,
+          20
+        ],
+        [
+          34,
+          40
+        ]
+      ]
+    },
+    {
+      "id": "C58",
+      "findings": [
+        "O22"
+      ],
+      "title": "Four revisions of one plan rather than Qwen versions",
+      "original_sha256": "c84d16b33f42a00936c282709a3f6e0545e54106736498db3f4ac951c2b500f3",
+      "original_bytes": 7023,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          24,
+          39
+        ]
+      ]
+    },
+    {
+      "id": "C59",
+      "findings": [
+        "O22"
+      ],
+      "title": "Saved log search boundary",
+      "original_sha256": "82307da8e4db1c6dfea2558691a8d03ba9abf90bf27d38595733f3f0e526b432",
+      "original_bytes": 1598,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "original_catalog_id": "X057"
+    },
+    {
+      "id": "C60",
+      "findings": [
+        "O24"
+      ],
+      "title": "Weight preservation and fingerprint limits",
+      "original_sha256": "2426c7125fb65b5f255aaed9d38d5e235d42a055bbc8b52b45dbf6ddadb79883",
+      "original_bytes": 5673,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          59,
+          90
+        ]
+      ],
+      "original_catalog_id": "X058"
+    },
+    {
+      "id": "C61",
+      "findings": [
+        "O25"
+      ],
+      "title": "Native-vision run scope and separate preservation checks",
+      "original_sha256": "e25228d9b9bd79043b8e9f7c9fd39fcc41320c03208b0127adc2bc682da16ba9",
+      "original_bytes": 2513,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "original_catalog_id": "X059"
+    },
+    {
+      "id": "C62",
+      "findings": [
+        "BC08"
+      ],
+      "title": "C3 live run and capability failure",
+      "original_sha256": "950cf59042ebd067500e23e529b1122a0ee0991fcabe2a3548a49eda423452be",
+      "original_bytes": 13330,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "C63",
+      "findings": [
+        "BC08"
+      ],
+      "title": "C5 parent send and child pre-send rejection",
+      "original_sha256": "90bc8e2dd2fc2fd5794ee56a0539a54518ad848ff9d58bb1bb1827f4ae6872ba",
+      "original_bytes": 15769,
+      "access": "Retained original or hash-identified archive extraction; selected source lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "C64",
+      "findings": [
+        "A01",
+        "A13"
+      ],
+      "title": "Repeated child records in runs 039 and 046, distinct from the October 30 comparison",
+      "original_sha256": "94966856cbb9f8f96a614854e7aaad92f8cbd050a75de07b69ba53a022777b0c",
+      "original_bytes": 9376,
+      "access": "Retained original; selected lines reviewed to distinguish the two comparisons.",
+      "reviewed_line_ranges": [
+        [
+          30,
+          44
+        ]
+      ],
+      "original_catalog_id": "X001"
     }
   ]
 }

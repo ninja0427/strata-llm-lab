@@ -4,13 +4,13 @@ These cases belong to the Strata research archive, including earlier Venice tool
 
 ## The record has to exist
 
-An archived VeniceCLI prompt told workers that the CLI recorded the cycle ledger automatically. At the time, it recorded the selected models but did not append a cycle outcome. A worker's attempt to compensate was blocked. The later cycle path derived its ledger entry from the same completion field used by the status file. That provides a recording route; artifact acceptance still needs separate evidence.
+An archived VeniceCLI prompt promised automatic cycle-ledger recording before that write path existed; the CLI recorded only the selected models. The lead's command-based workaround was rejected three times and the cycle stopped. A later implementation appended a cycle entry using the status file's recent-completion field. The historical note reports observing those entries in actual cycles.
 
 The notes also recorded five automatic session resets after accumulated input exceeded 300,000 tokens within a cycle. Repeated reads after truncated responses led to deduplication for matching read arguments: READ_FILE by path and range, and LIST_DIR by path. Writes, commands and other operations with side effects stayed outside that rule. Neither observation measures current loop frequency or current cost.
 
 ## Tool contracts in the historical clients
 
-The historical parser recognized a basic read tag but ignored the form with range arguments, leaving the caller without a result. A later delegation correction changed a shared mapping and two model-specific paths.
+The historical parser recognized the bare read tag. Tags with a `start=` range argument did not match at all and returned zero results. A later delegation correction changed a shared mapping and two model-specific paths.
 
 The retained logs associate DeepSeek completions with `stop`; their observed `tool_calls` events belonged to Kimi. The original earlier DeepSeek response and a post-fix DeepSeek live trace are unavailable. The later correction therefore does not establish the original cause or live recovery. The parser and receiver still need compatible contracts.
 
@@ -34,7 +34,7 @@ A separate review reconstructed five complete synthetic responses from storage. 
 
 ## A delivery claim is not a receipt
 
-Static review of a report sender found that an interruption after the inbox write and before its delivery record could permit another copy on restart. The revision wrote an exclusive, flushed claim before creating the inbox file and inspected existing claims on restart. A claim records reservation or attempted sending; confirming delivery still requires checking the destination artifact.
+The sender's interruption window was between the inbox write and its receipt. Revisions created an exclusive claim before writing and refused existing claim, original or receipt records. A later revision also flushed and fsynced the claim. A fake-inbox test interrupted after one write and before the receipt, then checked refusal of reassignment. An interrupted claim records an attempt, so delivery still requires destination evidence. These are separate historical sender revisions and a CPU test, not one live delivery trial.
 
 ## Shared knowledge versus work state
 

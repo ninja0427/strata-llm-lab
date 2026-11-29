@@ -2,6 +2,8 @@
 
 ## Correction status
 
+The subsequent remaining-entry review corrected additional source subjects, conditions and run/version boundaries. Its changes are individually listed in the [correction account](research/publication-corrections.md#further-source-correspondence-corrections), with selected-source hashes and line ranges in the correction catalog. The earlier review approvals below remain historical; they do not certify this later revision. No new model experiment was run, and the original measurements and executable examples are unchanged.
+
 A subsequent source review found chronology and execution-boundary errors (BC17 and BC28), an input-key proposal described too strongly (S24), omitted conditions, and Strata cases incorrectly placed in the Episodic repository. The corrected cases remain Strata research. Earlier review approvals below are historical and did not establish exhaustive coverage. This collection rests on selected-source review; the archive has not been exhaustively read, and omissions may remain.
 
 For the correction, the publication scan found no matching sensitive-data patterns, syntax errors, missing relative links or non-English narrative. The table check and selected failure-evidence checks passed. Source hashes were recalculated for the correction catalog. These checks do not establish full source coverage or rerun historical model experiments. The executable examples, tests and original measurement files were not changed.
