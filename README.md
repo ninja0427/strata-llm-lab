@@ -1,5 +1,7 @@
 # Strata LLM Lab
 
+> **Research update in progress.** We are reviewing the archived research and expanding these reports to include omitted observations, counterexamples, and limitations. The current publication covers selected evidence; the coverage map will be revised after this review.
+
 **Tracing failures across local AI systems: from generated tokens to delegated work and saved results.**
 
 This independent project by **Tsumugi / [ninja0427](https://github.com/ninja0427)** studies how failures arise, cross component boundaries, and reach the user when local AI agents delegate work. The research uses [Strata](https://github.com/Niko1221/Strata) and a custom local AI CLI.
