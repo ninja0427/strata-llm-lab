@@ -7,6 +7,7 @@
   "definitions": {
     "B": "Recorded default presence penalty",
     "P": "Presence penalty set to zero",
+    "S": "experimental_speed_projection set to false for the request, disabling the loaded control vector; this also changes the prefix-cache key",
     "F": "Only the example changed to indented multiline JSON",
     "zero_reuse": "Observed request-prefix reuse counter is zero; not all system caches"
   },

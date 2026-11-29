@@ -30,7 +30,7 @@ The follow-up reserved more memory outside the expert allocation. It completed t
 
 The report's sizing calculation used the previous run's *system available-memory change* plus additional margin. That difference is not the allocation size of a single model buffer. Observed memory minima were sampled, not continuously measured. The relation between engine events and memory samples also depended on different clock origins; a plausible phase ordering is weaker than an exactly synchronized causal trace.
 
-The request settings and original synthetic messages are included in [the input record](../evidence/headroom19-inputs.json). The numerical outcome is in [the generated tables](measurement-tables.md#headroom). The historical profile used Qwen's then-installed Q8_0 package, an INT8 KV cache, and a large configured context. Preserving a stored model package did not prove unchanged numerical behavior throughout all computation.
+The request settings and original synthetic messages are included in [the input record](../evidence/headroom19-inputs.json). The numerical outcome is in [the generated tables](measurement-tables.md#headroom). The historical profile used the then-installed Qwen3.8-Flash_Next_Q8_0 package, an INT8 KV cache, and a large configured context. Preserving a stored model package did not prove unchanged numerical behavior throughout all computation.
 
 ## Reload memory accounting
 

@@ -1,6 +1,6 @@
 # Strata LLM Lab
 
-> **Corrected research revision.** The [research register](research/expanded-findings.md) includes omitted observations, counterexamples and corrections, with evidence levels and limits. The [correction account](research/publication-corrections.md) explains the source-classification errors, corrected conditions and remaining coverage limits. Start with [child/parent formatting](research/formatting-and-reproducibility.md) and [integration failures](research/integration-case-studies.md).
+> **Corrected research revision.** The [research register](research/expanded-findings.md) includes omitted observations, counterexamples and corrections, with evidence levels and limits. A later verbatim reading pass of the archive added findings A16–A23, BC32–BC46, S30–S38 and O26–O29 and disclosed the Strata fork, model packages and control vector used. The [correction account](research/publication-corrections.md) explains the source-classification errors, corrected conditions and remaining coverage limits. Start with [child/parent formatting](research/formatting-and-reproducibility.md) and [integration failures](research/integration-case-studies.md).
 
 **Tracing failures across local AI systems: from generated tokens to delegated work and saved results.**
 
@@ -19,6 +19,8 @@ The main studies trace a malformed answer back through the inference and deliver
 Read the [reliability case studies](research/reliability-case-studies.md) for the observation boundaries, evidence, and proposed comparisons. These are scoped engineering investigations, not a claim of a new general theory or a fully validated agent system.
 
 The main historical workstation used Windows, an Intel Core i9-13900K, an NVIDIA RTX 3090 Ti with 24 GB VRAM, and 128 GiB installed RAM. Hardware facts are historical records, not a fresh measurement of the reader's machine. These experiments used the then-installed model packages and engine builds. They are **not a benchmark of today's Strata release**.
+
+**Studied systems.** The Qwen work used the Qwen3.8-Flash_Next_Q8_0 package with an installed fork of Strata, not an upstream release. A 25 October usage manual in the archive names that fork as [`sergqwer/strata-nvfp4`](https://github.com/sergqwer/strata-nvfp4), engine 0.1.45.3; the engine logs of runs 039 and 046 (31 October) and of the C6 run (4 November) report engine 0.1.45.3 and refer to "this fork's packs". The Qwen engine was configured with a control vector that the fork's source describes as a refusal-direction projection; a request applies it unless the request disables the switch (`uncensored` or `experimental_speed_projection`). [A15](research/expanded-findings.md#generation-format-and-cache) records where it was applied and what was not isolated. The archive's architecture notes describe the DeepSeek path as upstream Strata; a 9 November review recorded the installed DeepSeek engine build as 0.1.49.2 and found no proof that it was the same implementation as the retained upstream source record. The DeepSeek work used [`dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8`](https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8), a redistributed build whose weights its distributor edited. It is not the official DeepSeek base model, and its saved 9 November launch settings add no control vector.
 
 ## Start here
 
@@ -65,7 +67,7 @@ python -m unittest discover -s tests -v
 python tools/verify_manifest.py
 ```
 
-Original Japanese synthetic test inputs are retained in [headroom19-inputs.json](evidence/headroom19-inputs.json). The surrounding documentation is English. This release does not provide a one-command reproduction of the historical GPU environment: exact executable revisions, local model packages, and some raw time series are not fully available in the public package.
+Original Japanese synthetic test inputs are retained in [headroom19-inputs.json](evidence/headroom19-inputs.json) and [stage1-tasks-bc.json](evidence/stage1-tasks-bc.json). The surrounding documentation is English. This release does not provide a one-command reproduction of the historical GPU environment: exact executable revisions, local model packages, and some raw time series are not fully available in the public package.
 
 ## Separate architecture project
 

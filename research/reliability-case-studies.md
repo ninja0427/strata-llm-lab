@@ -20,7 +20,7 @@ For each request, the eight recorded content hashes matched; the separately reco
 
 ### What this establishes
 
-It is a concrete localization result for the captured requests. It does **not** establish why the model selected its end token, identify an engine fix, or prove that a current Strata version has the same behavior. Raw native pipe bytes and logits were not captured. The fixed-input cold/warm observations also do not isolate cache state from request order; later [A3 comparisons](measurement-tables.md#structured-output) did not reproduce the malformed ending in their limited sample.
+It is a concrete localization result for the captured requests. It does **not** establish why the model selected its end token, identify an engine fix, or prove that a current Strata version has the same behavior. The four requests were generated with the engine's control vector applied ([A15](expanded-findings.md#generation-format-and-cache)); its effect on the missing brace was not isolated. Raw native pipe bytes and logits were not captured. The fixed-input cold/warm observations also do not isolate cache state from request order; later [A3 comparisons](measurement-tables.md#structured-output) did not reproduce the malformed ending in their limited sample. Repeated requests with byte-identical bodies also produced different outputs, with the first difference at varying positions ([A17 and A19](expanded-findings.md#generation-format-and-cache)).
 
 The public export contains selected review fields, not the original request bodies, source image, vocabulary package or complete layer payloads. Readers can inspect the recorded relationships, but cannot independently recompute the original content hashes from this selection.
 
@@ -61,6 +61,10 @@ If a parent fails after a child returns, retrying or silently repairing the pare
 In the isolated October 30 route-B run, the gate added only the stop condition to its prepared final-parent body; it did not mutate the other prepared bodies. The archived report gives 917,352 bytes before and 917,367 bytes after that addition. It records a malformed parent answer, an eligible completed child, and the `parent_invalid_child_reference` branch. The parent remained unverified; eligible child measurements were displayed with a label meaning **child-origin; comparison with parent unverified**. This within-run check is not a controlled comparison with a natural failure. [S23]
 
 The saved report compared the displayed text with stored history and a new CLI invocation within the same OS process, while retaining the original parent/child responses. The eligible child reference covered numeric fields q3/q4. A `length` cutoff was outside this branch's eligibility and was not used. Retrospective content grading did not rewrite the application's unverified status. The test establishes that this branch ran under the recorded conditions; it does not measure the natural frequency of malformed output, cross-process recovery or a general recovery benefit.
+
+### Production-entry deliberate stop: run 046
+
+A later deliberate test at the production CLI entry (run 046, 31 October) exercised the same `parent_invalid_child_reference` branch: the 182-byte parent output was invalid JSON, the eligible child's q3/q4 were displayed with attribution, and the parent and overall result stayed unverified. Independent acceptance and lifecycle reviews passed, and with the earlier parent-valid production run both production-entry branches were exercised. It remains a deliberate stop reopened within the same OS process, not a natural failure rate ([BC32](expanded-findings.md#delegation-completion-and-test-controller-errors)).
 
 ### Separate request comparison: runs 039 and 046
 

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "original synthetic task material",
+  "source": "Stage 1 local preparation report 138 (retained private original; correction source C202)",
+  "note": "Synthetic inputs written for the Stage 1 local parent/child tests. The event, address and contact in task B are fictitious; example.invalid is a reserved domain. The Japanese text is the original test material; translating it would change the experiment. Task A read a file through a tool and is not included here.",
+  "tools": "Tasks B and C used no tools. The parent delegated once and had to pass the child text unchanged.",
+  "tasks": {
+    "B": {
+      "source_text": "架空のご案内\n「冬の星図教室」を開催します。\n会場住所は東京都星見区青葉町二丁目7番4号です。\n開催日は2026年12月12日、受付は13時30分からです。\n参加費は1名につき2,750円です。金額と通貨単位は別の項目にしてください。\n問い合わせ先は uketsuke@example.invalid です。\n住所・名称・連絡先はいずれもこの試験のための架空の情報です。\n",
+      "source_bytes": 452,
+      "source_sha256": "9a258e7d28feea5898f098092a1a1c1972360faf0f5ddf16db3dca4472b6a7ef",
+      "child_input": "以下の架空の案内文から6項目を抽出しなさい。event_nameは鉤括弧を除く催事名、addressは会場住所、dateはYYYY-MM-DD、amountはカンマなし整数、unitは通貨の原文、contactは連絡先とする。数値・単位・日付をそれぞれ正確に区別し、推測で補わない。ツールを使わず、最終出力は指定schemaのJSONオブジェクト1個だけとし、コードフェンスや説明は付けない。\n\n架空のご案内\n「冬の星図教室」を開催します。\n会場住所は東京都星見区青葉町二丁目7番4号です。\n開催日は2026年12月12日、受付は13時30分からです。\n参加費は1名につき2,750円です。金額と通貨単位は別の項目にしてください。\n問い合わせ先は uketsuke@example.invalid です。\n住所・名称・連絡先はいずれもこの試験のための架空の情報です。\n\n\n出力schema:\n{\"type\":\"object\",\"properties\":{\"event_name\":{\"type\":\"string\"},\"address\":{\"type\":\"string\"},\"date\":{\"type\":\"string\"},\"amount\":{\"type\":\"integer\"},\"unit\":{\"type\":\"string\"},\"contact\":{\"type\":\"string\"}},\"required\":[\"event_name\",\"address\",\"date\",\"amount\",\"unit\",\"contact\"],\"additionalProperties\":false}",
+      "child_input_sha256": "21170e1c374435108e1622402c595a3a92ff4d47f8513caf992a4f45b5c19449",
+      "parent_instruction": "reviewerへ1回だけdelegateしてください。goalには次の【子への原文】と【原文ここまで】の間を1文字も変更せずに渡してください（区切りの直後と直前の改行は含めません）。子が完了したら結果を確認し、同じschemaのJSON1個だけを最終回答としてください。追加のツール・再委任・再開は禁止です。\n【子への原文】\n以下の架空の案内文から6項目を抽出しなさい。event_nameは鉤括弧を除く催事名、addressは会場住所、dateはYYYY-MM-DD、amountはカンマなし整数、unitは通貨の原文、contactは連絡先とする。数値・単位・日付をそれぞれ正確に区別し、推測で補わない。ツールを使わず、最終出力は指定schemaのJSONオブジェクト1個だけとし、コードフェンスや説明は付けない。\n\n架空のご案内\n「冬の星図教室」を開催します。\n会場住所は東京都星見区青葉町二丁目7番4号です。\n開催日は2026年12月12日、受付は13時30分からです。\n参加費は1名につき2,750円です。金額と通貨単位は別の項目にしてください。\n問い合わせ先は uketsuke@example.invalid です。\n住所・名称・連絡先はいずれもこの試験のための架空の情報です。\n\n\n出力schema:\n{\"type\":\"object\",\"properties\":{\"event_name\":{\"type\":\"string\"},\"address\":{\"type\":\"string\"},\"date\":{\"type\":\"string\"},\"amount\":{\"type\":\"integer\"},\"unit\":{\"type\":\"string\"},\"contact\":{\"type\":\"string\"}},\"required\":[\"event_name\",\"address\",\"date\",\"amount\",\"unit\",\"contact\"],\"additionalProperties\":false}\n【原文ここまで】",
+      "output_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "address": {
+            "type": "string"
+          },
+          "amount": {
+            "type": "integer"
+          },
+          "contact": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          },
+          "event_name": {
+            "type": "string"
+          },
+          "unit": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "event_name",
+          "address",
+          "date",
+          "amount",
+          "unit",
+          "contact"
+        ],
+        "type": "object"
+      },
+      "expected_output": {
+        "address": "東京都星見区青葉町二丁目7番4号",
+        "amount": 2750,
+        "contact": "uketsuke@example.invalid",
+        "date": "2026-12-12",
+        "event_name": "冬の星図教室",
+        "unit": "円"
+      }
+    },
+    "C": {
+      "source_text": "12,7,3,10\n8,15,2,9\n21,4,6,1\n5,11,13,8\n17,9,4,14\n",
+      "source_bytes": 48,
+      "source_sha256": "596ed67f246d594b62e8621b8d33f86467dbcb7d32afecd4d7434a4dc62ab6b3",
+      "child_input": "以下は上から行1〜行5、各行4列の数表である。totalは20個の数値の合計、difference_row5_minus_row1は行5の合計から行1の合計を引いた値、max_rowは行合計が最大となる行番号（1始まり）とする。ツールを使わず、最終出力は指定schemaのJSONオブジェクト1個だけとし、コードフェンスや説明は付けない。\n\n12,7,3,10\n8,15,2,9\n21,4,6,1\n5,11,13,8\n17,9,4,14\n\n\n出力schema:\n{\"type\":\"object\",\"properties\":{\"total\":{\"type\":\"integer\"},\"difference_row5_minus_row1\":{\"type\":\"integer\"},\"max_row\":{\"type\":\"integer\"}},\"required\":[\"total\",\"difference_row5_minus_row1\",\"max_row\"],\"additionalProperties\":false}",
+      "child_input_sha256": "a11015ffb840323e9fbef8597e40a4c3298630e79d7d1ca9a4158d3284a1dbc3",
+      "parent_instruction": "reviewerへ1回だけdelegateしてください。goalには次の【子への原文】と【原文ここまで】の間を1文字も変更せずに渡してください（区切りの直後と直前の改行は含めません）。子が完了したら結果を確認し、同じschemaのJSON1個だけを最終回答としてください。追加のツール・再委任・再開は禁止です。\n【子への原文】\n以下は上から行1〜行5、各行4列の数表である。totalは20個の数値の合計、difference_row5_minus_row1は行5の合計から行1の合計を引いた値、max_rowは行合計が最大となる行番号（1始まり）とする。ツールを使わず、最終出力は指定schemaのJSONオブジェクト1個だけとし、コードフェンスや説明は付けない。\n\n12,7,3,10\n8,15,2,9\n21,4,6,1\n5,11,13,8\n17,9,4,14\n\n\n出力schema:\n{\"type\":\"object\",\"properties\":{\"total\":{\"type\":\"integer\"},\"difference_row5_minus_row1\":{\"type\":\"integer\"},\"max_row\":{\"type\":\"integer\"}},\"required\":[\"total\",\"difference_row5_minus_row1\",\"max_row\"],\"additionalProperties\":false}\n【原文ここまで】",
+      "output_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "difference_row5_minus_row1": {
+            "type": "integer"
+          },
+          "max_row": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "total",
+          "difference_row5_minus_row1",
+          "max_row"
+        ],
+        "type": "object"
+      },
+      "expected_output": {
+        "difference_row5_minus_row1": 12,
+        "max_row": 5,
+        "total": 179
+      }
+    }
+  }
+}
