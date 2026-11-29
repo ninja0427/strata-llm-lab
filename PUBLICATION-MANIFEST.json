@@ -44,8 +44,8 @@
     },
     {
       "path": "evidence/failure-localization.json",
-      "bytes": 8488,
-      "sha256": "72d116033848faa48815422af43125523e3c5cbfc6a4b8730136f19985ae5f77"
+      "bytes": 8315,
+      "sha256": "1f6bf07b7eade1d1bc804c5033e6a843923bcdcf096b7a892befc37a18719ace"
     },
     {
       "path": "evidence/headroom12.json",
@@ -94,8 +94,8 @@
     },
     {
       "path": "evidence/sources.json",
-      "bytes": 8018,
-      "sha256": "494ac87d98f427350a2055561075c9b086f47099e33ee3de07e80df62c88be7d"
+      "bytes": 7824,
+      "sha256": "ada2286ace2e478b22914a14d0151ccc093faee919e0a2b2ccc09283509b3732"
     },
     {
       "path": "LICENSE",
