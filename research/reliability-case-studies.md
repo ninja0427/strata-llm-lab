@@ -56,11 +56,17 @@ The existing run establishes an input boundary, not an accuracy improvement or s
 
 If a parent fails after a child returns, retrying or silently repairing the parent can obscure which answer was actually produced. Discarding everything also loses potentially useful information.
 
-### Deliberate-interruption case
+### Isolated deliberate-interruption case: October 30
 
-The historical route-B test changed only the final parent's stop condition to interrupt its structured answer. The other request bodies and original source binding were retained. The report records a malformed parent answer, an eligible completed child, and the `parent_invalid_child_reference` branch. The parent remained unverified; eligible child measurements were displayed with a label meaning **child-origin; comparison with parent unverified**. [S23]
+In the isolated October 30 route-B run, the gate added only the stop condition to its prepared final-parent body; it did not mutate the other prepared bodies. The archived report gives 917,352 bytes before and 917,367 bytes after that addition. It records a malformed parent answer, an eligible completed child, and the `parent_invalid_child_reference` branch. The parent remained unverified; eligible child measurements were displayed with a label meaning **child-origin; comparison with parent unverified**. This within-run check is not a controlled comparison with a natural failure. [S23]
 
 The saved report compared the displayed text with stored history and a new CLI invocation within the same OS process, while retaining the original parent/child responses. The eligible child reference covered numeric fields q3/q4. A `length` cutoff was outside this branch's eligibility and was not used. Retrospective content grading did not rewrite the application's unverified status. The test establishes that this branch ran under the recorded conditions; it does not measure the natural frequency of malformed output, cross-process recovery or a general recovery benefit.
+
+### Separate request comparison: runs 039 and 046
+
+The [saved request comparison](../evidence/cross-run-request-comparison.json) concerns a different pair of runs: natural run 039 and production-entry deliberate run 046. It does not compare the October 30 isolated run above with a natural run. Matching metadata identifies the same send order in each of 039 and 046: parent step 1, child step 1, parent step 2 and parent step 3. All three parent body pairs differ; the child pair is byte-identical. These two runs are therefore not a one-variable stop-condition comparison.
+
+Within run 046, the prepared final-parent body was 916,304 bytes and the wire body was 916,319 bytes. Parsing both shows only the added `stop: ["}"]`; the wire bytes match the saved POST body. This is a separate within-run check from the October 30 numbers above. The comparison covers saved request bodies, not full HTTP framing or server receipt. Private inputs are not published, so the public hashes alone do not permit independent recomputation.
 
 ### Next comparison, not a completed result
 

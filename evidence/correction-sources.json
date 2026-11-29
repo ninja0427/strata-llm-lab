@@ -1,0 +1,196 @@
+{
+  "scope": "Sources used for the publication corrections; C IDs are distinct from finding IDs and the earlier S/X source catalogs.",
+  "sources": [
+    {
+      "id": "C01",
+      "findings": [
+        "BC17"
+      ],
+      "title": "Earlier freshness gate preparation report",
+      "original_sha256": "7307f187f3136e26f2cb1c44c20dd259cd996d464a3e9411f13922cab60c6dfe",
+      "original_bytes": 4697,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C02",
+      "findings": [
+        "BC17"
+      ],
+      "title": "Subsequent isolated live gate report",
+      "original_sha256": "0d214bcfa4277b05a1e5630ca833bd04f5ff64c407b45d2c2baae68fce3101c8",
+      "original_bytes": 5204,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C03",
+      "findings": [
+        "BC28"
+      ],
+      "title": "Initial parent response before unsent reviewer request",
+      "original_sha256": "1a4d2f21564d930bda292a99ee72648227d0cdf23c5135ba902a1b121dc7157a",
+      "original_bytes": 11666,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C04",
+      "findings": [
+        "BC13"
+      ],
+      "title": "Archived post-run quotation grading",
+      "original_sha256": "752b76550783dba606bb3ea60f54ea195290c842d03115c418d074e8086137ae",
+      "original_bytes": 8138,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C05",
+      "findings": [
+        "O02"
+      ],
+      "title": "Earlier headroom-20 timing report",
+      "original_sha256": "3a5d662d1b1e7381a53d05448f6211c4fad32aebdb35dcd1484446b1ebb01e66",
+      "original_bytes": 11915,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C06",
+      "findings": [
+        "O02"
+      ],
+      "title": "Later headroom-19 timing diagnosis",
+      "original_sha256": "5d43faadc0f8e70147ca6e754042dd5eff1ad7da5c075909ac158dbebc53b6cf",
+      "original_bytes": 15787,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C07",
+      "findings": [
+        "O11"
+      ],
+      "title": "Saved reading workflow clock metrics",
+      "original_sha256": "a81831ea0578549b36d0ed5a42ad558413b3a410d4fa40a9f51b6fd5fd7a67d8",
+      "original_bytes": 16971,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C08",
+      "findings": [
+        "S07"
+      ],
+      "title": "Separate-host snapshot reader experiments",
+      "original_sha256": "4451ab4068cd2a977340ffa9db8f25fa98f59ccef555f4ffbe205ba55745c4b1",
+      "original_bytes": 13417,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C09",
+      "findings": [
+        "S09",
+        "S17"
+      ],
+      "title": "Synthetic cancellation transfer and schema result",
+      "original_sha256": "2e1745eb93b244f82cfad1d3d1bb68dba61f4a135873766fb517aa9709f9ec83",
+      "original_bytes": 6667,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C10",
+      "findings": [
+        "S17"
+      ],
+      "title": "Saved-schema adapter review",
+      "original_sha256": "2738fc21efd378513e2d0190eadb6caa4ec941a93ae73e4151d8e0199792b13b",
+      "original_bytes": 2934,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C11",
+      "findings": [
+        "S21"
+      ],
+      "title": "CPU preparation aggregate with earlier failures",
+      "original_sha256": "5ec66da969e0c912799abd87fc99e1dfb7906e33d50f3c4807f7ec555d5a6f21",
+      "original_bytes": 18651,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C12",
+      "findings": [
+        "S23"
+      ],
+      "title": "Historical upstream claim attribution investigation",
+      "original_sha256": "6c73b6ade56dde5327ff35fad9b43827abbffea8dd7f61ed7c81d856fb8ecbb0",
+      "original_bytes": 14915,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C13",
+      "findings": [
+        "S23"
+      ],
+      "title": "Historical metric names in forwarded report",
+      "original_sha256": "c84d16b33f42a00936c282709a3f6e0545e54106736498db3f4ac951c2b500f3",
+      "original_bytes": 7023,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C14",
+      "findings": [
+        "S23"
+      ],
+      "title": "Tensor check and reviewed model-load scope",
+      "original_sha256": "99f3a3856b4174e640b95c48ac61230ae848163db775d971bbd81b6811e62d54",
+      "original_bytes": 12865,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C15",
+      "findings": [
+        "S24"
+      ],
+      "title": "Static layout acceptance and proposed keys",
+      "original_sha256": "dbc861e122ebcda51dd78f7066b302288cf0cc03a7af1227b8cc25a875655940",
+      "original_bytes": 14891,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C16",
+      "findings": [
+        "O14"
+      ],
+      "title": "Historical read-only deduplication contract",
+      "original_sha256": "687baeef13f58612776047a65ab49c98039baee9dd26830f8edbe5fbd865cf78",
+      "original_bytes": 35655,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C17",
+      "findings": [
+        "A09"
+      ],
+      "title": "All-arm A2 result summary",
+      "original_sha256": "476a78b394d377db48b2c67188bbcc44943255622e2fbe20fecd26112cab22fd",
+      "original_bytes": 53772,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C18",
+      "findings": [
+        "A09"
+      ],
+      "title": "A2 shutdown failure preserved after later observation",
+      "original_sha256": "eb6e9ea0cb3331a613881ea522b769077870f563e96233fe48f666827f5f2749",
+      "original_bytes": 3340,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    },
+    {
+      "id": "C19",
+      "findings": [
+        "A03"
+      ],
+      "title": "A2 malformed string quotation and missing outer brace",
+      "original_sha256": "b7bf78b5ae76388323cb93354a6e7f95d0fb26935ce0937dd0ee40d5d1d3cb98",
+      "original_bytes": 14603,
+      "access": "Retained private original; reported evidence is not a new live measurement."
+    }
+  ]
+}

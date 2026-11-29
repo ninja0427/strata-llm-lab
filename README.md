@@ -1,6 +1,6 @@
 # Strata LLM Lab
 
-> **Expanded research revision.** The [research register](research/expanded-findings.md) now includes omitted observations, counterexamples and corrections, with evidence levels and limits. Start with [child/parent formatting](research/formatting-and-reproducibility.md) and [integration failures](research/integration-case-studies.md).
+> **Corrected research revision.** The [research register](research/expanded-findings.md) includes omitted observations, counterexamples and corrections, with evidence levels and limits. The [correction account](research/publication-corrections.md) explains the source-classification errors, corrected conditions and remaining coverage limits. Start with [child/parent formatting](research/formatting-and-reproducibility.md) and [integration failures](research/integration-case-studies.md).
 
 **Tracing failures across local AI systems: from generated tokens to delegated work and saved results.**
 
@@ -26,6 +26,7 @@ The main historical workstation used Windows, an Intel Core i9-13900K, an NVIDIA
 |---|---|
 | [Expanded research register](research/expanded-findings.md) | Generation, delegation, monitoring, recovery, performance and peripheral findings |
 | [Child/parent formatting](research/formatting-and-reproducibility.md) | Spontaneous child line breaks, the same-input counterexample and corrected cache denominators |
+| [Strata client state and recovery](research/client-state-and-recovery.md) | Saved tool requests, cancellation, ownership transfer and source/schema checks |
 | [Integration cases](research/integration-case-studies.md) | Complete transport with a wrong answer, setup failures and cumulative API accounting |
 | [Reliability case studies](research/reliability-case-studies.md) | Failure localization, source-only delegation, and attributed fallback |
 | [Selected stage evidence](evidence/failure-localization.json) | Token endings and recorded content/transport hashes; no private payloads |
@@ -66,9 +67,9 @@ python tools/verify_manifest.py
 
 Original Japanese synthetic test inputs are retained in [headroom19-inputs.json](evidence/headroom19-inputs.json). The surrounding documentation is English. This release does not provide a one-command reproduction of the historical GPU environment: exact executable revisions, local model packages, and some raw time series are not fully available in the public package.
 
-## Related architecture research
+## Separate architecture project
 
-[Episodic Agent Architecture](https://github.com/ninja0427/Episodic-Agent-Architecture) studies restarting an agent process for each work cycle and carrying work forward through explicit records. Strata is a possible inference backend, not a prerequisite for that architecture. Its CPU-only example is newly written for publication and is not presented as a historical Strata measurement.
+[Episodic Agent Architecture](https://github.com/ninja0427/Episodic-Agent-Architecture) studies restarting an agent process for each work cycle and carrying work forward through explicit records. That project is independent. The Strata results published here are not its evidence base; its CPU-only example is newly written and is not a historical Strata measurement. The earlier classification of Strata recovery cases as architecture evidence has been corrected.
 
 ## Scope and license
 

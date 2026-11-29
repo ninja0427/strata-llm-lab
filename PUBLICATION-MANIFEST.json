@@ -43,6 +43,16 @@
       "sha256": "d38400759af7ee041a3474a337540f4b550bcb20c51557fa4ff072d02c556cdd"
     },
     {
+      "path": "evidence/correction-sources.json",
+      "bytes": 6880,
+      "sha256": "9769314997f684055d7e223d20659769d7f85c88b25453136053a4a60ac0a76a"
+    },
+    {
+      "path": "evidence/cross-run-request-comparison.json",
+      "bytes": 4800,
+      "sha256": "964355fd74b7c8ec18a78ce9d07880c710e93e99914953de72fb34aacdf52049"
+    },
+    {
       "path": "evidence/expanded-diagnostics.json",
       "bytes": 1943,
       "sha256": "5cd9e47c46172a6fb49dbc9db1b9bb662e5c917d7d5bb55555e28d5c6a766c16"
@@ -134,13 +144,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 8040,
-      "sha256": "15a07581bb5e1f693cf65b0e7a142bf2ebe271b6006d0a13bea62898deb8e888"
+      "bytes": 8429,
+      "sha256": "8eaed705ce733b3f8c34b222cb5c6adf6bf8c6e049e50f756ed3f30d1500a291"
     },
     {
       "path": "research/2026-report.md",
-      "bytes": 16125,
-      "sha256": "43000aa9af32e30057fa8e2e5f9a81a7ce6b388e2a97fed41dc97802d8b04240"
+      "bytes": 16028,
+      "sha256": "f26a171e6412710d8155e7f7b7c9ffd4530748140131868de6fa899c9ed4a12a"
+    },
+    {
+      "path": "research/client-state-and-recovery.md",
+      "bytes": 6301,
+      "sha256": "6d7a5513db9799d08c071e515e99136a59049faf153f08db618c91855cf1ecfc"
     },
     {
       "path": "research/community-evidence.md",
@@ -149,23 +164,23 @@
     },
     {
       "path": "research/evidence-and-coverage.md",
-      "bytes": 6326,
-      "sha256": "4de018c11370a64aa425da7130dbbe6d504f2110ad1bf4d877a5d49bedf6cce0"
+      "bytes": 6486,
+      "sha256": "f405dd5527f227182cd14e901512d0b81fe470cfe649e96f16ea416a946286ba"
     },
     {
       "path": "research/expanded-findings.md",
-      "bytes": 31021,
-      "sha256": "436265baaec8aff16291c56da1c60d6cab1c94e567fa745ac0ff45c11f580e92"
+      "bytes": 32739,
+      "sha256": "19610c854d7bd85eae9ac199972ac32baa1614a3c827e4993b9400cea050c2c9"
     },
     {
       "path": "research/formatting-and-reproducibility.md",
       "bytes": 4841,
-      "sha256": "ef5bb639f29aa5346611611be3fef22b91b8278aab21ced56bcd485913edc960"
+      "sha256": "81f56ee4b2271986bf91fe38dc4fd46a5d89b35f59aa773aa59ba47c97493aac"
     },
     {
       "path": "research/integration-case-studies.md",
-      "bytes": 5862,
-      "sha256": "316f0191a5217c1d3adcc69adb84da657a6326c3f7df0f0401b2240bcd31c6d7"
+      "bytes": 6461,
+      "sha256": "06d0dba3dd4446b10daab50b56993c84ff18727ab4be07c5b2dc3d5982962228"
     },
     {
       "path": "research/measurement-protocol.md",
@@ -178,9 +193,14 @@
       "sha256": "34131ade27606b2500f4235c1c2e21e2f1ab6c4d4e5b61798c3da603975e6b68"
     },
     {
+      "path": "research/publication-corrections.md",
+      "bytes": 3936,
+      "sha256": "a7415241ca50b105f7a84b453ba306ce80c067c17e3e0b72435dc71f952854ec"
+    },
+    {
       "path": "research/reliability-case-studies.md",
-      "bytes": 7800,
-      "sha256": "5f2044065c4a74a061501577b1f10533a5b913fd7d024f96b76c89ae776f8dde"
+      "bytes": 8984,
+      "sha256": "92d37d7ba0207576032cfb081eff39bd979effa22f28988bbba242f74c8c4326"
     },
     {
       "path": "research/reported-observations.md",
@@ -219,8 +239,8 @@
     },
     {
       "path": "VALIDATION.md",
-      "bytes": 5440,
-      "sha256": "e0ce51922c71afda1b9329c5f2a16bff698d0fdc0c7288c894a1e54505ae6975"
+      "bytes": 6390,
+      "sha256": "5772392469ce5e32b5d791d627946a2783b122eb7eef4890d10ba7f5f21da252"
     }
   ]
 }

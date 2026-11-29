@@ -1,6 +1,12 @@
 # Publication validation
 
-## Expanded archive revision
+## Correction status
+
+A subsequent source review found chronology and execution-boundary errors (BC17 and BC28), an input-key proposal described too strongly (S24), omitted conditions, and Strata cases incorrectly placed in the Episodic repository. The corrected cases remain Strata research. Earlier review approvals below are historical and did not establish exhaustive coverage. This collection rests on selected-source review; the archive has not been exhaustively read, and omissions may remain.
+
+For the correction, the publication scan found no matching sensitive-data patterns, syntax errors, missing relative links or non-English narrative. The table check and selected failure-evidence checks passed. Source hashes were recalculated for the correction catalog. These checks do not establish full source coverage or rerun historical model experiments. The executable examples, tests and original measurement files were not changed.
+
+## Earlier expanded archive revision
 
 The expanded register restores the original finding set and adds archive-derived context. It keeps historical results, reports, CPU fixtures, static inspection and unrun designs separate. The earlier studies and executable examples remain intact.
 

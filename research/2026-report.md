@@ -108,7 +108,7 @@ The local integration sequence included preflight holds, repeated preparation re
 
 Monitoring and guard work also distinguished a process ID from a process identity, a reused ID from a surviving owned process, and resource release from a merely written success flag. Packaging and restoring an evidence archive verified preservation; it did not complete the feature being studied.
 
-Still unfinished in the reviewed records: general multimodel acceptance, arbitrary GUI/TUI inputs, handwriting, audio/video, long-term reliability, and a controlled measurement of the episodic architecture's cost or quality benefit. Peripheral voice and USB-display findings are retained as [separate technical notes in the register](expanded-findings.md#performance-earlier-venice-work-and-peripheral-prototypes); no inference-accuracy claim is imported from them. Private branding assets are not distributed.
+Still unfinished in the reviewed records: general multimodel acceptance, arbitrary GUI/TUI inputs, handwriting, audio/video and long-term reliability. Peripheral voice and USB-display findings are retained as [separate technical notes in the register](expanded-findings.md#performance-earlier-venice-work-and-peripheral-prototypes); no inference-accuracy claim is imported from them. Private branding assets are not distributed.
 
 The project also drafted a separate evaluation for Japanese handwriting and mixed printed pages: independent human transcripts, source-level development/unseen splits, character error rate, exact number/unit/sign checks, and separate counts for false confirmation and appropriate abstention. The reviewed records do not show this evaluation being run. Crops from the same original page were to stay in the same split.
 
@@ -118,4 +118,4 @@ The home-folder patch in [patches/](../patches/README.md) handles a path-expansi
 
 ## What can be reused
 
-The transferable result is a method: keep input and state explicit, record the boundary of every timer and success condition, preserve rejected approaches, and stop when a resource or evidence condition fails. The [measurement protocol](measurement-protocol.md) makes this method available without requiring the original workstation. The companion [episodic architecture project](https://github.com/ninja0427/Episodic-Agent-Architecture) explores the execution-lifecycle side of the same problem.
+The transferable result is a method: keep input and state explicit, record the boundary of every timer and success condition, preserve rejected approaches, and stop when a resource or evidence condition fails. The [measurement protocol](measurement-protocol.md) makes this method available without requiring the original workstation. The [episodic architecture project](https://github.com/ninja0427/Episodic-Agent-Architecture) is separate; these Strata results do not validate it.

@@ -1,0 +1,146 @@
+{
+  "basis": "Direct byte/hash comparison of retained request bodies; role and step checked against each saved request metadata record. No model was rerun.",
+  "scope": "Saved POST body bytes, not complete HTTP framing or the server receipt. Bodies contain private inputs and are not distributed. Equality is scoped to corresponding bodies in these two runs.",
+  "cross_run": [
+    {
+      "send_ordinal": 1,
+      "agent": "coordinator",
+      "step": 1,
+      "records": [
+        {
+          "run": "natural-039",
+          "saved_post_body": {
+            "original_sha256": "acf104885cd5d3a8728acee1a4fe9fb5956cbc87aed756d8f1354d631e4d4f98",
+            "original_bytes": 891096
+          },
+          "request_metadata": {
+            "original_sha256": "318aad5796141811ca95f8a44c18e203e95cb4cee2849ed1baaeb047ba6c19de",
+            "original_bytes": 1370
+          }
+        },
+        {
+          "run": "deliberate-046",
+          "saved_post_body": {
+            "original_sha256": "efa2f2c4a8f8c8c0929d6cd579dcf36748af5e861275eafa47b60e827ef5dd9d",
+            "original_bytes": 891118
+          },
+          "request_metadata": {
+            "original_sha256": "f29ae48aa13957163aa51225293585f05afdd9fb75f3ecb4551fb0e4bef6cd67",
+            "original_bytes": 1371
+          }
+        }
+      ],
+      "body_bytes_equal": false
+    },
+    {
+      "send_ordinal": 2,
+      "agent": "reviewer",
+      "step": 1,
+      "records": [
+        {
+          "run": "natural-039",
+          "saved_post_body": {
+            "original_sha256": "e52ae7f9470c7c8c59a281f67c1168fdd376c1a799ed9c1b09293a7732be458c",
+            "original_bytes": 888341
+          },
+          "request_metadata": {
+            "original_sha256": "fce41699c32a3eb2b4c5585b24a9ec1e5022d742495fc5089519e926ed5e4b16",
+            "original_bytes": 1383
+          }
+        },
+        {
+          "run": "deliberate-046",
+          "saved_post_body": {
+            "original_sha256": "e52ae7f9470c7c8c59a281f67c1168fdd376c1a799ed9c1b09293a7732be458c",
+            "original_bytes": 888341
+          },
+          "request_metadata": {
+            "original_sha256": "24fb89c39a7d33037ec0143412580b9139484e455d247d4d7763e133ff4f13bf",
+            "original_bytes": 1383
+          }
+        }
+      ],
+      "body_bytes_equal": true
+    },
+    {
+      "send_ordinal": 3,
+      "agent": "coordinator",
+      "step": 2,
+      "records": [
+        {
+          "run": "natural-039",
+          "saved_post_body": {
+            "original_sha256": "007ddaf215eee04c766376beb5799b433dd15aa169568105f8a56b990d04f3cb",
+            "original_bytes": 913495
+          },
+          "request_metadata": {
+            "original_sha256": "45dc34b0a789f790e6cd5616f8b0d30395a1955a623772c7c3427dd8e4eaf9ef",
+            "original_bytes": 1372
+          }
+        },
+        {
+          "run": "deliberate-046",
+          "saved_post_body": {
+            "original_sha256": "1bf63cccf6277c8ad0b8b3d8f6ceea610ea1be0422f1c48bb420fc97b7f8b099",
+            "original_bytes": 913511
+          },
+          "request_metadata": {
+            "original_sha256": "4a9ad53ea6cc1201d045b68c609a5a0b533ec5704ccca542d609169e43d4de80",
+            "original_bytes": 1371
+          }
+        }
+      ],
+      "body_bytes_equal": false
+    },
+    {
+      "send_ordinal": 4,
+      "agent": "coordinator",
+      "step": 3,
+      "records": [
+        {
+          "run": "natural-039",
+          "saved_post_body": {
+            "original_sha256": "9613cdc927ace2e483e02d6b445f7b4c37984a3c63ee7b3afae6bdcb24e0d748",
+            "original_bytes": 916216
+          },
+          "request_metadata": {
+            "original_sha256": "3a609eeb6446c73b7c1c20371987ce7affa0ef0fc1879994a6f72c52e303aa1f",
+            "original_bytes": 1372
+          }
+        },
+        {
+          "run": "deliberate-046",
+          "saved_post_body": {
+            "original_sha256": "ecd8619152cc480226ab489dfcbd475a7e9c335d858080bcd31de3f7b7bcca14",
+            "original_bytes": 916319
+          },
+          "request_metadata": {
+            "original_sha256": "b2ff596c91779768101e6df1d73f5f1cfbfdcc292fd2aca2ec842199b73124b6",
+            "original_bytes": 1404
+          }
+        }
+      ],
+      "body_bytes_equal": false
+    }
+  ],
+  "within_run": {
+    "run": "deliberate-046",
+    "agent": "coordinator",
+    "step": 3,
+    "prepared_body": {
+      "original_sha256": "8e0030a02a5a9b3165620c3fe997bc63af0682e18cf581d246e6eb021631b61f",
+      "original_bytes": 916304
+    },
+    "wire_body": {
+      "original_sha256": "ecd8619152cc480226ab489dfcbd475a7e9c335d858080bcd31de3f7b7bcca14",
+      "original_bytes": 916319
+    },
+    "wire_equals_saved_post_body": true,
+    "parsed_change": {
+      "added_stop": [
+        "}"
+      ],
+      "other_fields_equal": true
+    }
+  }
+}
