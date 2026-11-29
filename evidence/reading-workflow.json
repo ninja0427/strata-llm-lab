@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "archived_observation_selected_fields",
+  "new_inference_run": false,
+  "source_ids": [
+    "S07"
+  ],
+  "limitations": [
+    "Custom CLI behavior; not an upstream Strata fix.",
+    "Request timing and task-level semantic acceptance are separate."
+  ],
+  "data": {
+    "requests": [
+      {
+        "request": 1,
+        "role": "coordinator",
+        "prompt_tokens": 5550,
+        "cached_tokens": 0,
+        "completion_tokens": 331,
+        "http_wall_s": 87.47725399999763,
+        "engine_prefill_s": 7.605,
+        "engine_generation_s": 20.721,
+        "finish_reason": "tool_calls",
+        "DONE": true
+      },
+      {
+        "request": 2,
+        "role": "reviewer",
+        "prompt_tokens": 4787,
+        "cached_tokens": 0,
+        "completion_tokens": 270,
+        "http_wall_s": 21.674187499993423,
+        "engine_prefill_s": 6.876,
+        "engine_generation_s": 14.668,
+        "finish_reason": "stop",
+        "DONE": true
+      },
+      {
+        "request": 3,
+        "role": "coordinator",
+        "prompt_tokens": 11794,
+        "cached_tokens": 0,
+        "completion_tokens": 341,
+        "http_wall_s": 31.842668400000548,
+        "engine_prefill_s": 9.487,
+        "engine_generation_s": 22.245,
+        "finish_reason": "tool_calls",
+        "DONE": true
+      },
+      {
+        "request": 4,
+        "role": "coordinator",
+        "prompt_tokens": 12264,
+        "cached_tokens": 12134,
+        "completion_tokens": 364,
+        "http_wall_s": 26.056765400004224,
+        "engine_prefill_s": 2.389,
+        "engine_generation_s": 23.561,
+        "finish_reason": "stop",
+        "DONE": true
+      }
+    ]
+  }
+}

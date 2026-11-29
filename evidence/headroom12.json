@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "archived_observation_selected_fields",
+  "new_inference_run": false,
+  "source_ids": [
+    "S01"
+  ],
+  "limitations": [
+    "Interrupted generation is not a completed task or a throughput comparison with a completed run."
+  ],
+  "data": {
+    "decision": "NOT_ADOPTED",
+    "primary_api_completion": false,
+    "runtime_min_recorded_gib": 7.584819793701172,
+    "watcher_below8_span_s": 10.0981086,
+    "primary_server_interrupted_timings": {
+      "cache_n": 0,
+      "prompt_n": 54131,
+      "prompt_ms": 33790.2,
+      "prompt_per_token_ms": 0.624,
+      "prompt_per_second": 1602.0,
+      "predicted_n": 97,
+      "predicted_ms": 9021.3,
+      "predicted_per_token_ms": 93.003,
+      "predicted_per_second": 10.8,
+      "draft_n": 82,
+      "draft_n_accepted": 75,
+      "at": 1792966851
+    }
+  }
+}

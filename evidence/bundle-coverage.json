@@ -1,0 +1,938 @@
+[
+  {
+    "bundle": "044-production-deliberate-preparation",
+    "category": "custom-cli",
+    "inventoried_files": 66,
+    "inventoried_bytes": 3527567,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "046-production-deliberate-execution",
+    "category": "custom-cli",
+    "inventoried_files": 232,
+    "inventoried_bytes": 63906982,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "048-next-stage-design",
+    "category": "custom-cli",
+    "inventoried_files": 44,
+    "inventoried_bytes": 571082,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "050-image-operations",
+    "category": "custom-cli",
+    "inventoried_files": 81,
+    "inventoried_bytes": 807500,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "051-json-diagnostics",
+    "category": "custom-cli",
+    "inventoried_files": 79,
+    "inventoried_bytes": 9793133,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#structured-output-and-coldwarm-diagnostics"
+  },
+  {
+    "bundle": "053-receipt",
+    "category": "custom-cli",
+    "inventoried_files": 15,
+    "inventoried_bytes": 62206,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "055-go-receipt",
+    "category": "custom-cli",
+    "inventoried_files": 14,
+    "inventoried_bytes": 40824,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "a-json-diagnostics-execution-20261031",
+    "category": "custom-cli",
+    "inventoried_files": 38,
+    "inventoried_bytes": 54467468,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#structured-output-and-coldwarm-diagnostics"
+  },
+  {
+    "bundle": "a2-diagnostic-design-20261031",
+    "category": "custom-cli",
+    "inventoried_files": 25,
+    "inventoried_bytes": 2983039,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#structured-output-and-coldwarm-diagnostics"
+  },
+  {
+    "bundle": "a2-execution-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 82,
+    "inventoried_bytes": 240234658,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#structured-output-and-coldwarm-diagnostics"
+  },
+  {
+    "bundle": "a2-go067-receipt-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 16,
+    "inventoried_bytes": 403336,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#structured-output-and-coldwarm-diagnostics"
+  },
+  {
+    "bundle": "a2-preparation-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 1734,
+    "inventoried_bytes": 89661834,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#structured-output-and-coldwarm-diagnostics"
+  },
+  {
+    "bundle": "a2-readings-063-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 23,
+    "inventoried_bytes": 1136622,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#structured-output-and-coldwarm-diagnostics"
+  },
+  {
+    "bundle": "a3-design-guard-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 130,
+    "inventoried_bytes": 2490388,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#structured-output-and-coldwarm-diagnostics"
+  },
+  {
+    "bundle": "a3-diagnostic-results-20261103",
+    "category": "custom-cli",
+    "inventoried_files": 124,
+    "inventoried_bytes": 71314786,
+    "disposition": "Selected named primary result exported; operational and duplicate payloads withheld",
+    "public_report": "research/2026-report.md#structured-output-and-coldwarm-diagnostics"
+  },
+  {
+    "bundle": "a3-executor-preparation-20261102",
+    "category": "custom-cli",
+    "inventoried_files": 27,
+    "inventoried_bytes": 40154965,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#structured-output-and-coldwarm-diagnostics"
+  },
+  {
+    "bundle": "a3-go095-receipt-20261103",
+    "category": "custom-cli",
+    "inventoried_files": 40,
+    "inventoried_bytes": 523757,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#structured-output-and-coldwarm-diagnostics"
+  },
+  {
+    "bundle": "api-adapter-123-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 27,
+    "inventoried_bytes": 427323,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "api-adapter-123-delivery-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 13,
+    "inventoried_bytes": 45323,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "api-adapter-125-result-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 31,
+    "inventoried_bytes": 175334,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "api-adapter-125-result-delivery-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 9,
+    "inventoried_bytes": 26942,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "api-workspace-128-delivery-20261105",
+    "category": "custom-cli",
+    "inventoried_files": 11,
+    "inventoried_bytes": 30687,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "api-workspace-130-result-20261105",
+    "category": "custom-cli",
+    "inventoried_files": 34,
+    "inventoried_bytes": 246550,
+    "disposition": "Selected named primary result exported; operational and duplicate payloads withheld",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "api-workspace-130-result-delivery-20261105",
+    "category": "custom-cli",
+    "inventoried_files": 10,
+    "inventoried_bytes": 29207,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "api-workspace-preparation-128-20261105",
+    "category": "custom-cli",
+    "inventoried_files": 30,
+    "inventoried_bytes": 466429,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "c-a2-prerequisite-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 13,
+    "inventoried_bytes": 140307,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-live-acceptance-design-20261031",
+    "category": "custom-cli",
+    "inventoried_files": 29,
+    "inventoried_bytes": 388189,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-live-preparation-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 590,
+    "inventoried_bytes": 4800145,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-v2-go076-blocked-receipt-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 22,
+    "inventoried_bytes": 340565,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-v2-go079-receipt-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 22,
+    "inventoried_bytes": 309115,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-v2-live-preparation-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 1281,
+    "inventoried_bytes": 16424843,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-v2-results-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 38,
+    "inventoried_bytes": 10454904,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-v3-go084-receipt-20261102",
+    "category": "custom-cli",
+    "inventoried_files": 25,
+    "inventoried_bytes": 423608,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-v3-live-preparation-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 30,
+    "inventoried_bytes": 6374750,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-v3-results-20261102",
+    "category": "custom-cli",
+    "inventoried_files": 47,
+    "inventoried_bytes": 6930228,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-v4-go090-receipt-20261102",
+    "category": "custom-cli",
+    "inventoried_files": 30,
+    "inventoried_bytes": 1709617,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-v4-results-20261102",
+    "category": "custom-cli",
+    "inventoried_files": 60,
+    "inventoried_bytes": 15093308,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-v5-preparation-20261103",
+    "category": "custom-cli",
+    "inventoried_files": 28,
+    "inventoried_bytes": 11183645,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c-v5-results-20261103",
+    "category": "custom-cli",
+    "inventoried_files": 87,
+    "inventoried_bytes": 66477174,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c4-087-missing3-redelivery",
+    "category": "custom-cli",
+    "inventoried_files": 3,
+    "inventoried_bytes": 13603,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c4-preparation-20261102",
+    "category": "custom-cli",
+    "inventoried_files": 20,
+    "inventoried_bytes": 8248659,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c5-go104-receipt-20261103",
+    "category": "custom-cli",
+    "inventoried_files": 45,
+    "inventoried_bytes": 1610971,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c6-acceptance-117-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 23,
+    "inventoried_bytes": 97247,
+    "disposition": "Selected named primary result exported; operational and duplicate payloads withheld",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c6-go114-receipt-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 14,
+    "inventoried_bytes": 58601,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c6-live-delivery-review-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 5,
+    "inventoried_bytes": 49774,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c6-live-sample08-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 71,
+    "inventoried_bytes": 75853306,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "c6-preparation-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 87,
+    "inventoried_bytes": 26425632,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#vision-and-parentchild-reading"
+  },
+  {
+    "bundle": "deepseek-toolcall-evidence-20261026",
+    "category": "custom-cli",
+    "inventoried_files": 12,
+    "inventoried_bytes": 214512,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "deepseek-toolcall-evidence-20261026.zip",
+    "category": "custom-cli",
+    "inventoried_files": 1,
+    "inventoried_bytes": 66644,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "full-plan-20261103",
+    "category": "custom-cli",
+    "inventoried_files": 133,
+    "inventoried_bytes": 3067304,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "inbox-003-004-20261030-astra",
+    "category": "custom-cli",
+    "inventoried_files": 19,
+    "inventoried_bytes": 119370,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "inbox-005-20261030-astra",
+    "category": "custom-cli",
+    "inventoried_files": 10,
+    "inventoried_bytes": 24001,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "inbox-007-git-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 15,
+    "inventoried_bytes": 139065,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "inbox-072-073-completion-20261101",
+    "category": "custom-cli",
+    "inventoried_files": 55,
+    "inventoried_bytes": 9031372,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "inbox-087-preparation-receipt-20261102",
+    "category": "custom-cli",
+    "inventoried_files": 76,
+    "inventoried_bytes": 45733485,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "inbox-141-144-investigation-20261109",
+    "category": "custom-cli",
+    "inventoried_files": 16,
+    "inventoried_bytes": 542465,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "preparation-reviews-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 20,
+    "inventoried_bytes": 102714,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "resume-20261104-1517",
+    "category": "custom-cli",
+    "inventoried_files": 8,
+    "inventoried_bytes": 59072,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "route-b-041-operations-20261031",
+    "category": "custom-cli",
+    "inventoried_files": 32,
+    "inventoried_bytes": 1701662,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-acceptance-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 27,
+    "inventoried_bytes": 239592,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-auth-comparison-repair-20261031",
+    "category": "custom-cli",
+    "inventoried_files": 106,
+    "inventoried_bytes": 3287342,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-deliberate-invalid-plan-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 20,
+    "inventoried_bytes": 577922,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-deliberate-live-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 33,
+    "inventoried_bytes": 786275,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-deliberate-preparation-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 77,
+    "inventoried_bytes": 3414258,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-entry-promotion-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 42,
+    "inventoried_bytes": 2498459,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-gate-repair-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 64,
+    "inventoried_bytes": 3061063,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-gate-repair-live-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 55,
+    "inventoried_bytes": 1761458,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-live-039-execution-20261031",
+    "category": "custom-cli",
+    "inventoried_files": 178,
+    "inventoried_bytes": 31460740,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-live-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 50,
+    "inventoried_bytes": 3254134,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-live-execution-20261031",
+    "category": "custom-cli",
+    "inventoried_files": 36,
+    "inventoried_bytes": 1451028,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-live-plan-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 12,
+    "inventoried_bytes": 32921,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-preparation-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 43,
+    "inventoried_bytes": 1270298,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-production-execution-20261031",
+    "category": "custom-cli",
+    "inventoried_files": 462,
+    "inventoried_bytes": 22642398,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-production-handoff-20261031",
+    "category": "custom-cli",
+    "inventoried_files": 7,
+    "inventoried_bytes": 93333,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-production-preparation-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 153,
+    "inventoried_bytes": 23900785,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "route-b-restore-readiness-20261031",
+    "category": "custom-cli",
+    "inventoried_files": 224,
+    "inventoried_bytes": 7963731,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#stream-completion-and-controlled-changes"
+  },
+  {
+    "bundle": "stage1-adapters-119-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 25,
+    "inventoried_bytes": 1610164,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-adapters-119-delivery-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 10,
+    "inventoried_bytes": 42257,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-go150-preflight-hold-20261110",
+    "category": "custom-cli",
+    "inventoried_files": 12,
+    "inventoried_bytes": 105645,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-go159-preflight-hold-20261110",
+    "category": "custom-cli",
+    "inventoried_files": 28,
+    "inventoried_bytes": 556769,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-integration-117-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 31,
+    "inventoried_bytes": 907198,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-integration-117-delivery-review-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 4,
+    "inventoried_bytes": 66197,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-preparation-138-20261105",
+    "category": "custom-cli",
+    "inventoried_files": 26,
+    "inventoried_bytes": 4192914,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-preparation-138-delivery-20261105",
+    "category": "custom-cli",
+    "inventoried_files": 7,
+    "inventoried_bytes": 12213,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-progress-133-20261105",
+    "category": "custom-cli",
+    "inventoried_files": 22,
+    "inventoried_bytes": 993173,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-progress-133-delivery-20261105",
+    "category": "custom-cli",
+    "inventoried_files": 13,
+    "inventoried_bytes": 56829,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-repreparation-148-20261110",
+    "category": "custom-cli",
+    "inventoried_files": 25,
+    "inventoried_bytes": 5114638,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-repreparation-152-20261110",
+    "category": "custom-cli",
+    "inventoried_files": 53,
+    "inventoried_bytes": 6290174,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-repreparation-157-20261110",
+    "category": "custom-cli",
+    "inventoried_files": 33,
+    "inventoried_bytes": 7481046,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-repreparation-161-20261110",
+    "category": "custom-cli",
+    "inventoried_files": 65,
+    "inventoried_bytes": 8918290,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-repreparation-166-20261110",
+    "category": "custom-cli",
+    "inventoried_files": 38,
+    "inventoried_bytes": 10865704,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-repreparation-168-20261112",
+    "category": "custom-cli",
+    "inventoried_files": 69,
+    "inventoried_bytes": 12561556,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-result-154-20261110",
+    "category": "custom-cli",
+    "inventoried_files": 20,
+    "inventoried_bytes": 588899,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-result-163-20261110",
+    "category": "custom-cli",
+    "inventoried_files": 29,
+    "inventoried_bytes": 1260796,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-result-170-20261112",
+    "category": "custom-cli",
+    "inventoried_files": 32,
+    "inventoried_bytes": 1716918,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-result-177-20261113",
+    "category": "custom-cli",
+    "inventoried_files": 32,
+    "inventoried_bytes": 2078262,
+    "disposition": "Known credential-bearing bundle: contents not opened or published; surrounding technical status synthesized",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-local-result-186-20261113",
+    "category": "custom-cli",
+    "inventoried_files": 28,
+    "inventoried_bytes": 2097702,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-preparation-173-diagnostic-20261113",
+    "category": "custom-cli",
+    "inventoried_files": 20,
+    "inventoried_bytes": 4394901,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-preparation-173-diagnostic-delivery-20261113",
+    "category": "custom-cli",
+    "inventoried_files": 3,
+    "inventoried_bytes": 9766,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-preparation-175-20261113",
+    "category": "custom-cli",
+    "inventoried_files": 83,
+    "inventoried_bytes": 7018330,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-preparation-184-20261113",
+    "category": "custom-cli",
+    "inventoried_files": 81,
+    "inventoried_bytes": 24882003,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-preparation-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 29,
+    "inventoried_bytes": 228370,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-receipt-119-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 4,
+    "inventoried_bytes": 12539,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-receipt-121-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 16,
+    "inventoried_bytes": 75520,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-receipt-121-delivery-20261104",
+    "category": "custom-cli",
+    "inventoried_files": 4,
+    "inventoried_bytes": 5494,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-reprepare-146-input-audit-20261110",
+    "category": "custom-cli",
+    "inventoried_files": 15,
+    "inventoried_bytes": 336954,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "stage1-tui-operations-design-20261105",
+    "category": "custom-cli",
+    "inventoried_files": 21,
+    "inventoried_bytes": 552907,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#integration-and-unfinished-work"
+  },
+  {
+    "bundle": "strata-cli-2026-10-25",
+    "category": "custom-cli",
+    "inventoried_files": 9,
+    "inventoried_bytes": 2002738,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "strata-reading-post-acceptance-20261030",
+    "category": "custom-cli",
+    "inventoried_files": 11,
+    "inventoried_bytes": 106984,
+    "disposition": "Selected named primary result exported; operational and duplicate payloads withheld",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "windows-reload-memory-20261025",
+    "category": "custom-cli",
+    "inventoried_files": 7,
+    "inventoried_bytes": 75320,
+    "disposition": "Selected named primary result exported; operational and duplicate payloads withheld",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "strata-headroom12-20261026",
+    "category": "engine-and-workflows",
+    "inventoried_files": 14,
+    "inventoried_bytes": 129559,
+    "disposition": "Selected named primary result exported; operational and duplicate payloads withheld",
+    "public_report": "research/2026-report.md#memory-headroom"
+  },
+  {
+    "bundle": "strata-headroom19-20261026",
+    "category": "engine-and-workflows",
+    "inventoried_files": 44,
+    "inventoried_bytes": 2171335,
+    "disposition": "Selected named primary result exported; operational and duplicate payloads withheld",
+    "public_report": "research/2026-report.md#memory-headroom"
+  },
+  {
+    "bundle": "strata-native-vision-20261026",
+    "category": "engine-and-workflows",
+    "inventoried_files": 240,
+    "inventoried_bytes": 8628571,
+    "disposition": "Selected named primary result exported; operational and duplicate payloads withheld",
+    "public_report": "research/2026-report.md"
+  },
+  {
+    "bundle": "strata-pdf19-20261026",
+    "category": "engine-and-workflows",
+    "inventoried_files": 323,
+    "inventoried_bytes": 48680634,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#pdf-workflow"
+  },
+  {
+    "bundle": "strata-pdf19-final-20261026",
+    "category": "engine-and-workflows",
+    "inventoried_files": 547,
+    "inventoried_bytes": 62887336,
+    "disposition": "Selected named primary result exported; operational and duplicate payloads withheld",
+    "public_report": "research/2026-report.md#pdf-workflow"
+  },
+  {
+    "bundle": "strata-production-headroom19-20261026",
+    "category": "engine-and-workflows",
+    "inventoried_files": 43,
+    "inventoried_bytes": 278240,
+    "disposition": "Inventory only; related research-family synthesis linked. Nested payload not individually audited for publication.",
+    "public_report": "research/2026-report.md#memory-headroom"
+  },
+  {
+    "bundle": "consolidated-20261026-export",
+    "category": "preservation-copy",
+    "inventoried_files": 1003,
+    "inventoried_bytes": 85972664,
+    "disposition": "Duplicate preservation export; findings published from named primary records",
+    "public_report": "research/2026-report.md"
+  }
+]

@@ -1,0 +1,1020 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "archived_observation_selected_fields",
+  "new_inference_run": false,
+  "source_ids": [
+    "S05"
+  ],
+  "limitations": [
+    "Historical DeepSeek reload observation, not a current Strata memory-leak diagnosis.",
+    "Private allocation, resident memory, mapped files, and system available RAM are different quantities.",
+    "The full raw time series remains on the original measurement workstation."
+  ],
+  "data": {
+    "schema_version": 1,
+    "controller_result_present": true,
+    "controller_result_metadata": {
+      "elapsed_seconds": 329.9558837000004,
+      "generation_requests": 0,
+      "configuration_changes": 0,
+      "qwen_operations": 0,
+      "api_restart_planned": false,
+      "emergency_api_stop": false,
+      "api_generation_request_counts_unchanged": true,
+      "original_operating_state_restored": true
+    },
+    "reload_operation_duration_seconds": 20.784788000004482,
+    "phases": {
+      "before_idle": {
+        "complete": true,
+        "nominal_duration_s": 30,
+        "actual_window_duration_s": 31.013269,
+        "hardware_metrics": {
+          "PageFaultsPersec": {
+            "n": 18,
+            "min": 52098,
+            "median": 61157.0,
+            "max": 254861
+          },
+          "PageReadsPersec": {
+            "n": 18,
+            "min": 0,
+            "median": 0.0,
+            "max": 0
+          },
+          "PagesInputPersec": {
+            "n": 18,
+            "min": 0,
+            "median": 0.0,
+            "max": 0
+          },
+          "PagesOutputPersec": {
+            "n": 18,
+            "min": 0,
+            "median": 0.0,
+            "max": 0
+          },
+          "available_GiB": {
+            "n": 18,
+            "min": 74.16642761230469,
+            "median": 74.2222900390625,
+            "max": 74.23758697509766
+          },
+          "commit_limit_GiB": {
+            "n": 18,
+            "min": 191.69118881225586,
+            "median": 191.69118881225586,
+            "max": 191.69118881225586
+          },
+          "free_zero_GiB": {
+            "n": 18,
+            "min": 0.005329132080078125,
+            "median": 0.023479461669921875,
+            "max": 0.06340789794921875
+          },
+          "gpu_power_W": {
+            "n": 18,
+            "min": 31.05,
+            "median": 31.615000000000002,
+            "max": 32.48
+          },
+          "gpu_temperature_C": {
+            "n": 18,
+            "min": 33.0,
+            "median": 33.0,
+            "max": 33.0
+          },
+          "gpu_used_MiB": {
+            "n": 18,
+            "min": 21992.0,
+            "median": 21992.0,
+            "max": 21992.0
+          },
+          "modified_GiB": {
+            "n": 18,
+            "min": 0.19356918334960938,
+            "median": 0.19421005249023438,
+            "max": 0.19491195678710938
+          },
+          "nonpaged_pool_GiB": {
+            "n": 18,
+            "min": 1.2784538269042969,
+            "median": 1.2803306579589844,
+            "max": 1.2831573486328125
+          },
+          "paged_pool_GiB": {
+            "n": 18,
+            "min": 2.267864227294922,
+            "median": 2.268451690673828,
+            "max": 2.2688751220703125
+          },
+          "pagefile_actual_used_GiB": {
+            "n": 18,
+            "min": 25.4189453125,
+            "median": 25.419921875,
+            "max": 25.419921875
+          },
+          "pagefile_allocated_GiB": {
+            "n": 18,
+            "min": 64.0,
+            "median": 64.0,
+            "max": 64.0
+          },
+          "standby_GiB": {
+            "n": 18,
+            "min": 74.1269416809082,
+            "median": 74.17848587036133,
+            "max": 74.22356796264648
+          },
+          "system_cache_GiB": {
+            "n": 18,
+            "min": 0.29633331298828125,
+            "median": 0.2977123260498047,
+            "max": 0.2995796203613281
+          },
+          "system_commit_GiB": {
+            "n": 18,
+            "min": 111.56250381469727,
+            "median": 111.57947158813477,
+            "max": 111.63582992553711
+          }
+        },
+        "engine_working_set_GiB": {
+          "n": 29,
+          "min": 2.0156021118164062,
+          "median": 2.0156021118164062,
+          "max": 2.0156021118164062
+        },
+        "engine_private_commit_GiB": {
+          "n": 29,
+          "min": 81.41445541381836,
+          "median": 81.41445541381836,
+          "max": 81.41445541381836
+        }
+      },
+      "both_unloaded": {
+        "complete": true,
+        "nominal_duration_s": 20,
+        "actual_window_duration_s": 20.011065,
+        "hardware_metrics": {
+          "PageFaultsPersec": {
+            "n": 11,
+            "min": 55653,
+            "median": 67303,
+            "max": 168921
+          },
+          "PageReadsPersec": {
+            "n": 11,
+            "min": 0,
+            "median": 0,
+            "max": 3
+          },
+          "PagesInputPersec": {
+            "n": 11,
+            "min": 0,
+            "median": 0,
+            "max": 3
+          },
+          "PagesOutputPersec": {
+            "n": 11,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "available_GiB": {
+            "n": 11,
+            "min": 86.73303604125977,
+            "median": 98.97562408447266,
+            "max": 110.57365036010742
+          },
+          "commit_limit_GiB": {
+            "n": 11,
+            "min": 191.69118881225586,
+            "median": 191.69118881225586,
+            "max": 191.69118881225586
+          },
+          "free_zero_GiB": {
+            "n": 11,
+            "min": 55.63822555541992,
+            "median": 67.88103866577148,
+            "max": 79.48089599609375
+          },
+          "gpu_power_W": {
+            "n": 11,
+            "min": 30.31,
+            "median": 31.02,
+            "max": 31.84
+          },
+          "gpu_temperature_C": {
+            "n": 11,
+            "min": 33.0,
+            "median": 33.0,
+            "max": 33.0
+          },
+          "gpu_used_MiB": {
+            "n": 11,
+            "min": 2044.0,
+            "median": 2044.0,
+            "max": 2044.0
+          },
+          "modified_GiB": {
+            "n": 11,
+            "min": 0.17966079711914062,
+            "median": 0.19420623779296875,
+            "max": 0.19477081298828125
+          },
+          "nonpaged_pool_GiB": {
+            "n": 11,
+            "min": 0.9060249328613281,
+            "median": 1.0731773376464844,
+            "max": 1.2300224304199219
+          },
+          "paged_pool_GiB": {
+            "n": 11,
+            "min": 1.4900665283203125,
+            "median": 1.490692138671875,
+            "max": 1.4909744262695312
+          },
+          "pagefile_actual_used_GiB": {
+            "n": 11,
+            "min": 0.9580078125,
+            "median": 0.9609375,
+            "max": 0.9609375
+          },
+          "pagefile_allocated_GiB": {
+            "n": 11,
+            "min": 64.0,
+            "median": 64.0,
+            "max": 64.0
+          },
+          "standby_GiB": {
+            "n": 11,
+            "min": 31.092754364013672,
+            "median": 31.094585418701172,
+            "max": 31.095844268798828
+          },
+          "system_cache_GiB": {
+            "n": 11,
+            "min": 0.13605117797851562,
+            "median": 0.13719940185546875,
+            "max": 0.13849258422851562
+          },
+          "system_commit_GiB": {
+            "n": 11,
+            "min": 28.992843627929688,
+            "median": 29.16004180908203,
+            "max": 29.344459533691406
+          }
+        },
+        "engine_working_set_GiB": {
+          "n": 0
+        },
+        "engine_private_commit_GiB": {
+          "n": 0
+        }
+      },
+      "reloaded_0_30s": {
+        "complete": true,
+        "nominal_duration_s": 30,
+        "actual_window_duration_s": 31.058967,
+        "hardware_metrics": {
+          "PageFaultsPersec": {
+            "n": 17,
+            "min": 52494,
+            "median": 73538,
+            "max": 178532
+          },
+          "PageReadsPersec": {
+            "n": 17,
+            "min": 0,
+            "median": 0,
+            "max": 3
+          },
+          "PagesInputPersec": {
+            "n": 17,
+            "min": 0,
+            "median": 0,
+            "max": 3
+          },
+          "PagesOutputPersec": {
+            "n": 17,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "available_GiB": {
+            "n": 17,
+            "min": 50.816734313964844,
+            "median": 50.8404655456543,
+            "max": 50.855648040771484
+          },
+          "commit_limit_GiB": {
+            "n": 17,
+            "min": 191.69118881225586,
+            "median": 191.69118881225586,
+            "max": 191.69118881225586
+          },
+          "free_zero_GiB": {
+            "n": 17,
+            "min": 19.55893325805664,
+            "median": 19.57757568359375,
+            "max": 19.59151840209961
+          },
+          "gpu_power_W": {
+            "n": 17,
+            "min": 30.78,
+            "median": 31.43,
+            "max": 112.94
+          },
+          "gpu_temperature_C": {
+            "n": 17,
+            "min": 34.0,
+            "median": 34.0,
+            "max": 37.0
+          },
+          "gpu_used_MiB": {
+            "n": 17,
+            "min": 21848.0,
+            "median": 21848.0,
+            "max": 21861.0
+          },
+          "modified_GiB": {
+            "n": 17,
+            "min": 0.19173049926757812,
+            "median": 0.1930999755859375,
+            "max": 0.19335556030273438
+          },
+          "nonpaged_pool_GiB": {
+            "n": 17,
+            "min": 0.91363525390625,
+            "median": 0.9156990051269531,
+            "max": 0.9171218872070312
+          },
+          "paged_pool_GiB": {
+            "n": 17,
+            "min": 2.2678565979003906,
+            "median": 2.2684783935546875,
+            "max": 2.2689285278320312
+          },
+          "pagefile_actual_used_GiB": {
+            "n": 17,
+            "min": 0.955078125,
+            "median": 0.9560546875,
+            "max": 0.9560546875
+          },
+          "pagefile_allocated_GiB": {
+            "n": 17,
+            "min": 64.0,
+            "median": 64.0,
+            "max": 64.0
+          },
+          "standby_GiB": {
+            "n": 17,
+            "min": 31.257801055908203,
+            "median": 31.264129638671875,
+            "max": 31.265907287597656
+          },
+          "system_cache_GiB": {
+            "n": 17,
+            "min": 0.2934913635253906,
+            "median": 0.2948646545410156,
+            "max": 0.29625701904296875
+          },
+          "system_commit_GiB": {
+            "n": 17,
+            "min": 111.0840072631836,
+            "median": 111.10514068603516,
+            "max": 111.14287185668945
+          }
+        },
+        "engine_working_set_GiB": {
+          "n": 29,
+          "min": 59.246097564697266,
+          "median": 59.24613952636719,
+          "max": 59.24613952636719
+        },
+        "engine_private_commit_GiB": {
+          "n": 29,
+          "min": 81.26738739013672,
+          "median": 81.26741409301758,
+          "max": 81.26741409301758
+        }
+      },
+      "reloaded_30_120s": {
+        "complete": true,
+        "nominal_duration_s": 90,
+        "actual_window_duration_s": 90.990466,
+        "hardware_metrics": {
+          "PageFaultsPersec": {
+            "n": 52,
+            "min": 49457,
+            "median": 66647.5,
+            "max": 245893
+          },
+          "PageReadsPersec": {
+            "n": 52,
+            "min": 0,
+            "median": 0.0,
+            "max": 7
+          },
+          "PagesInputPersec": {
+            "n": 52,
+            "min": 0,
+            "median": 0.0,
+            "max": 7
+          },
+          "PagesOutputPersec": {
+            "n": 52,
+            "min": 0,
+            "median": 0.0,
+            "max": 0
+          },
+          "available_GiB": {
+            "n": 52,
+            "min": 50.75649642944336,
+            "median": 50.790754318237305,
+            "max": 51.754356384277344
+          },
+          "commit_limit_GiB": {
+            "n": 52,
+            "min": 191.69118881225586,
+            "median": 191.69118881225586,
+            "max": 191.69118881225586
+          },
+          "free_zero_GiB": {
+            "n": 52,
+            "min": 19.193862915039062,
+            "median": 19.523462295532227,
+            "max": 19.60839080810547
+          },
+          "gpu_power_W": {
+            "n": 52,
+            "min": 30.42,
+            "median": 31.415,
+            "max": 34.49
+          },
+          "gpu_temperature_C": {
+            "n": 52,
+            "min": 33.0,
+            "median": 34.0,
+            "max": 34.0
+          },
+          "gpu_used_MiB": {
+            "n": 52,
+            "min": 21859.0,
+            "median": 21861.0,
+            "max": 21869.0
+          },
+          "modified_GiB": {
+            "n": 52,
+            "min": 0.19331741333007812,
+            "median": 0.1953601837158203,
+            "max": 1.9557762145996094
+          },
+          "nonpaged_pool_GiB": {
+            "n": 52,
+            "min": 0.9136505126953125,
+            "median": 0.9154338836669922,
+            "max": 0.9238052368164062
+          },
+          "paged_pool_GiB": {
+            "n": 52,
+            "min": 2.267963409423828,
+            "median": 2.2686920166015625,
+            "max": 2.269817352294922
+          },
+          "pagefile_actual_used_GiB": {
+            "n": 52,
+            "min": 0.955078125,
+            "median": 0.955078125,
+            "max": 0.9765625
+          },
+          "pagefile_allocated_GiB": {
+            "n": 52,
+            "min": 64.0,
+            "median": 64.0,
+            "max": 64.0
+          },
+          "standby_GiB": {
+            "n": 52,
+            "min": 31.25763702392578,
+            "median": 31.259418487548828,
+            "max": 32.55501937866211
+          },
+          "system_cache_GiB": {
+            "n": 52,
+            "min": 0.2931327819824219,
+            "median": 0.29540252685546875,
+            "max": 0.29737091064453125
+          },
+          "system_commit_GiB": {
+            "n": 52,
+            "min": 111.14464569091797,
+            "median": 111.17886734008789,
+            "max": 111.2140884399414
+          }
+        },
+        "engine_working_set_GiB": {
+          "n": 85,
+          "min": 59.24604797363281,
+          "median": 59.24608612060547,
+          "max": 59.24613952636719
+        },
+        "engine_private_commit_GiB": {
+          "n": 85,
+          "min": 81.26725769042969,
+          "median": 81.2673225402832,
+          "max": 81.26741409301758
+        }
+      },
+      "reloaded_120_240s": {
+        "complete": true,
+        "nominal_duration_s": 120,
+        "actual_window_duration_s": 120.113805,
+        "hardware_metrics": {
+          "PageFaultsPersec": {
+            "n": 69,
+            "min": 49096,
+            "median": 70368,
+            "max": 260936
+          },
+          "PageReadsPersec": {
+            "n": 69,
+            "min": 0,
+            "median": 0,
+            "max": 104
+          },
+          "PagesInputPersec": {
+            "n": 69,
+            "min": 0,
+            "median": 0,
+            "max": 1678
+          },
+          "PagesOutputPersec": {
+            "n": 69,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "available_GiB": {
+            "n": 69,
+            "min": 51.59430694580078,
+            "median": 51.65911102294922,
+            "max": 51.75531768798828
+          },
+          "commit_limit_GiB": {
+            "n": 69,
+            "min": 191.69118881225586,
+            "median": 191.69118881225586,
+            "max": 191.69118881225586
+          },
+          "free_zero_GiB": {
+            "n": 69,
+            "min": 19.060283660888672,
+            "median": 19.107933044433594,
+            "max": 19.20111846923828
+          },
+          "gpu_power_W": {
+            "n": 69,
+            "min": 30.57,
+            "median": 31.64,
+            "max": 64.4
+          },
+          "gpu_temperature_C": {
+            "n": 69,
+            "min": 33.0,
+            "median": 33.0,
+            "max": 35.0
+          },
+          "gpu_used_MiB": {
+            "n": 69,
+            "min": 21859.0,
+            "median": 21862.0,
+            "max": 21864.0
+          },
+          "modified_GiB": {
+            "n": 69,
+            "min": 0.7941322326660156,
+            "median": 0.795166015625,
+            "max": 0.8089942932128906
+          },
+          "nonpaged_pool_GiB": {
+            "n": 69,
+            "min": 0.9195137023925781,
+            "median": 0.9217872619628906,
+            "max": 0.9299812316894531
+          },
+          "paged_pool_GiB": {
+            "n": 69,
+            "min": 2.2680206298828125,
+            "median": 2.268756866455078,
+            "max": 2.270496368408203
+          },
+          "pagefile_actual_used_GiB": {
+            "n": 69,
+            "min": 0.9755859375,
+            "median": 0.9755859375,
+            "max": 0.9765625
+          },
+          "pagefile_allocated_GiB": {
+            "n": 69,
+            "min": 64.0,
+            "median": 64.0,
+            "max": 64.0
+          },
+          "standby_GiB": {
+            "n": 69,
+            "min": 32.53402328491211,
+            "median": 32.549678802490234,
+            "max": 32.558807373046875
+          },
+          "system_cache_GiB": {
+            "n": 69,
+            "min": 0.29341888427734375,
+            "median": 0.29677581787109375,
+            "max": 0.30019378662109375
+          },
+          "system_commit_GiB": {
+            "n": 69,
+            "min": 111.21041107177734,
+            "median": 111.2914810180664,
+            "max": 111.34524536132812
+          }
+        },
+        "engine_working_set_GiB": {
+          "n": 112,
+          "min": 59.24604797363281,
+          "median": 59.24604797363281,
+          "max": 59.24604797363281
+        },
+        "engine_private_commit_GiB": {
+          "n": 112,
+          "min": 81.26725769042969,
+          "median": 81.26725769042969,
+          "max": 81.26725769042969
+        }
+      }
+    },
+    "regions": {
+      "before": {
+        "complete_scan": true,
+        "working_set_GiB": 2.0156021118164062,
+        "private_working_set_GiB": 1.7987174987792969,
+        "private_commit_GiB": 81.41445541381836,
+        "shared_commit_GiB": 0.011135101318359375,
+        "aggregate_by_state_and_type": {
+          "MEM_FREE": {
+            "NOT_APPLICABLE": {
+              "bytes": 139704496812032,
+              "regions": 288
+            }
+          },
+          "MEM_COMMIT": {
+            "MEM_PRIVATE": {
+              "bytes": 85436407808,
+              "regions": 1212
+            },
+            "MEM_MAPPED": {
+              "bytes": 803853574144,
+              "regions": 114
+            }
+          },
+          "MEM_RESERVE": {
+            "MEM_PRIVATE": {
+              "bytes": 142895104000,
+              "regions": 174
+            },
+            "MEM_MAPPED": {
+              "bytes": 22667264,
+              "regions": 3
+            }
+          }
+        },
+        "largest_private_region": {
+          "size_bytes": 60293120000
+        },
+        "sampling_total_entries": 94267
+      },
+      "after-load": {
+        "complete_scan": true,
+        "working_set_GiB": 59.246097564697266,
+        "private_working_set_GiB": 59.02939987182617,
+        "private_commit_GiB": 81.26738739013672,
+        "shared_commit_GiB": 0.011135101318359375,
+        "aggregate_by_state_and_type": {
+          "MEM_FREE": {
+            "NOT_APPLICABLE": {
+              "bytes": 139704635199488,
+              "regions": 264
+            }
+          },
+          "MEM_COMMIT": {
+            "MEM_PRIVATE": {
+              "bytes": 85278867456,
+              "regions": 1231
+            },
+            "MEM_MAPPED": {
+              "bytes": 803853574144,
+              "regions": 114
+            }
+          },
+          "MEM_RESERVE": {
+            "MEM_PRIVATE": {
+              "bytes": 142914256896,
+              "regions": 176
+            },
+            "MEM_MAPPED": {
+              "bytes": 22667264,
+              "regions": 3
+            }
+          }
+        },
+        "largest_private_region": {
+          "size_bytes": 60293120000
+        },
+        "sampling_total_entries": 94267
+      },
+      "after-30s": {
+        "complete_scan": true,
+        "working_set_GiB": 59.24613952636719,
+        "private_working_set_GiB": 59.02943420410156,
+        "private_commit_GiB": 81.26741409301758,
+        "shared_commit_GiB": 0.011135101318359375,
+        "aggregate_by_state_and_type": {
+          "MEM_FREE": {
+            "NOT_APPLICABLE": {
+              "bytes": 139704634150912,
+              "regions": 264
+            }
+          },
+          "MEM_COMMIT": {
+            "MEM_PRIVATE": {
+              "bytes": 85278892032,
+              "regions": 1234
+            },
+            "MEM_MAPPED": {
+              "bytes": 803853574144,
+              "regions": 114
+            }
+          },
+          "MEM_RESERVE": {
+            "MEM_PRIVATE": {
+              "bytes": 142915280896,
+              "regions": 178
+            },
+            "MEM_MAPPED": {
+              "bytes": 22667264,
+              "regions": 3
+            }
+          }
+        },
+        "largest_private_region": {
+          "size_bytes": 60293120000
+        },
+        "sampling_total_entries": 94267
+      },
+      "after-120s": {
+        "complete_scan": true,
+        "working_set_GiB": 59.24604797363281,
+        "private_working_set_GiB": 59.02934265136719,
+        "private_commit_GiB": 81.26725769042969,
+        "shared_commit_GiB": 0.011135101318359375,
+        "aggregate_by_state_and_type": {
+          "MEM_FREE": {
+            "NOT_APPLICABLE": {
+              "bytes": 139704639393792,
+              "regions": 266
+            }
+          },
+          "MEM_COMMIT": {
+            "MEM_PRIVATE": {
+              "bytes": 85278732288,
+              "regions": 1225
+            },
+            "MEM_MAPPED": {
+              "bytes": 803853574144,
+              "regions": 114
+            }
+          },
+          "MEM_RESERVE": {
+            "MEM_PRIVATE": {
+              "bytes": 142910197760,
+              "regions": 174
+            },
+            "MEM_MAPPED": {
+              "bytes": 22667264,
+              "regions": 3
+            }
+          }
+        },
+        "largest_private_region": {
+          "size_bytes": 60293120000
+        },
+        "sampling_total_entries": 94267
+      }
+    },
+    "matched_snapshot_comparisons": {
+      "before": {
+        "midpoint_distance_seconds": 1.084373,
+        "hardware": {
+          "available_GiB": 74.23147583007812,
+          "system_commit_GiB": 111.56827545166016,
+          "commit_limit_GiB": 191.69118881225586,
+          "modified_GiB": 0.194305419921875,
+          "paged_pool_GiB": 2.268665313720703,
+          "nonpaged_pool_GiB": 1.2793846130371094,
+          "free_zero_GiB": 0.00899505615234375,
+          "system_cache_GiB": 0.29737091064453125,
+          "standby_GiB": 74.22248077392578,
+          "pagefile_actual_used_GiB": 25.419921875,
+          "pagefile_allocated_GiB": 64.0,
+          "PagesInputPersec": 0,
+          "PagesOutputPersec": 0,
+          "PageReadsPersec": 0,
+          "PageFaultsPersec": 153097,
+          "gpu_used_MiB": 21992.0,
+          "gpu_temperature_C": 33.0,
+          "gpu_power_W": 32.13
+        },
+        "engine": {
+          "working_set_GiB": 2.0156021118164062,
+          "private_working_set_GiB": 1.7987174987792969,
+          "private_commit_GiB": 81.41445541381836
+        }
+      },
+      "after-load": {
+        "midpoint_distance_seconds": 2.425006,
+        "hardware": {
+          "available_GiB": 50.84919738769531,
+          "system_commit_GiB": 111.08517456054688,
+          "commit_limit_GiB": 191.69118881225586,
+          "modified_GiB": 0.19173049926757812,
+          "paged_pool_GiB": 2.2684783935546875,
+          "nonpaged_pool_GiB": 0.9170761108398438,
+          "free_zero_GiB": 19.5836181640625,
+          "system_cache_GiB": 0.2935523986816406,
+          "standby_GiB": 31.265579223632812,
+          "pagefile_actual_used_GiB": 0.9560546875,
+          "pagefile_allocated_GiB": 64.0,
+          "PagesInputPersec": 0,
+          "PagesOutputPersec": 0,
+          "PageReadsPersec": 0,
+          "PageFaultsPersec": 54078,
+          "gpu_used_MiB": 21848.0,
+          "gpu_temperature_C": 34.0,
+          "gpu_power_W": 31.24
+        },
+        "engine": {
+          "working_set_GiB": 59.246097564697266,
+          "private_working_set_GiB": 59.02939987182617,
+          "private_commit_GiB": 81.26738739013672
+        }
+      },
+      "after-30s": {
+        "midpoint_distance_seconds": 2.422361,
+        "hardware": {
+          "available_GiB": 50.815391540527344,
+          "system_commit_GiB": 111.1484260559082,
+          "commit_limit_GiB": 191.69118881225586,
+          "modified_GiB": 0.19331741333007812,
+          "paged_pool_GiB": 2.2689170837402344,
+          "nonpaged_pool_GiB": 0.9137039184570312,
+          "free_zero_GiB": 19.55557632446289,
+          "system_cache_GiB": 0.2944183349609375,
+          "standby_GiB": 31.259815216064453,
+          "pagefile_actual_used_GiB": 0.955078125,
+          "pagefile_allocated_GiB": 64.0,
+          "PagesInputPersec": 0,
+          "PagesOutputPersec": 0,
+          "PageReadsPersec": 0,
+          "PageFaultsPersec": 55071,
+          "gpu_used_MiB": 21861.0,
+          "gpu_temperature_C": 34.0,
+          "gpu_power_W": 34.49
+        },
+        "engine": {
+          "working_set_GiB": 59.24613952636719,
+          "private_working_set_GiB": 59.02943420410156,
+          "private_commit_GiB": 81.26741409301758
+        }
+      },
+      "after-120s": {
+        "midpoint_distance_seconds": 1.519216,
+        "hardware": {
+          "available_GiB": 51.75531768798828,
+          "system_commit_GiB": 111.21041107177734,
+          "commit_limit_GiB": 191.69118881225586,
+          "modified_GiB": 0.7960853576660156,
+          "paged_pool_GiB": 2.268840789794922,
+          "nonpaged_pool_GiB": 0.92236328125,
+          "free_zero_GiB": 19.20111846923828,
+          "system_cache_GiB": 0.29521942138671875,
+          "standby_GiB": 32.55419921875,
+          "pagefile_actual_used_GiB": 0.9765625,
+          "pagefile_allocated_GiB": 64.0,
+          "PagesInputPersec": 0,
+          "PagesOutputPersec": 0,
+          "PageReadsPersec": 0,
+          "PageFaultsPersec": 69979,
+          "gpu_used_MiB": 21859.0,
+          "gpu_temperature_C": 34.0,
+          "gpu_power_W": 32.3
+        },
+        "engine": {
+          "working_set_GiB": 59.24604797363281,
+          "private_working_set_GiB": 59.02934265136719,
+          "private_commit_GiB": 81.26725769042969
+        }
+      }
+    },
+    "single_snapshot_deltas": {
+      "after-load_minus_before": {
+        "hardware_metric_deltas": {
+          "available_GiB": -23.382278442382812,
+          "system_commit_GiB": -0.48310089111328125,
+          "commit_limit_GiB": 0.0,
+          "modified_GiB": -0.002574920654296875,
+          "paged_pool_GiB": -0.000186920166015625,
+          "nonpaged_pool_GiB": -0.3623085021972656,
+          "free_zero_GiB": 19.574623107910156,
+          "system_cache_GiB": -0.003818511962890625,
+          "standby_GiB": -42.95690155029297,
+          "pagefile_actual_used_GiB": -24.4638671875,
+          "pagefile_allocated_GiB": 0.0,
+          "PagesInputPersec": 0,
+          "PagesOutputPersec": 0,
+          "PageReadsPersec": 0,
+          "PageFaultsPersec": -99019,
+          "gpu_used_MiB": -144.0,
+          "gpu_temperature_C": 1.0,
+          "gpu_power_W": -0.8900000000000041
+        },
+        "engine_metric_deltas": {
+          "working_set_GiB": 57.23049545288086,
+          "private_working_set_GiB": 57.230682373046875,
+          "private_commit_GiB": -0.14706802368164062
+        }
+      },
+      "after-30s_minus_before": {
+        "hardware_metric_deltas": {
+          "available_GiB": -23.41608428955078,
+          "system_commit_GiB": -0.4198493957519531,
+          "commit_limit_GiB": 0.0,
+          "modified_GiB": -0.000988006591796875,
+          "paged_pool_GiB": 0.00025177001953125,
+          "nonpaged_pool_GiB": -0.3656806945800781,
+          "free_zero_GiB": 19.546581268310547,
+          "system_cache_GiB": -0.00295257568359375,
+          "standby_GiB": -42.96266555786133,
+          "pagefile_actual_used_GiB": -24.46484375,
+          "pagefile_allocated_GiB": 0.0,
+          "PagesInputPersec": 0,
+          "PagesOutputPersec": 0,
+          "PageReadsPersec": 0,
+          "PageFaultsPersec": -98026,
+          "gpu_used_MiB": -131.0,
+          "gpu_temperature_C": 1.0,
+          "gpu_power_W": 2.3599999999999994
+        },
+        "engine_metric_deltas": {
+          "working_set_GiB": 57.23053741455078,
+          "private_working_set_GiB": 57.230716705322266,
+          "private_commit_GiB": -0.14704132080078125
+        }
+      },
+      "after-120s_minus_before": {
+        "hardware_metric_deltas": {
+          "available_GiB": -22.476158142089844,
+          "system_commit_GiB": -0.3578643798828125,
+          "commit_limit_GiB": 0.0,
+          "modified_GiB": 0.6017799377441406,
+          "paged_pool_GiB": 0.00017547607421875,
+          "nonpaged_pool_GiB": -0.3570213317871094,
+          "free_zero_GiB": 19.192123413085938,
+          "system_cache_GiB": -0.0021514892578125,
+          "standby_GiB": -41.66828155517578,
+          "pagefile_actual_used_GiB": -24.443359375,
+          "pagefile_allocated_GiB": 0.0,
+          "PagesInputPersec": 0,
+          "PagesOutputPersec": 0,
+          "PageReadsPersec": 0,
+          "PageFaultsPersec": -83118,
+          "gpu_used_MiB": -133.0,
+          "gpu_temperature_C": 1.0,
+          "gpu_power_W": 0.1699999999999946
+        },
+        "engine_metric_deltas": {
+          "working_set_GiB": 57.230445861816406,
+          "private_working_set_GiB": 57.23062515258789,
+          "private_commit_GiB": -0.14719772338867188
+        }
+      }
+    },
+    "all_capture_gpu_temperature_C": {
+      "n": 192,
+      "min": 33.0,
+      "median": 33.0,
+      "max": 37.0
+    }
+  }
+}

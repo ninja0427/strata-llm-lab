@@ -1,0 +1,162 @@
+[
+  {
+    "id": "S01",
+    "title": "Headroom 12 GiB aborted trial",
+    "study_date": "2026-10-26",
+    "original_sha256": "7cf34791fbbb3b1985b2f93c259efa4d86c7c28005aa7fde9ab059e227dcaef6",
+    "original_bytes": 3757,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S02",
+    "title": "Headroom 19 GiB follow-up result",
+    "study_date": "2026-10-26",
+    "original_sha256": "0ccbbcab93c9d4c077907747a33b056207aebfc0cd0f092b8c2bd20b80cf3106",
+    "original_bytes": 198270,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S03",
+    "title": "PDF final performance and non-adoption decision",
+    "study_date": "2026-10-26",
+    "original_sha256": "98a17d28d180fa213e47f8c8cd58ec11e126ee9ed0c3b645e51fa3134f03c32c",
+    "original_bytes": 24965,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S04",
+    "title": "Limited native vision verification",
+    "study_date": "2026-10-26",
+    "original_sha256": "1aba60fdbc7d8465797a85f50ea7cdd33804af0bc82e7f303cdee2878af98f7e",
+    "original_bytes": 27292,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S05",
+    "title": "Windows model reload memory accounting",
+    "study_date": "2026-10-25",
+    "original_sha256": "e70ab767083ee8b48d9eee7d85f932f94c1b6e507131895b6de392947e9720b3",
+    "original_bytes": 50819,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S06",
+    "title": "A3 cold/warm JSON reproducibility pairs",
+    "study_date": "2026-11-03",
+    "original_sha256": "e0dfaa047b695b2739d3a86acedf380d3f89d6c77f6ea8f79757b5905fc94204",
+    "original_bytes": 39775,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S07",
+    "title": "Parent/child reading timing after acceptance",
+    "study_date": "2026-10-30",
+    "original_sha256": "a81831ea0578549b36d0ed5a42ad558413b3a410d4fa40a9f51b6fd5fd7a67d8",
+    "original_bytes": 16971,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S08",
+    "title": "C6 printed-image reading acceptance",
+    "study_date": "2026-11-04",
+    "original_sha256": "eeb62a75162e14eba829eea3bdfeb0181ab4d5e483ab7397d394d0100a5358e5",
+    "original_bytes": 11931,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S09",
+    "title": "Workspace-bound remote API adapter check",
+    "study_date": "2026-11-05",
+    "original_sha256": "8d2e691231d9d7c7d51b2aab3427dc35e4dba052deeb38521956fff7c0264b09",
+    "original_bytes": 11471,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S10",
+    "title": "Timing variability and CPU/GPU supply diagnosis",
+    "study_date": "2026-10-26",
+    "original_sha256": "5d43faadc0f8e70147ca6e754042dd5eff1ad7da5c075909ac158dbebc53b6cf",
+    "original_bytes": 15787,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S11",
+    "title": "Phase 0 custom CLI document evaluation",
+    "study_date": "2026-10-26",
+    "original_sha256": "b667c036037749e5c0717942275edef454923cab5b5132b7596170ed5e21ec41",
+    "original_bytes": 6650,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S12",
+    "title": "SSE completion, JSON failure and controlled promotion history",
+    "study_date": "2026-10-27/30",
+    "original_sha256": "02d26c0427cec51a47653871203e51e9fe78c84ce495001a93a5229aa705bdec",
+    "original_bytes": 74236,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S13",
+    "title": "C6 parent/child image run and limitations",
+    "study_date": "2026-11-04",
+    "original_sha256": "44c61f3ec91356a8ffc641a18b3733d06ce5415c7c6992d7d88d33c5bd6c6cd7",
+    "original_bytes": 16685,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S14",
+    "title": "Stage 1 setup failure before model generation",
+    "study_date": "2026-11-13",
+    "original_sha256": "736e960e92016f65f6452c00c223abe1abdde5989eccfa96b6f98aab3c71240d",
+    "original_bytes": 1641,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S15",
+    "title": "Custom CLI architecture and persisted operation state",
+    "study_date": "2026-10-25",
+    "original_sha256": "e1dc92c14ff6678dd2c0dd7409a85090d2e00ed97c0f598ee0fe0e989d6eebca",
+    "original_bytes": 28656,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S16",
+    "title": "Follow-up performance and overclocking plan, not executed results",
+    "study_date": "2026-10-27",
+    "original_sha256": "3ad08f911c87c22c330dacc2ac6c0a17f2f10924b3d85f0bf1567636dbe5c8f4",
+    "original_bytes": 8959,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S17",
+    "title": "Workstation, architecture constraints and status map",
+    "study_date": "2026-11",
+    "original_sha256": "797d229c2924b6e9e0a39bcc016c278f594937385cc1afd19ae9b686598a01c1",
+    "original_bytes": 5679,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S18",
+    "title": "A3 diagnostic conditions and cautious conclusions",
+    "study_date": "2026-11-03",
+    "original_sha256": "6ffff5b3916a332d1b3df254200dbfe4cd6bfbee7a7bd062bbb5402d27859489",
+    "original_bytes": 17879,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S19",
+    "title": "PDF clocks, interference and cache limitations",
+    "study_date": "2026-10-26",
+    "original_sha256": "ff3c5a37f92023af48d73ec74f267affdfc0a0098f86e0ee3e65d4a474d87e5a",
+    "original_bytes": 8541,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S20",
+    "title": "Headroom follow-up protocol",
+    "study_date": "2026-10-26",
+    "original_sha256": "22f0b5cf9f603a2b79fe66411d729633bcdbc4cc050aebaea273263a5e910633",
+    "original_bytes": 1818,
+    "access": "Private original; selected fields or English synthesis published here"
+  }
+]

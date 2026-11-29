@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "archived_observation_selected_fields",
+  "new_inference_run": false,
+  "source_ids": [
+    "S04"
+  ],
+  "limitations": [
+    "Limited image fixtures; no general multimodal accuracy guarantee.",
+    "Weights and third-party images are not redistributed.",
+    "Tensor/value preservation is separate from task accuracy and quantized computation."
+  ],
+  "data": {
+    "status": "limited_native_image_functional_pass_not_promoted",
+    "production_promoted": false,
+    "additional_weight_quantization": false,
+    "qwen_weights": {
+      "official_revision": "de4b8e4d43b917e7706784d8bb445c9af86a3540",
+      "mmproj_revision": "ed59f92082b1e93c0e96d60a8b11aab089b52f09",
+      "mmproj_sha256": "b1a82259702816a5330d7bd7607cd9676b11780e79ff7348c21103ff3ce49bd0",
+      "source_tensors": 333,
+      "destination_tensors": 334,
+      "compared_values": 448931056,
+      "mismatched_values": 0,
+      "dtype_counts": {
+        "F32": 224,
+        "BF16": 110
+      }
+    },
+    "preprocessing": {
+      "fixtures": 5,
+      "normalized_patch_values_compared": 4325376,
+      "all_equal": true,
+      "independent_torch_rerun": false
+    },
+    "functional_cases": [
+      {
+        "success": true,
+        "requests_sent": 2,
+        "target_request_delta": 2,
+        "minimum_RAM_GiB": 14.622306823730469,
+        "largest_sample_gap_s": 1.053357100012363,
+        "responses": [
+          {
+            "answer": {
+              "count": 2
+            },
+            "usage": {
+              "prompt_tokens": 703,
+              "completion_tokens": 45,
+              "total_tokens": 748,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "start_available_GiB": 17.192604064941406,
+            "request_settings": {
+              "stream": false,
+              "max_tokens": 256,
+              "temperature": 0,
+              "seed": 123,
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              },
+              "uncensored": true
+            },
+            "nonstream_complete_json": true
+          },
+          {
+            "answer": {
+              "count": 3
+            },
+            "usage": {
+              "prompt_tokens": 703,
+              "completion_tokens": 45,
+              "total_tokens": 748,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "start_available_GiB": 14.934959411621094,
+            "request_settings": {
+              "stream": false,
+              "max_tokens": 256,
+              "temperature": 0,
+              "seed": 123,
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              },
+              "uncensored": true
+            },
+            "nonstream_complete_json": true
+          }
+        ],
+        "cleanup_confirmed": true,
+        "other_api_deltas": [
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 0,
+            "after_requests": 0
+          },
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 18,
+            "after_requests": 18
+          },
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 3,
+            "after_requests": 3
+          },
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 8,
+            "after_requests": 8
+          },
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 21,
+            "after_requests": 21
+          },
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 23,
+            "after_requests": 23
+          },
+          {
+            "same": true,
+            "absent": true
+          }
+        ]
+      },
+      {
+        "success": true,
+        "requests_sent": 2,
+        "target_request_delta": 2,
+        "minimum_RAM_GiB": 47.57793045043945,
+        "largest_sample_gap_s": 2.301265500005684,
+        "responses": [
+          {
+            "answer": {
+              "count": 2
+            },
+            "usage": {
+              "prompt_tokens": 494,
+              "completion_tokens": 40,
+              "total_tokens": 534,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "start_available_GiB": 52.896183013916016,
+            "request_settings": {
+              "stream": false,
+              "max_tokens": 256,
+              "temperature": 0,
+              "seed": 123,
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "nonstream_complete_json": true
+          },
+          {
+            "answer": {
+              "count": 3
+            },
+            "usage": {
+              "prompt_tokens": 494,
+              "completion_tokens": 40,
+              "total_tokens": 534,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "start_available_GiB": 47.648292541503906,
+            "request_settings": {
+              "stream": false,
+              "max_tokens": 256,
+              "temperature": 0,
+              "seed": 123,
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "nonstream_complete_json": true
+          }
+        ],
+        "cleanup_confirmed": true,
+        "other_api_deltas": [
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 0,
+            "after_requests": 0
+          },
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 18,
+            "after_requests": 18
+          },
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 3,
+            "after_requests": 3
+          },
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 8,
+            "after_requests": 8
+          },
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 21,
+            "after_requests": 21
+          },
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 23,
+            "after_requests": 23
+          },
+          {
+            "same": true,
+            "absent": false,
+            "before_requests": 2,
+            "after_requests": 2
+          }
+        ]
+      }
+    ],
+    "cli": {
+      "direct_API_requests_tested": 4,
+      "full_CLI_roundtrip_tested": false,
+      "automatic_GPU_exclusive_switch": false,
+      "background_queue": false
+    }
+  }
+}

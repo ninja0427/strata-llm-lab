@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "archived_observation_selected_fields",
+  "new_inference_run": false,
+  "source_ids": [
+    "S02"
+  ],
+  "limitations": [
+    "One long and one short run; no population-level stability claim.",
+    "The 32K fallback was not run.",
+    "Original model and configuration revision must be matched before a new GPU run."
+  ],
+  "data": {
+    "decision": "ACCEPTED_WITHIN_THIS_SINGLE_TRIAL",
+    "acceptance_criteria": {
+      "54k_complete_without_abort": true,
+      "54k_content_pass": true,
+      "short_decode_min_tok_s": 10,
+      "short_decode_measured_tok_s": 11.774010893207024,
+      "short_content_pass": true
+    },
+    "cases": [
+      {
+        "stage": "54k",
+        "assessment": {
+          "passed": true,
+          "actual_prompt_tokens": 54131,
+          "api_completion_tokens": 105,
+          "engine_generated": 105,
+          "prompt_s": 32.8754,
+          "decode_s": 11.3468,
+          "decode_tok_s": 9.253710297176296,
+          "finish_reason": "stop",
+          "cached_tokens": 0
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 54131,
+          "prompt_ms": 32875.4,
+          "prompt_per_token_ms": 0.607,
+          "prompt_per_second": 1646.6,
+          "predicted_n": 105,
+          "predicted_ms": 11346.8,
+          "predicted_per_token_ms": 108.065,
+          "predicted_per_second": 9.3,
+          "draft_n": 97,
+          "draft_n_accepted": 81
+        },
+        "client_timing": {
+          "headers_s": 0.02150679999613203,
+          "first_body_byte_s": 0.021541699999943376,
+          "first_sse_event_s": 0.022050899991882034,
+          "first_generated_delta_s": 33.03213439999672,
+          "first_content_s": 33.03213439999672,
+          "first_reasoning_s": null,
+          "first_tool_delta_s": null,
+          "total_s": 44.25491279999551
+        },
+        "start_available_GiB_min": 17.1575927734375,
+        "run_min_available_GiB": 14.407756805419922,
+        "api_complete": true,
+        "abort_reason": null,
+        "load_s": 40.51648029999342,
+        "unload_s": 4.187693200001377
+      },
+      {
+        "stage": "short",
+        "assessment": {
+          "passed": true,
+          "actual_prompt_tokens": 58,
+          "api_completion_tokens": 262,
+          "engine_generated": 262,
+          "prompt_s": 3.9899,
+          "decode_s": 22.2524,
+          "decode_tok_s": 11.774010893207024,
+          "finish_reason": "stop",
+          "cached_tokens": 0
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 58,
+          "prompt_ms": 3989.9,
+          "prompt_per_token_ms": 68.791,
+          "prompt_per_second": 14.5,
+          "predicted_n": 262,
+          "predicted_ms": 22252.4,
+          "predicted_per_token_ms": 84.933,
+          "predicted_per_second": 11.8,
+          "draft_n": 191,
+          "draft_n_accepted": 111
+        },
+        "client_timing": {
+          "headers_s": 0.019090000001597218,
+          "first_body_byte_s": 0.019463400007225573,
+          "first_sse_event_s": 0.01997069999924861,
+          "first_generated_delta_s": 4.115378900009091,
+          "first_content_s": 4.115378900009091,
+          "first_reasoning_s": null,
+          "first_tool_delta_s": null,
+          "total_s": 26.264895300002536
+        },
+        "start_available_GiB_min": 17.26409912109375,
+        "run_min_available_GiB": 16.991901397705078,
+        "api_complete": true,
+        "abort_reason": null,
+        "load_s": 37.30075219999708,
+        "unload_s": 4.077243700012332
+      }
+    ]
+  }
+}

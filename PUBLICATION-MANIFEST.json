@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "scope": "All publication files except this manifest; .git/runtime/cache directories excluded",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 19,
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 4858,
+      "sha256": "67c4e3e07fe6fc1c0ea7b76e79f26605488ce9b139e9542de655bdb9e289f114"
+    },
+    {
+      "path": "evidence/bundle-coverage.json",
+      "bytes": 42213,
+      "sha256": "182e6546a95a162716301cb6753427ce9108d2c1ac64e33823be62204e3599f2"
+    },
+    {
+      "path": "evidence/c6-acceptance.json",
+      "bytes": 497,
+      "sha256": "d38400759af7ee041a3474a337540f4b550bcb20c51557fa4ff072d02c556cdd"
+    },
+    {
+      "path": "evidence/headroom12.json",
+      "bytes": 850,
+      "sha256": "f6487a31424ad6c6ad2ba72f1831e75ab84fbf4d189fae3a1f94cd1fa43dd7e5"
+    },
+    {
+      "path": "evidence/headroom19-inputs.json",
+      "bytes": 186608,
+      "sha256": "c282f0e4a1cd78dd93e668f07fd0e729826f098c64c401f78d151ab58a00efc5"
+    },
+    {
+      "path": "evidence/headroom19.json",
+      "bytes": 3569,
+      "sha256": "6da8a3f629ac973227008f8ebd6c83ee47e99bbbf29c5685802d7c33a378e791"
+    },
+    {
+      "path": "evidence/json-cold-warm.json",
+      "bytes": 9416,
+      "sha256": "24cd419a2a5078eb30a60b12f745543e984274cfa4a4c9381a25818ab648ebfb"
+    },
+    {
+      "path": "evidence/native-vision.json",
+      "bytes": 6860,
+      "sha256": "f05b8510b1ad9bdc0bd661ab47e954362231ba6ee4a7774424bf78474af3cee7"
+    },
+    {
+      "path": "evidence/pdf.json",
+      "bytes": 11625,
+      "sha256": "19f3d586ce616a2e33eab9acd1f44c1da8050ed59550e31a64cc4f3461213483"
+    },
+    {
+      "path": "evidence/reading-workflow.json",
+      "bytes": 1688,
+      "sha256": "8efbbd75de5f8c86d9d418d0fec9cf2618224040d1b919e2f917b26db3979996"
+    },
+    {
+      "path": "evidence/reload-memory.json",
+      "bytes": 30254,
+      "sha256": "d1751e625690a77c1f51ec4c3cc9b57d9cf144853842d5c920250ce95b17405b"
+    },
+    {
+      "path": "evidence/remote-adapter.json",
+      "bytes": 1055,
+      "sha256": "b3fcf5a8007d52232a67129c3d94b5304968261c5392560779082c5470b883d6"
+    },
+    {
+      "path": "evidence/sources.json",
+      "bytes": 6479,
+      "sha256": "1d3525b87e871e0eb889449122f1d9757c56babc0b8e30473452594230e0f1f2"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1061,
+      "sha256": "f052092e65c1bdda1f0363c8a0615b67704b2c1c4f1efaa79c75067e69bb7765"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 909,
+      "sha256": "045600458513622bc4fe4f3630a276ae6b060c02e583759b317863a9b05388d2"
+    },
+    {
+      "path": "patches/README.md",
+      "bytes": 1248,
+      "sha256": "5f7e119832d04c7b8ec2a3dd239095b5ca742edf58d968b42c1d1fa246e6f52f"
+    },
+    {
+      "path": "patches/strata-home-folder.patch",
+      "bytes": 3455,
+      "sha256": "6cf7bb6b9137d5c0ba0f6103fd56afd7d4fda7a1d956b85a50f7c9fc0a77236e"
+    },
+    {
+      "path": "patches/STRATA-LICENSE",
+      "bytes": 1093,
+      "sha256": "949b9b0aada7476006469e58ee4ffb0e0f68c2d9137e90a356757b61a09d37f0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4089,
+      "sha256": "c16879345266ae251d3f2179eec90d8004fc08eb3b5c647de442313b46ae9d27"
+    },
+    {
+      "path": "research/2026-report.md",
+      "bytes": 13040,
+      "sha256": "3f85a40a81c9a29a8723895b3e9369033e40c58814c0a825470f2ef817ada844"
+    },
+    {
+      "path": "research/evidence-and-coverage.md",
+      "bytes": 4338,
+      "sha256": "d8a8a41b85da0401cc48cad3065b052a4b36b05dc54a4df73777b18747a349c3"
+    },
+    {
+      "path": "research/measurement-protocol.md",
+      "bytes": 3473,
+      "sha256": "dd3655dd5c23cd5564b35b102bcc4bc4be6a1bb3fa4574befd6cf7675a2e4562"
+    },
+    {
+      "path": "research/measurement-tables.md",
+      "bytes": 2399,
+      "sha256": "34131ade27606b2500f4235c1c2e21e2f1ab6c4d4e5b61798c3da603975e6b68"
+    },
+    {
+      "path": "research/reported-observations.md",
+      "bytes": 6164,
+      "sha256": "dd3b83b4ab7691c91ff3873d822c167edc7e5d60cab66f588fbd00167b074745"
+    },
+    {
+      "path": "tests/test_evidence.py",
+      "bytes": 1420,
+      "sha256": "6bca8c5fdab22995f9bb40532f115162d67b373f52a24ce2db404f7754e16879"
+    },
+    {
+      "path": "tools/summarize.py",
+      "bytes": 4531,
+      "sha256": "b5ec0cdb8397aae58ce2caebeef1eeede9ad1c9d9ab78ab89592162d01845acd"
+    },
+    {
+      "path": "tools/verify_manifest.py",
+      "bytes": 757,
+      "sha256": "060d7f9cbe46e049a256a48a53e56641a878d7f0ab3c469120963d9200ea2ebf"
+    },
+    {
+      "path": "validation/unit-tests.txt",
+      "bytes": 401,
+      "sha256": "7c512bca51debe78db470d32f7e4b8027c3bc14958bb16f5ce3f332bea2f3b80"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 2391,
+      "sha256": "2fe1c28a0208e1c6be896161e131d2b4f233e890429021733dd76b06574884cb"
+    }
+  ]
+}

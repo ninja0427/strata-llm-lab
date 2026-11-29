@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "archived_observation_selected_fields",
+  "new_inference_run": false,
+  "source_ids": [
+    "S06"
+  ],
+  "limitations": [
+    "All pairs run cold then warm; order and cache are confounded.",
+    "Valid JSON does not prove correct image understanding.",
+    "Failure to reproduce malformed JSON is not a fix or a root-cause proof."
+  ],
+  "data": {
+    "pairs": [
+      {
+        "arm": "B1",
+        "condition": "B",
+        "content_equal": true,
+        "json_valid": [
+          true,
+          true
+        ],
+        "native_token_counts": [
+          284,
+          284
+        ],
+        "actual_cache": [
+          {
+            "cached_tokens": 0,
+            "condition": "zero_cached",
+            "effective_cached_tokens": 0,
+            "native_conversation_reused": 0,
+            "native_prompt_read": 12264,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          },
+          {
+            "cached_tokens": 12257,
+            "condition": "cached",
+            "effective_cached_tokens": 12257,
+            "native_conversation_reused": 12257,
+            "native_prompt_read": 7,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          }
+        ]
+      },
+      {
+        "arm": "P1",
+        "condition": "P",
+        "content_equal": false,
+        "json_valid": [
+          true,
+          true
+        ],
+        "native_token_counts": [
+          282,
+          284
+        ],
+        "actual_cache": [
+          {
+            "cached_tokens": 0,
+            "condition": "zero_cached",
+            "effective_cached_tokens": 0,
+            "native_conversation_reused": 0,
+            "native_prompt_read": 12264,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          },
+          {
+            "cached_tokens": 12257,
+            "condition": "cached",
+            "effective_cached_tokens": 12257,
+            "native_conversation_reused": 12257,
+            "native_prompt_read": 7,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          }
+        ]
+      },
+      {
+        "arm": "P2",
+        "condition": "P",
+        "content_equal": false,
+        "json_valid": [
+          true,
+          true
+        ],
+        "native_token_counts": [
+          282,
+          284
+        ],
+        "actual_cache": [
+          {
+            "cached_tokens": 0,
+            "condition": "zero_cached",
+            "effective_cached_tokens": 0,
+            "native_conversation_reused": 0,
+            "native_prompt_read": 12264,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          },
+          {
+            "cached_tokens": 12257,
+            "condition": "cached",
+            "effective_cached_tokens": 12257,
+            "native_conversation_reused": 12257,
+            "native_prompt_read": 7,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          }
+        ]
+      },
+      {
+        "arm": "B2",
+        "condition": "B",
+        "content_equal": false,
+        "json_valid": [
+          true,
+          true
+        ],
+        "native_token_counts": [
+          289,
+          284
+        ],
+        "actual_cache": [
+          {
+            "cached_tokens": 0,
+            "condition": "zero_cached",
+            "effective_cached_tokens": 0,
+            "native_conversation_reused": 0,
+            "native_prompt_read": 12264,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          },
+          {
+            "cached_tokens": 12257,
+            "condition": "cached",
+            "effective_cached_tokens": 12257,
+            "native_conversation_reused": 12257,
+            "native_prompt_read": 7,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          }
+        ]
+      },
+      {
+        "arm": "B3",
+        "condition": "B",
+        "content_equal": false,
+        "json_valid": [
+          true,
+          true
+        ],
+        "native_token_counts": [
+          289,
+          284
+        ],
+        "actual_cache": [
+          {
+            "cached_tokens": 0,
+            "condition": "zero_cached",
+            "effective_cached_tokens": 0,
+            "native_conversation_reused": 0,
+            "native_prompt_read": 12264,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          },
+          {
+            "cached_tokens": 12257,
+            "condition": "cached",
+            "effective_cached_tokens": 12257,
+            "native_conversation_reused": 12257,
+            "native_prompt_read": 7,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          }
+        ]
+      },
+      {
+        "arm": "P3",
+        "condition": "P",
+        "content_equal": true,
+        "json_valid": [
+          true,
+          true
+        ],
+        "native_token_counts": [
+          282,
+          282
+        ],
+        "actual_cache": [
+          {
+            "cached_tokens": 0,
+            "condition": "zero_cached",
+            "effective_cached_tokens": 0,
+            "native_conversation_reused": 0,
+            "native_prompt_read": 12264,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          },
+          {
+            "cached_tokens": 12257,
+            "condition": "cached",
+            "effective_cached_tokens": 12257,
+            "native_conversation_reused": 12257,
+            "native_prompt_read": 7,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          }
+        ]
+      },
+      {
+        "arm": "P4",
+        "condition": "P",
+        "content_equal": false,
+        "json_valid": [
+          true,
+          true
+        ],
+        "native_token_counts": [
+          282,
+          284
+        ],
+        "actual_cache": [
+          {
+            "cached_tokens": 0,
+            "condition": "zero_cached",
+            "effective_cached_tokens": 0,
+            "native_conversation_reused": 0,
+            "native_prompt_read": 12264,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          },
+          {
+            "cached_tokens": 12257,
+            "condition": "cached",
+            "effective_cached_tokens": 12257,
+            "native_conversation_reused": 12257,
+            "native_prompt_read": 7,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          }
+        ]
+      },
+      {
+        "arm": "B4",
+        "condition": "B",
+        "content_equal": false,
+        "json_valid": [
+          true,
+          true
+        ],
+        "native_token_counts": [
+          286,
+          284
+        ],
+        "actual_cache": [
+          {
+            "cached_tokens": 0,
+            "condition": "zero_cached",
+            "effective_cached_tokens": 0,
+            "native_conversation_reused": 0,
+            "native_prompt_read": 12264,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          },
+          {
+            "cached_tokens": 12257,
+            "condition": "cached",
+            "effective_cached_tokens": 12257,
+            "native_conversation_reused": 12257,
+            "native_prompt_read": 7,
+            "rule": "max(native.reused,max(0,len(native_input_ids)-native.prompt_read)); non-cancel only",
+            "scope": "observed prefix/slot reuse only; OS/cache-wide coldness is not claimed"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "archived_observation_selected_fields",
+  "new_inference_run": false,
+  "source_ids": [
+    "S08"
+  ],
+  "limitations": [
+    "Acceptance is recorded by the historical reviewer, not rerun in this publication.",
+    "Acceptance applies to the named printed-image case; handwriting/audio/video remain outside it."
+  ],
+  "data": {
+    "recorded_acceptance": true,
+    "scope": "C6 printed-image parent/child sample",
+    "series_status": "complete"
+  }
+}
