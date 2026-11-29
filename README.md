@@ -20,6 +20,8 @@ Read the [reliability case studies](research/reliability-case-studies.md) for th
 
 The main historical workstation used Windows, an Intel Core i9-13900K, an NVIDIA RTX 3090 Ti with 24 GB VRAM, and 128 GiB installed RAM. Hardware facts are historical records, not a fresh measurement of the reader's machine. These experiments used the then-installed model packages and engine builds. They are **not a benchmark of today's Strata release**.
 
+**Studied systems.** The Qwen work used the Qwen3.8-Flash_Next_Q8_0 package with an installed fork of Strata, not an upstream release. A 25 October usage manual in the archive names that fork as [`sergqwer/strata-nvfp4`](https://github.com/sergqwer/strata-nvfp4), engine 0.1.45.3; the engine logs of runs 039 and 046 (31 October) and of the C6 run (4 November) report engine 0.1.45.3 and refer to "this fork's packs". The Qwen engine was configured with a control vector that the fork's source describes as a refusal-direction projection; a request applies it unless the request disables the switch (`uncensored` or `experimental_speed_projection`). [A15](research/expanded-findings.md#generation-format-and-cache) records where it was applied and what was not isolated. The archive's architecture notes describe the DeepSeek path as upstream Strata. The DeepSeek work used [`dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8`](https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8), a redistributed build whose weights its distributor edited. It is not the official DeepSeek base model, and its saved 9 November launch settings add no control vector.
+
 ## Start here
 
 | Resource | What it contains |

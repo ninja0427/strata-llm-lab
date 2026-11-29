@@ -20,7 +20,7 @@ For each request, the eight recorded content hashes matched; the separately reco
 
 ### What this establishes
 
-It is a concrete localization result for the captured requests. It does **not** establish why the model selected its end token, identify an engine fix, or prove that a current Strata version has the same behavior. Raw native pipe bytes and logits were not captured. The fixed-input cold/warm observations also do not isolate cache state from request order; later [A3 comparisons](measurement-tables.md#structured-output) did not reproduce the malformed ending in their limited sample.
+It is a concrete localization result for the captured requests. It does **not** establish why the model selected its end token, identify an engine fix, or prove that a current Strata version has the same behavior. The four requests were generated with the engine's control vector applied ([A15](expanded-findings.md#generation-format-and-cache)); its effect on the missing brace was not isolated. Raw native pipe bytes and logits were not captured. The fixed-input cold/warm observations also do not isolate cache state from request order; later [A3 comparisons](measurement-tables.md#structured-output) did not reproduce the malformed ending in their limited sample.
 
 The public export contains selected review fields, not the original request bodies, source image, vocabulary package or complete layer payloads. Readers can inspect the recorded relationships, but cannot independently recompute the original content hashes from this selection.
 

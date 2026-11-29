@@ -973,6 +973,440 @@
         ]
       ],
       "original_catalog_id": "X001"
+    },
+    {
+      "id": "C65",
+      "findings": [
+        "README",
+        "NOTICE"
+      ],
+      "title": "Usage manual (25 October) naming the installed Strata fork and engine 0.1.45.3",
+      "original_sha256": "43b074ed3cd3d5edf844b3f42a3e9b357cd768f37e9dddb6c7a4918d383a86ff",
+      "original_bytes": 28392,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          15,
+          15
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          60,
+          60
+        ]
+      ]
+    },
+    {
+      "id": "C66",
+      "findings": [
+        "README",
+        "A15"
+      ],
+      "title": "Engine log of deliberate production-entry run 046: control-vector launch arguments, engine version and fork remark",
+      "original_sha256": "3aebbe5f4b9e5688271e4d8fb304503b80e5ddc1aee87cb3d00378bf5faae68d",
+      "original_bytes": 14884,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          7,
+          7
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          41,
+          41
+        ],
+        [
+          74,
+          74
+        ]
+      ]
+    },
+    {
+      "id": "C67",
+      "findings": [
+        "README",
+        "A15"
+      ],
+      "title": "Engine log of natural run 039: control-vector launch arguments, engine version and fork remark",
+      "original_sha256": "6c2d7e00f92ddec5f70cb01191c4a216e6b97f369be6ef79e62d502c5803a36c",
+      "original_bytes": 15217,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          7,
+          7
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          41,
+          41
+        ],
+        [
+          74,
+          74
+        ]
+      ]
+    },
+    {
+      "id": "C68",
+      "findings": [
+        "README",
+        "A15"
+      ],
+      "title": "Engine log of the 4 November C6 run: control-vector launch arguments, engine version and fork remark",
+      "original_sha256": "e65cbacd652468f312f8d05cce04b142e3e7d051fe845459481f18ac40243f1b",
+      "original_bytes": 15436,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          7,
+          7
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          41,
+          41
+        ],
+        [
+          74,
+          74
+        ]
+      ]
+    },
+    {
+      "id": "C69",
+      "findings": [
+        "A15"
+      ],
+      "title": "Launch profile in a deliberate-stop preparation folder dated 30 October by its name: control-vector arguments and uncensored=true",
+      "original_sha256": "17e6d544b569c980d26eca6316c1de28a4738cbb4c6a7cb0778b16c9161b0826",
+      "original_bytes": 3025,
+      "access": "Retained launch configuration; selected lines reviewed. A configuration file, not an engine log; no new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          28,
+          50
+        ]
+      ]
+    },
+    {
+      "id": "C70",
+      "findings": [
+        "A15"
+      ],
+      "title": "Launch profile in a gate-repair folder dated 30 October by its name: control-vector arguments and uncensored=true",
+      "original_sha256": "58ba7bceea563f00a19a80417d78709a927e4c602de8767ddc086bd0cde9177c",
+      "original_bytes": 3021,
+      "access": "Retained launch configuration; selected lines reviewed. A configuration file, not an engine log; no new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          28,
+          50
+        ]
+      ]
+    },
+    {
+      "id": "C71",
+      "findings": [
+        "A15"
+      ],
+      "title": "Launch profile in a route-B preparation folder dated 30 October by its name: control-vector arguments and uncensored=true",
+      "original_sha256": "f4741fb1e0249c85f23377bf126a04a12175ac6d141d3ff1794d80d2a41b1c8a",
+      "original_bytes": 3014,
+      "access": "Retained launch configuration; selected lines reviewed. A configuration file, not an engine log; no new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          28,
+          50
+        ]
+      ]
+    },
+    {
+      "id": "C72",
+      "findings": [
+        "A15"
+      ],
+      "title": "Image profile in a production-preparation folder dated 30 October by its name: control-vector arguments and uncensored=true",
+      "original_sha256": "cf62f8b807eba326229950e4d7ee0eb6e1257788bd2ab859164d079e7584e467",
+      "original_bytes": 2967,
+      "access": "Retained launch configuration; selected lines reviewed. A configuration file, not an engine log; no new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          28,
+          50
+        ]
+      ]
+    },
+    {
+      "id": "C73",
+      "findings": [
+        "A15"
+      ],
+      "title": "Server and native source excerpt: per-request control-vector switch and the fork's uncensored alias",
+      "original_sha256": "f982e7fbaecf6c4bae829bf90bafab538bbeb4270887fe81c10fceb0e4794e50",
+      "original_bytes": 70677,
+      "access": "Retained source excerpt; selected lines reviewed. Correspondence with the executed binary was not verified.",
+      "reviewed_line_ranges": [
+        [
+          57,
+          60
+        ],
+        [
+          83,
+          83
+        ],
+        [
+          175,
+          180
+        ],
+        [
+          437,
+          437
+        ]
+      ]
+    },
+    {
+      "id": "C74",
+      "findings": [
+        "A15"
+      ],
+      "title": "Native source excerpt: prefix reuse conditioned on the control-vector state",
+      "original_sha256": "732026120bf4942ed91fd81e591c1c1ff518dc4d736d541194357a5cfa9e5358",
+      "original_bytes": 50553,
+      "access": "Retained source excerpt; selected lines reviewed. Correspondence with the executed binary was not verified.",
+      "reviewed_line_ranges": [
+        [
+          512,
+          512
+        ],
+        [
+          524,
+          529
+        ]
+      ]
+    },
+    {
+      "id": "C75",
+      "findings": [
+        "A15"
+      ],
+      "title": "A diagnostic source reading: origin of experimental_speed_projection=true and saved request values",
+      "original_sha256": "ddb2a231bb462de1c541c9e7d224bfeb2bde78db5f1cfa89da2b1001ee04ead0",
+      "original_bytes": 10645,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          3,
+          3
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          49,
+          49
+        ]
+      ]
+    },
+    {
+      "id": "C76",
+      "findings": [
+        "A15"
+      ],
+      "title": "A2 response review: JSON validity and presence/projection values per arm",
+      "original_sha256": "0b7bb3f2d7c3c32acdf67094bdfe6982d6bf37429823b7d9dd772458fdccc2a4",
+      "original_bytes": 2511,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          5,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "C77",
+      "findings": [
+        "A15"
+      ],
+      "title": "A3 result report: sixteen requests, with projection true in all of them",
+      "original_sha256": "6ffff5b3916a332d1b3df254200dbfe4cd6bfbee7a7bd062bbb5402d27859489",
+      "original_bytes": 17879,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "C78",
+      "findings": [
+        "A15"
+      ],
+      "title": "Review letter 061: control-vector switch and cache-key change",
+      "original_sha256": "cd0b4bf03fc15ddf1737e4e37748f4df8e573b8b9b167971e9be13f5d1121d32",
+      "original_bytes": 5391,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          11,
+          11
+        ],
+        [
+          16,
+          16
+        ]
+      ]
+    },
+    {
+      "id": "C79",
+      "findings": [
+        "README",
+        "NOTICE"
+      ],
+      "title": "Architecture page listing the Qwen-side fork and the DeepSeek-side upstream",
+      "original_sha256": "6d24337aeccecc351a2d95129ed8b2be89b96881fc23102bf5ea4bc9be3bf738",
+      "original_bytes": 45770,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          702,
+          702
+        ]
+      ]
+    },
+    {
+      "id": "C80",
+      "findings": [
+        "README",
+        "NOTICE"
+      ],
+      "title": "DeepSeek configuration review (9 November): package name, distributor weight edits and no added control vector",
+      "original_sha256": "6c73b6ade56dde5327ff35fad9b43827abbffea8dd7f61ed7c81d856fb8ecbb0",
+      "original_bytes": 14915,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          42,
+          42
+        ],
+        [
+          46,
+          46
+        ]
+      ]
+    },
+    {
+      "id": "C81",
+      "findings": [
+        "O03"
+      ],
+      "title": "Evidence note on the 20.8 tokens/s figure and later pooled rates",
+      "original_sha256": "51d18999b5310c333d34910677d733b5652cf81afa315f122cb7be4abba800cd",
+      "original_bytes": 8919,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          29,
+          31
+        ],
+        [
+          35,
+          35
+        ]
+      ]
+    },
+    {
+      "id": "C82",
+      "findings": [
+        "O03"
+      ],
+      "title": "Letter 047: condition-matched measurement kept as a design-only plan",
+      "original_sha256": "6f1bacc8a1677e050292059060e319ab14119eec9849a37bd177c66cc2fd42f4",
+      "original_bytes": 4695,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          22,
+          22
+        ]
+      ]
+    },
+    {
+      "id": "C83",
+      "findings": [
+        "O03"
+      ],
+      "title": "Plan listing the 20.8 tokens/s rate as not reproduced",
+      "original_sha256": "7774aa3c8b9e783563bbf8f0eaa6d9b05d385b096279f4d2366232424ca30245",
+      "original_bytes": 6794,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          25,
+          25
+        ]
+      ]
+    },
+    {
+      "id": "C84",
+      "findings": [
+        "BC22"
+      ],
+      "title": "C5 preparation report: CPU lock-condition reproduction and its limit",
+      "original_sha256": "3146cf764851ff3318cfce85d9f020d4df30184123cb9feb950f1ffc19da99ed",
+      "original_bytes": 5987,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          12,
+          12
+        ],
+        [
+          23,
+          23
+        ]
+      ]
+    },
+    {
+      "id": "C85",
+      "findings": [
+        "BC22"
+      ],
+      "title": "Preparation letter 101: CPU lock-condition reproduction summary",
+      "original_sha256": "b35cd6287315204f0569b915fd43616fc276c8e275d7cbeee4ff8588d133b242",
+      "original_bytes": 3852,
+      "access": "Retained original; selected lines reviewed for this correction. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          12,
+          12
+        ]
+      ]
     }
   ]
 }

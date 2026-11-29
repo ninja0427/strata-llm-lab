@@ -53,7 +53,7 @@ Source: S10. These associated changes motivate supply/cache investigation; they 
 
 ## Experiment-specific settings
 
-The headroom follow-up used a start gate of available RAM at least 10 GiB and CPU utilization at most 15%, and stopped after available RAM remained below 8 GiB for 10 seconds. The short-task acceptance floor was 10 decode tok/s. It used temperature 0.6, top_p 0.95, seed 123, output limit 512, thinking off, CV off, and checkpoint off. These are local study conditions, not recommended defaults. [S20]
+The headroom follow-up used a start gate of available RAM at least 10 GiB and CPU utilization at most 15%, and stopped after available RAM remained below 8 GiB for 10 seconds. The short-task acceptance floor was 10 decode tok/s. It used temperature 0.6, top_p 0.95, seed 123, output limit 512, thinking off, control vector (CV) off ([A15](expanded-findings.md#generation-format-and-cache)), and checkpoint off. These are local study conditions, not recommended defaults. [S20]
 
 The PDF comparisons used medium thinking, CV off, temperature 0.6, top_p 0.95, top_k 20, seed 123, and a per-response output limit of 4096. The later cases used headroom 19 GiB. C restricted the reviewer to three checks; D enabled the PDF cache. The last case added an intermediate-narration suppression instruction to the same C/D setup. Each compared workflow was a single trial. No universal improvement from fewer agents, fewer instructions, or the cache alone was established. [S19]
 

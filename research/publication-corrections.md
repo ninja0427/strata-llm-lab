@@ -60,3 +60,17 @@ A later review of the remaining register entries found incorrect subjects, merge
 | O25 | Use still PNGs and distinguish Qwen value comparison from DeepSeek zero-copy tensor references. | C61 |
 
 The same corrections were carried into the formatting, client-state, integration and main-report pages where applicable. The coverage table's C-series reading acceptance refers to a different case from BC07 and is retained. Previously published measurements and executable examples are unchanged. Source checks still do not establish absence of omissions, present-release compatibility or upstream adoption.
+
+## Disclosure of studied systems and further corrections
+
+A later verbatim reading pass over the archive's Markdown, text and log documents found that the publication had not named the Strata build or the model packages used, and had not explained the control vector that appears in saved settings. The revisions below were checked against selected lines of retained originals; C IDs refer to the [correction source catalog](../evidence/correction-sources.json). No new model experiment was run, and measured values are unchanged.
+
+| Finding | Correction | Sources |
+|---|---|---|
+| README, NOTICE | Name the installed Strata fork (`sergqwer/strata-nvfp4`, engine 0.1.45.3) used for the Qwen work and both model packages; the earlier text linked only upstream Strata. The archive's architecture notes describe the DeepSeek path as upstream Strata. The Qwen package name is supplied by the author. | C65–C68, C79, C80 |
+| A15 (new) | Disclose the control vector configured for the Qwen engine, its per-request switch, the S arm's meaning and its saved application by run group. Its effect on the missing brace was not isolated. | C66–C78 |
+| Case study 1 | State that the four localization requests had the control vector applied. | C75 |
+| Diagnostics export | Add the missing definition of arm S to `expanded-diagnostics.json`; no measured value changed. | C76, C78 |
+| Experiment settings | Expand "CV" to control vector where the headroom settings first use it. | C73 |
+| O03 | Replace "did not reproduce" with the recorded basis: 20.8 was the median of three displayed rates (pooled 18.41 tokens/s, all at the output limit); later image runs near 16 tokens/s were not comparable; the reviewed plan for a condition-matched measurement was design-only. | C81–C83 |
+| BC22 | Add the later C5 CPU reproduction of the lock-related PermissionError on the old hashing path; it did not establish the C4 live cause. | C84, C85 |
