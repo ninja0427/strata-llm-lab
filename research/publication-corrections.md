@@ -67,10 +67,53 @@ A later verbatim reading pass over the archive's Markdown, text and log document
 
 | Finding | Correction | Sources |
 |---|---|---|
-| README, NOTICE | Name the installed Strata fork (`sergqwer/strata-nvfp4`, engine 0.1.45.3) used for the Qwen work and both model packages; the earlier text linked only upstream Strata. The archive's architecture notes describe the DeepSeek path as upstream Strata. The Qwen package name is supplied by the author. | C65–C68, C79, C80 |
-| A15 (new) | Disclose the control vector configured for the Qwen engine, its per-request switch, the S arm's meaning and its saved application by run group. Its effect on the missing brace was not isolated. | C66–C78 |
+| README, NOTICE | Name the installed Strata fork (`sergqwer/strata-nvfp4`, engine 0.1.45.3) used for the Qwen work and both model packages; the earlier text linked only upstream Strata. The archive's architecture notes describe the DeepSeek path as upstream Strata. The Qwen package name is supplied by the author. | C65–C68, C79, C80, C204 |
+| A15 (new) | Disclose the control vector configured for the Qwen engine, its per-request switch, the S arm's meaning and its saved application by run group. Its effect on the missing brace was not isolated. | C66–C78, C203 |
 | Case study 1 | State that the four localization requests had the control vector applied. | C75 |
 | Diagnostics export | Add the missing definition of arm S to `expanded-diagnostics.json`; no measured value changed. | C76, C78 |
 | Experiment settings | Expand "CV" to control vector where the headroom settings first use it. | C73 |
 | O03 | Replace "did not reproduce" with the recorded basis: 20.8 was the median of three displayed rates (pooled 18.41 tokens/s, all at the output limit); later image runs near 16 tokens/s were not comparable; the reviewed plan for a condition-matched measurement was design-only. | C81–C83 |
 | BC22 | Add the later C5 CPU reproduction of the lock-related PermissionError on the old hashing path; it did not establish the C4 live cause. | C84, C85 |
+
+## Findings added from the verbatim reading pass
+
+The same reading pass found observations that the register had not yet included. They are added with their basis and limits. Read-only sub-readers collected the cited lines; their reports were treated as secondary until each cited range was checked by tool to contain the quoted wording. Some entries rest on secondary accounts or state hypotheses, and their register rows say so. No new model experiment was run.
+
+| Finding | Addition | Sources |
+|---|---|---|
+| A16 | Identical child request and answer across runs | C86–C92 |
+| A17 | Output variants of the same older parent body | C93–C95 |
+| A18 | Server-added presence default and penalty window | C96–C98 |
+| A19 | First divergence positions in repeated requests | C99–C100 |
+| A20 | Faster decoding on prefix-reuse repeats, confounded with order | C101–C102 |
+| A21 | Engine-stated sources of small output differences | C117 |
+| A22 | Control-vector on/off display rates | C118 |
+| A23 | Missing-bracket outputs before the 02:14 failure | C119–C120 |
+| BC32 | Production-entry deliberate stop with an attributed child reference | C124–C128 |
+| BC33 | Measurements of the 12:17 parent-valid run | C129–C130 |
+| BC34 | Defects found after passing suites, extending BC26 | C131–C137 |
+| BC35 | Diagnostic tool treating unobserved outcomes as not reproduced | C138 |
+| BC36 | Outcome labels fixed before the A diagnostic | C139–C140 |
+| BC37 | Approval-text checks and quarantined early stops | C141–C146 |
+| BC38 | Status-line edits invalidating whole-byte pins | C147–C148 |
+| BC39 | Failures without saved comparison values | C149–C155 |
+| BC40 | Removed harness checks and CPU replay before C6 | C156 |
+| BC41 | Byte-exact replay and editor auto-formatting | C157–C159 |
+| BC42 | Harness-versus-real mismatches, the metrics path and the letter behind BC08's count of five | C167–C170 |
+| BC43 | Boot identifier unchanged after restart | C171 |
+| BC44 | Reviewer-side CRLF parsing defect | C172–C173 |
+| BC45 | Zero cache count as a missing-value fallback | C174–C176 |
+| BC46 | Child answer contradicting its own note | C179–C180 |
+| S30 | Recorded PID reuse in identity checks | C160–C166 |
+| S31 | Writer-side replacement contention reproduced on CPU | C177–C178 |
+| S32 | 4B VRAM margin and Stage 1 phase times | C181–C185 |
+| S33 | Overview budget changing visible skill overviews | C186–C187 |
+| S34 | Prefix reuse in run 177 | C188 |
+| S35 | Guard sample gaps across Stage 1 runs, extending S14 | C189–C192 |
+| S36 | Snapshot-publication retries, extending S08 | C193–C197 |
+| S37 | NoSuchProcess at the end of installation in three runs, extending S04 | C198–C201 |
+| S38 | Published synthetic Stage 1 tasks B and C | C202 |
+| O26 | First image request residuals across runs, extending O11 | C103–C112 |
+| O27 | Low-VRAM and lendable-slot warnings | C113–C116 |
+| O28 | Page-residency samples around a DeepSeek reload, supporting O01 | C121–C122 |
+| O29 | Composition of the "about 18 GiB" figure | C123 |

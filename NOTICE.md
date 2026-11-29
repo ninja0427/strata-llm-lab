@@ -8,4 +8,4 @@ The historical Qwen experiments used an installed fork of Strata, [`sergqwer/str
 
 Historical results mention third-party models and services to identify the studied systems. Their names do not imply endorsement, current availability, or permission to redistribute their weights, inputs, or outputs. No model weights or third-party image collections are included.
 
-Japanese text in the headroom inputs is the original synthetic test material. English documentation explains its role; translating the input would change the experiment.
+Japanese text in the headroom inputs and the Stage 1 task file is the original synthetic test material. English documentation explains its role; translating the input would change the experiment.

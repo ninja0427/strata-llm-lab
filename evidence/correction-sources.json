@@ -1407,6 +1407,2492 @@
           12
         ]
       ]
+    },
+    {
+      "id": "C86",
+      "findings": [
+        "A16"
+      ],
+      "title": "Saved cohort evidence: identical child request and answer across four runs",
+      "original_sha256": "639f002af5852fc4bf05950bdbe5c4c3be073c6b186eab537409c16a422b0ae2",
+      "original_bytes": 98502,
+      "access": "Retained machine-readable record; selected lines reviewed. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          7,
+          7
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          216,
+          218
+        ],
+        [
+          569,
+          569
+        ],
+        [
+          690,
+          690
+        ],
+        [
+          778,
+          780
+        ],
+        [
+          1132,
+          1132
+        ],
+        [
+          1253,
+          1253
+        ],
+        [
+          1341,
+          1343
+        ],
+        [
+          1694,
+          1694
+        ],
+        [
+          1815,
+          1815
+        ],
+        [
+          1903,
+          1905
+        ]
+      ]
+    },
+    {
+      "id": "C87",
+      "findings": [
+        "A16"
+      ],
+      "title": "Run report (12:17, 30 October): child answer hash",
+      "original_sha256": "bbb1f7ba58ef07cae059621b05a4eff3c02154cdaa98de4bb38eaa0dd36594d3",
+      "original_bytes": 10381,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          9,
+          9
+        ],
+        [
+          38,
+          38
+        ]
+      ]
+    },
+    {
+      "id": "C88",
+      "findings": [
+        "A16"
+      ],
+      "title": "Run report (16:18, 30 October): child request and answer hashes",
+      "original_sha256": "6f2ac684a9832cc546492c5e6de6fe77995d37c8d92fc06adc7fe7a98014c5eb",
+      "original_bytes": 13594,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          9,
+          9
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          55,
+          55
+        ]
+      ]
+    },
+    {
+      "id": "C89",
+      "findings": [
+        "A16"
+      ],
+      "title": "Acceptance review of the 16:18 run: child request and answer hashes",
+      "original_sha256": "8c583bb8f8618decceea7353502932d21bdd53ea030f219532b3599a7879acbe",
+      "original_bytes": 8445,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          14,
+          14
+        ],
+        [
+          42,
+          42
+        ]
+      ]
+    },
+    {
+      "id": "C90",
+      "findings": [
+        "A16"
+      ],
+      "title": "Failure review of the 30 October deliberate-stop run: child request size",
+      "original_sha256": "66c4bbb323cac2421c4d546c73f028784dd3de1475c87415c8e3c595c8099b07",
+      "original_bytes": 13026,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          61,
+          61
+        ]
+      ]
+    },
+    {
+      "id": "C91",
+      "findings": [
+        "A16"
+      ],
+      "title": "Run 046 report: child answer hash",
+      "original_sha256": "09eea3c55ac97859b71d3eeeb0cb9c51f5b20a230762cefa11beffff7f3342f8",
+      "original_bytes": 17489,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          45,
+          45
+        ],
+        [
+          65,
+          65
+        ]
+      ]
+    },
+    {
+      "id": "C92",
+      "findings": [
+        "A16"
+      ],
+      "title": "C6 acceptance letter: child answer identical to runs 039 and 046",
+      "original_sha256": "9eca3dfb7a5c54ed4eb45ec0d42a6753d23af25e3ea445e2d95d343c0e8afca1",
+      "original_bytes": 8584,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          18,
+          18
+        ]
+      ]
+    },
+    {
+      "id": "C93",
+      "findings": [
+        "A17"
+      ],
+      "title": "A diagnostic results: output hashes, token counts and sizes",
+      "original_sha256": "0a122a07116dfe493c21f15c3ee2e74a8e2530e9a89138fe8d8b410871568612",
+      "original_bytes": 40040,
+      "access": "Retained machine-readable record; selected lines reviewed. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          17,
+          17
+        ],
+        [
+          104,
+          104
+        ],
+        [
+          154,
+          154
+        ],
+        [
+          264,
+          264
+        ],
+        [
+          351,
+          351
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          505,
+          505
+        ],
+        [
+          746,
+          746
+        ],
+        [
+          831,
+          833
+        ],
+        [
+          877,
+          877
+        ],
+        [
+          1030,
+          1033
+        ],
+        [
+          1046,
+          1049
+        ]
+      ]
+    },
+    {
+      "id": "C94",
+      "findings": [
+        "A17"
+      ],
+      "title": "A2 results: output token counts",
+      "original_sha256": "4a6195909098a62f463abacc64e693455eec2b9ce9fa420979cb1aa1b67ae227",
+      "original_bytes": 218081,
+      "access": "Retained machine-readable record; selected lines reviewed. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          164,
+          171
+        ],
+        [
+          189,
+          189
+        ],
+        [
+          207,
+          207
+        ],
+        [
+          858,
+          865
+        ],
+        [
+          883,
+          883
+        ],
+        [
+          901,
+          901
+        ],
+        [
+          1552,
+          1559
+        ],
+        [
+          1577,
+          1577
+        ],
+        [
+          2246,
+          2253
+        ],
+        [
+          2271,
+          2271
+        ]
+      ]
+    },
+    {
+      "id": "C95",
+      "findings": [
+        "A17"
+      ],
+      "title": "Saved cohort evidence: natural failure output token count",
+      "original_sha256": "639f002af5852fc4bf05950bdbe5c4c3be073c6b186eab537409c16a422b0ae2",
+      "original_bytes": 98502,
+      "access": "Retained machine-readable record; selected lines reviewed. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          929,
+          929
+        ],
+        [
+          1051,
+          1051
+        ],
+        [
+          1091,
+          1091
+        ]
+      ]
+    },
+    {
+      "id": "C96",
+      "findings": [
+        "A18"
+      ],
+      "title": "Server source excerpt: model-type presence default and penalty window",
+      "original_sha256": "f982e7fbaecf6c4bae829bf90bafab538bbeb4270887fe81c10fceb0e4794e50",
+      "original_bytes": 70677,
+      "access": "Retained source excerpt; selected lines reviewed. Correspondence with the executed binary was not verified.",
+      "reviewed_line_ranges": [
+        [
+          29,
+          29
+        ],
+        [
+          39,
+          43
+        ],
+        [
+          274,
+          281
+        ]
+      ]
+    },
+    {
+      "id": "C97",
+      "findings": [
+        "A18"
+      ],
+      "title": "A diagnostic source reading: added sampling values and missing logprobs",
+      "original_sha256": "ddb2a231bb462de1c541c9e7d224bfeb2bde78db5f1cfa89da2b1001ee04ead0",
+      "original_bytes": 10645,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          3,
+          3
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          16,
+          20
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          51,
+          57
+        ]
+      ]
+    },
+    {
+      "id": "C98",
+      "findings": [
+        "A18"
+      ],
+      "title": "Review letter 061: penalty window and unavailable logprobs",
+      "original_sha256": "cd0b4bf03fc15ddf1737e4e37748f4df8e573b8b9b167971e9be13f5d1121d32",
+      "original_bytes": 5391,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          11,
+          11
+        ],
+        [
+          18,
+          18
+        ]
+      ]
+    },
+    {
+      "id": "C99",
+      "findings": [
+        "A19"
+      ],
+      "title": "A diagnostic pair comparisons: first differing output positions",
+      "original_sha256": "0a122a07116dfe493c21f15c3ee2e74a8e2530e9a89138fe8d8b410871568612",
+      "original_bytes": 40040,
+      "access": "Retained machine-readable record; selected lines reviewed. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          985,
+          1020
+        ]
+      ]
+    },
+    {
+      "id": "C100",
+      "findings": [
+        "A19"
+      ],
+      "title": "A2 pair comparisons: first differing native token positions",
+      "original_sha256": "4a6195909098a62f463abacc64e693455eec2b9ce9fa420979cb1aa1b67ae227",
+      "original_bytes": 218081,
+      "access": "Retained machine-readable record; selected lines reviewed. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          5630,
+          5695
+        ]
+      ]
+    },
+    {
+      "id": "C101",
+      "findings": [
+        "A20"
+      ],
+      "title": "A diagnostic native timing fields per request",
+      "original_sha256": "0a122a07116dfe493c21f15c3ee2e74a8e2530e9a89138fe8d8b410871568612",
+      "original_bytes": 40040,
+      "access": "Retained machine-readable record; selected lines reviewed. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          55,
+          58
+        ],
+        [
+          71,
+          71
+        ],
+        [
+          302,
+          305
+        ],
+        [
+          318,
+          318
+        ],
+        [
+          543,
+          546
+        ],
+        [
+          559,
+          559
+        ],
+        [
+          784,
+          787
+        ],
+        [
+          800,
+          800
+        ]
+      ]
+    },
+    {
+      "id": "C102",
+      "findings": [
+        "A20"
+      ],
+      "title": "A2 native timing fields per request",
+      "original_sha256": "4a6195909098a62f463abacc64e693455eec2b9ce9fa420979cb1aa1b67ae227",
+      "original_bytes": 218081,
+      "access": "Retained machine-readable record; selected lines reviewed. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          128,
+          131
+        ],
+        [
+          144,
+          144
+        ],
+        [
+          822,
+          825
+        ],
+        [
+          838,
+          838
+        ],
+        [
+          1516,
+          1519
+        ],
+        [
+          1532,
+          1532
+        ],
+        [
+          2210,
+          2213
+        ],
+        [
+          2226,
+          2226
+        ],
+        [
+          2910,
+          2913
+        ],
+        [
+          2926,
+          2926
+        ],
+        [
+          3610,
+          3613
+        ],
+        [
+          3626,
+          3626
+        ],
+        [
+          4304,
+          4307
+        ],
+        [
+          4320,
+          4320
+        ],
+        [
+          5004,
+          5007
+        ],
+        [
+          5020,
+          5020
+        ]
+      ]
+    },
+    {
+      "id": "C103",
+      "findings": [
+        "O26"
+      ],
+      "title": "Post-acceptance report (02:14, 30 October): first-request residual",
+      "original_sha256": "b7fca603f5f0cb1767f2c97e14ac376366d4b6946db26bb68f70e8711118aa8b",
+      "original_bytes": 10014,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          55,
+          57
+        ],
+        [
+          62,
+          62
+        ]
+      ]
+    },
+    {
+      "id": "C104",
+      "findings": [
+        "O26"
+      ],
+      "title": "Run report (12:17, 30 October): first-request residual",
+      "original_sha256": "bbb1f7ba58ef07cae059621b05a4eff3c02154cdaa98de4bb38eaa0dd36594d3",
+      "original_bytes": 10381,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          61,
+          63
+        ],
+        [
+          70,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "C105",
+      "findings": [
+        "O26"
+      ],
+      "title": "Deliberate-stop report (30 October): first-request residual",
+      "original_sha256": "1a4d2f21564d930bda292a99ee72648227d0cdf23c5135ba902a1b121dc7157a",
+      "original_bytes": 11666,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          14,
+          14
+        ],
+        [
+          83,
+          83
+        ]
+      ]
+    },
+    {
+      "id": "C106",
+      "findings": [
+        "O26"
+      ],
+      "title": "Run report (16:18, 30 October): time to native generation",
+      "original_sha256": "6f2ac684a9832cc546492c5e6de6fe77995d37c8d92fc06adc7fe7a98014c5eb",
+      "original_bytes": 13594,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          104,
+          104
+        ]
+      ]
+    },
+    {
+      "id": "C107",
+      "findings": [
+        "O26"
+      ],
+      "title": "Run 039 report: first-request residual",
+      "original_sha256": "695ea3d3bdd9ed4d7a84833c51eb929043ff2b908c99578ddc826e4ab2d3a684",
+      "original_bytes": 24621,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          95,
+          97
+        ],
+        [
+          104,
+          104
+        ]
+      ]
+    },
+    {
+      "id": "C108",
+      "findings": [
+        "O26"
+      ],
+      "title": "Run 046 report: first-request timings",
+      "original_sha256": "09eea3c55ac97859b71d3eeeb0cb9c51f5b20a230762cefa11beffff7f3342f8",
+      "original_bytes": 17489,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          101,
+          103
+        ]
+      ]
+    },
+    {
+      "id": "C109",
+      "findings": [
+        "O26"
+      ],
+      "title": "C v5 report: first-request handler and client times",
+      "original_sha256": "25f708a0075f2c57ccc1f30623ef8ecc12db5f4dab09786db283ce780f49a1a8",
+      "original_bytes": 15162,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          134,
+          134
+        ]
+      ]
+    },
+    {
+      "id": "C110",
+      "findings": [
+        "O26"
+      ],
+      "title": "C6 run report: first-request residual",
+      "original_sha256": "44c61f3ec91356a8ffc641a18b3733d06ce5415c7c6992d7d88d33c5bd6c6cd7",
+      "original_bytes": 16685,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          108,
+          112
+        ],
+        [
+          117,
+          117
+        ]
+      ]
+    },
+    {
+      "id": "C111",
+      "findings": [
+        "O26"
+      ],
+      "title": "C6 acceptance letter: unresolved first-request residual",
+      "original_sha256": "9eca3dfb7a5c54ed4eb45ec0d42a6753d23af25e3ea445e2d95d343c0e8afca1",
+      "original_bytes": 8584,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          23,
+          23
+        ]
+      ]
+    },
+    {
+      "id": "C112",
+      "findings": [
+        "O26"
+      ],
+      "title": "A2 API phase timestamps per request",
+      "original_sha256": "4a6195909098a62f463abacc64e693455eec2b9ce9fa420979cb1aa1b67ae227",
+      "original_bytes": 218081,
+      "access": "Retained machine-readable record; selected lines reviewed. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          239,
+          263
+        ],
+        [
+          933,
+          957
+        ],
+        [
+          1627,
+          1651
+        ],
+        [
+          2321,
+          2345
+        ],
+        [
+          3021,
+          3045
+        ],
+        [
+          3721,
+          3745
+        ],
+        [
+          4415,
+          4439
+        ],
+        [
+          5115,
+          5139
+        ]
+      ]
+    },
+    {
+      "id": "C113",
+      "findings": [
+        "O27"
+      ],
+      "title": "02:14 run metrics (30 October): low-VRAM warning at request start",
+      "original_sha256": "a81831ea0578549b36d0ed5a42ad558413b3a410d4fa40a9f51b6fd5fd7a67d8",
+      "original_bytes": 16971,
+      "access": "Retained machine-readable record; selected lines reviewed. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          432,
+          432
+        ]
+      ]
+    },
+    {
+      "id": "C114",
+      "findings": [
+        "O27"
+      ],
+      "title": "Run 039 engine log: low-VRAM and lendable-slot warnings",
+      "original_sha256": "6c2d7e00f92ddec5f70cb01191c4a216e6b97f369be6ef79e62d502c5803a36c",
+      "original_bytes": 15217,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          58,
+          58
+        ],
+        [
+          108,
+          108
+        ]
+      ]
+    },
+    {
+      "id": "C115",
+      "findings": [
+        "O27"
+      ],
+      "title": "C6 run engine log: low-VRAM warning",
+      "original_sha256": "e65cbacd652468f312f8d05cce04b142e3e7d051fe845459481f18ac40243f1b",
+      "original_bytes": 15436,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          58,
+          58
+        ],
+        [
+          100,
+          100
+        ]
+      ]
+    },
+    {
+      "id": "C116",
+      "findings": [
+        "O27"
+      ],
+      "title": "Run 046 engine log: lendable-slot warning and free VRAM after loading",
+      "original_sha256": "3aebbe5f4b9e5688271e4d8fb304503b80e5ddc1aee87cb3d00378bf5faae68d",
+      "original_bytes": 14884,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          58,
+          58
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          78,
+          78
+        ]
+      ]
+    },
+    {
+      "id": "C117",
+      "findings": [
+        "A21"
+      ],
+      "title": "Run 046 engine log: stated sources of small output differences",
+      "original_sha256": "3aebbe5f4b9e5688271e4d8fb304503b80e5ddc1aee87cb3d00378bf5faae68d",
+      "original_bytes": 14884,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          11,
+          11
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          92,
+          92
+        ],
+        [
+          100,
+          100
+        ]
+      ]
+    },
+    {
+      "id": "C118",
+      "findings": [
+        "A22"
+      ],
+      "title": "Evidence note: control-vector on/off display rates and output differences",
+      "original_sha256": "51d18999b5310c333d34910677d733b5652cf81afa315f122cb7be4abba800cd",
+      "original_bytes": 8919,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          33,
+          33
+        ]
+      ]
+    },
+    {
+      "id": "C119",
+      "findings": [
+        "A23"
+      ],
+      "title": "Session record (27-30 October): earlier missing-brace outputs",
+      "original_sha256": "0508f695afbc000a057d54991832127373b8d208609e47d3c906cfd1abb5ff98",
+      "original_bytes": 69040,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          23,
+          23
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          47,
+          47
+        ],
+        [
+          50,
+          50
+        ]
+      ]
+    },
+    {
+      "id": "C120",
+      "findings": [
+        "A23"
+      ],
+      "title": "Post-acceptance decisions (30 October): raw-answer score",
+      "original_sha256": "a8d8c65befdc9fdf5eec4bc599a841cea8f63ee6c135d85ba070f6fe4161df52",
+      "original_bytes": 3156,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "C121",
+      "findings": [
+        "O28"
+      ],
+      "title": "RAM investigation trigger report: page-residency samples before and after reload",
+      "original_sha256": "ca97d87f0483d47842a5eca805fc2659780bba4157181a78b976626c5a4596c8",
+      "original_bytes": 6723,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          38,
+          43
+        ]
+      ]
+    },
+    {
+      "id": "C122",
+      "findings": [
+        "O28"
+      ],
+      "title": "RAM reduction investigation (25 October): residency sample counts",
+      "original_sha256": "673f743ae52cdc5d5944f6871c36e9c65c1ecb6c02284b731ad2da52176c7b9a",
+      "original_bytes": 10935,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          51,
+          52
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          67,
+          67
+        ]
+      ]
+    },
+    {
+      "id": "C123",
+      "findings": [
+        "O29"
+      ],
+      "title": "Evidence note: OS physical use minus engine arena at three points",
+      "original_sha256": "51d18999b5310c333d34910677d733b5652cf81afa315f122cb7be4abba800cd",
+      "original_bytes": 8919,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          15,
+          15
+        ],
+        [
+          17,
+          21
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          25,
+          25
+        ]
+      ]
+    },
+    {
+      "id": "C124",
+      "findings": [
+        "BC32"
+      ],
+      "title": "Run 046 final report: production-entry deliberate stop and child-reference branch",
+      "original_sha256": "e18312d3915379b21b7de92b2fec91153f7c9ce222d0880a55ab1af184eb0e37",
+      "original_bytes": 16489,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          3,
+          3
+        ],
+        [
+          35,
+          38
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          116,
+          116
+        ]
+      ]
+    },
+    {
+      "id": "C125",
+      "findings": [
+        "BC32"
+      ],
+      "title": "Run 046 display text: attributed child reference and unverified status",
+      "original_sha256": "be9a84856d7dc461bc2d83a61968bc392605c77fdd0376ab07e35a84688e71d2",
+      "original_bytes": 4631,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          1
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          34,
+          39
+        ]
+      ]
+    },
+    {
+      "id": "C126",
+      "findings": [
+        "BC32"
+      ],
+      "title": "Independent acceptance review of run 046",
+      "original_sha256": "15b2bd747cd1b8e7397923b165b8ba96337729828156957d2bc6fc019a6107f2",
+      "original_bytes": 2211,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "C127",
+      "findings": [
+        "BC32"
+      ],
+      "title": "Independent lifecycle review of run 046",
+      "original_sha256": "ff019944b1c8bd65d32a9e8bc1a705ffa9fe2552da70804c1b0d0079ee2cdff7",
+      "original_bytes": 4342,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "C128",
+      "findings": [
+        "BC32"
+      ],
+      "title": "Approval letter 047: both production-entry branches exercised",
+      "original_sha256": "6f1bacc8a1677e050292059060e319ab14119eec9849a37bd177c66cc2fd42f4",
+      "original_bytes": 4695,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          5,
+          5
+        ],
+        [
+          15,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "C129",
+      "findings": [
+        "BC33"
+      ],
+      "title": "Run report (12:17, 30 October): parent-valid branch measurements",
+      "original_sha256": "bbb1f7ba58ef07cae059621b05a4eff3c02154cdaa98de4bb38eaa0dd36594d3",
+      "original_bytes": 10381,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          26,
+          26
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          70,
+          72
+        ],
+        [
+          76,
+          76
+        ]
+      ]
+    },
+    {
+      "id": "C130",
+      "findings": [
+        "BC33"
+      ],
+      "title": "Request letter 017: earlier sample08 failure and no-fix statement",
+      "original_sha256": "6c2e5db98230f5339721a27c6f42dbe476066ea7008e5087d8f98b8726c8de06",
+      "original_bytes": 4731,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          16,
+          17
+        ]
+      ]
+    },
+    {
+      "id": "C131",
+      "findings": [
+        "BC34",
+        "BC26"
+      ],
+      "title": "Image operations final report: 58-pass fixture replaced by a 65-case check",
+      "original_sha256": "0f96f4a212b27b0b6b9586696d50e72a03c9def4515d9446bf902604632441a0",
+      "original_bytes": 8109,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          22,
+          24
+        ],
+        [
+          29,
+          29
+        ]
+      ]
+    },
+    {
+      "id": "C132",
+      "findings": [
+        "BC34",
+        "BC26"
+      ],
+      "title": "Capability correction: withdrawn source reading",
+      "original_sha256": "e49a8c1e6b6d775beb3d3edc2c140b466458ba71efd46df264920b2426a0a541",
+      "original_bytes": 2221,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "C133",
+      "findings": [
+        "BC34",
+        "BC26"
+      ],
+      "title": "Earlier capability report version: 58 passes",
+      "original_sha256": "ebacba3eb6d9bdd503cf682a57fb9ff52b668ebd97d464ade2b92265b5fdeb1e",
+      "original_bytes": 6991,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          22,
+          22
+        ],
+        [
+          27,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "C134",
+      "findings": [
+        "BC34"
+      ],
+      "title": "Stage 1 broker implementation review: defects after 24 passing cases",
+      "original_sha256": "7a5187ab424acaa56bae963c5f3d0761330fcb5e42457e2d4631a6705777d318",
+      "original_bytes": 4778,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          5,
+          5
+        ],
+        [
+          27,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "C135",
+      "findings": [
+        "BC34"
+      ],
+      "title": "C v2 requirements: identity hole found after 196 passing CPU checks",
+      "original_sha256": "fe3ecf6c998183e8c36d879b7018904b2ff744d6408a044fe31ccf54d4332e3c",
+      "original_bytes": 5187,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          25,
+          25
+        ]
+      ]
+    },
+    {
+      "id": "C136",
+      "findings": [
+        "BC34"
+      ],
+      "title": "C v2 precheck review: earlier passes kept as history",
+      "original_sha256": "0578e82aac00ea4d2b5a0c7bc11b936d1a7af791e8f0aaee87fd92b5736f7f50",
+      "original_bytes": 2504,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "C137",
+      "findings": [
+        "BC34"
+      ],
+      "title": "Stage 1 implementation review: child role not bound to its registered context",
+      "original_sha256": "8e4ffe66f0f68fc6a3b73298ca87859b837af608e2bdabbfdabbb8984086059b",
+      "original_bytes": 5342,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          7,
+          7
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          50,
+          50
+        ]
+      ]
+    },
+    {
+      "id": "C138",
+      "findings": [
+        "BC35"
+      ],
+      "title": "Interim review of the A diagnostic tool: unobserved outcome reported as not reproduced",
+      "original_sha256": "119a214d879ef4b7745b61571350f4d890f2afe8734e0ef8cf9c3a9c2868bb87",
+      "original_bytes": 9322,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          5,
+          6
+        ],
+        [
+          17,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "C139",
+      "findings": [
+        "BC36"
+      ],
+      "title": "Go letter 053: outcome labels fixed before the A diagnostic",
+      "original_sha256": "5a5f1485962987c03a58dcc46cffdd7c38727f9491feb86f2b1026f401796e6b",
+      "original_bytes": 6797,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          24,
+          25
+        ]
+      ]
+    },
+    {
+      "id": "C140",
+      "findings": [
+        "BC36"
+      ],
+      "title": "Acceptance letter 058: missing brace in the model output and observed nondeterminism",
+      "original_sha256": "09020e1768fc5297398e9c8a6374b5acb2bb4762dc1e6dbcec4fa84c77bda7ce",
+      "original_bytes": 5850,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          19,
+          19
+        ]
+      ]
+    },
+    {
+      "id": "C141",
+      "findings": [
+        "BC37"
+      ],
+      "title": "Reply draft after approval 076: fixed check rejected the withdrawal wording",
+      "original_sha256": "048d1d7456794d2e03233b51a964c983d2edf71d0d03e0904b9e2c3dd72ae130",
+      "original_bytes": 3401,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          13,
+          13
+        ],
+        [
+          17,
+          17
+        ]
+      ]
+    },
+    {
+      "id": "C142",
+      "findings": [
+        "BC37"
+      ],
+      "title": "Receipt 053 requirements: title spacing and status-line mismatches",
+      "original_sha256": "f89b59e60f91e91d0799297151b1ec52ec797b0e8f5430db3b8601e3b06949ca",
+      "original_bytes": 1988,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          9,
+          9
+        ]
+      ]
+    },
+    {
+      "id": "C143",
+      "findings": [
+        "BC37"
+      ],
+      "title": "Letter 055: normalized title and status lines for a new receipt",
+      "original_sha256": "13494df017f1a68263542f2a43b89ecab350607b180b4b4bfd42738ba40eeff7",
+      "original_bytes": 2807,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          5,
+          5
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          22,
+          22
+        ]
+      ]
+    },
+    {
+      "id": "C144",
+      "findings": [
+        "BC37"
+      ],
+      "title": "Receipt for approval 079: early stop messages quarantined",
+      "original_sha256": "9380dfe4c74e1a53d933f1d6855cd01db2e708d597857274e7da7b7d1342a627",
+      "original_bytes": 2297,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          18,
+          18
+        ]
+      ]
+    },
+    {
+      "id": "C145",
+      "findings": [
+        "BC37"
+      ],
+      "title": "Letter 069: earlier stop not reused",
+      "original_sha256": "8fccc8bf0254c3b74650de5fc28c26edead16a4b0444e007871333bd7558ac78",
+      "original_bytes": 3026,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          19,
+          21
+        ]
+      ]
+    },
+    {
+      "id": "C146",
+      "findings": [
+        "BC37"
+      ],
+      "title": "Stage 1 go170 receipt: early stop quarantined",
+      "original_sha256": "e41d5a06a510e699b15aaaeb6cd06c759a1084faa019d56bce091f0a04f3d04d",
+      "original_bytes": 4236,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          22,
+          22
+        ]
+      ]
+    },
+    {
+      "id": "C147",
+      "findings": [
+        "BC38"
+      ],
+      "title": "Acceptance 041: status-line edits invalidated whole-byte pins",
+      "original_sha256": "240d65f649c8e7c55ab8b4004788005bfdbcb28157410a22d61a7a846438253d",
+      "original_bytes": 16097,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          17,
+          17
+        ],
+        [
+          36,
+          44
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          116,
+          116
+        ]
+      ]
+    },
+    {
+      "id": "C148",
+      "findings": [
+        "BC38"
+      ],
+      "title": "Snapshot of letter 041: re-pin required",
+      "original_sha256": "7774aa3c8b9e783563bbf8f0eaa6d9b05d385b096279f4d2366232424ca30245",
+      "original_bytes": 6794,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          20,
+          20
+        ],
+        [
+          26,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "C149",
+      "findings": [
+        "BC39"
+      ],
+      "title": "Run 035 report: approval-comparison stop without saved dictionaries",
+      "original_sha256": "b4d0a729ad0718d181f8cce6ebbe6bdc4a5d8ce6c6b56cd50a448293f70e59e1",
+      "original_bytes": 8977,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          21,
+          25
+        ]
+      ]
+    },
+    {
+      "id": "C150",
+      "findings": [
+        "BC39"
+      ],
+      "title": "A2 author failure analysis: identity mismatch without saved new values",
+      "original_sha256": "fd6f42f3cc41c7a584c3890c1c51099c7d3ed99f8abe7e2b83c677c8a133a200",
+      "original_bytes": 4426,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          15,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "C151",
+      "findings": [
+        "BC39"
+      ],
+      "title": "A2 implementation notes: CPU attempt without a saved stack",
+      "original_sha256": "bfb5a2575774b4ef29361b17261fa0cd739f17d7f2c0c2a814350683d989dcc8",
+      "original_bytes": 6627,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          15,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "C152",
+      "findings": [
+        "BC39"
+      ],
+      "title": "Letter 094: C v4 rejection record without filename or traceback",
+      "original_sha256": "f0fc087f1539f98b45e0ba391babc6b6368e8472cd847b75e5cb74afa583cda6",
+      "original_bytes": 6139,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          12,
+          12
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          26,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "C153",
+      "findings": [
+        "BC39"
+      ],
+      "title": "Letter 173: earlier failure without traceback and new primary-failure requirement",
+      "original_sha256": "9eb87704bc864419a06becdc13b27146fa427442cc155b4a3280535d532bea9b",
+      "original_bytes": 15955,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          22,
+          22
+        ],
+        [
+          36,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "C154",
+      "findings": [
+        "BC39"
+      ],
+      "title": "Run 170 report: controller saved type, message and phase only",
+      "original_sha256": "cd73ce9e31cdc17dc2efb0e127953cf8a01eb367f2d9ec4cea39d382aca15e8e",
+      "original_bytes": 9970,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          33,
+          33
+        ]
+      ]
+    },
+    {
+      "id": "C155",
+      "findings": [
+        "BC39"
+      ],
+      "title": "Run 177 report: guard failure without saved candidate sets",
+      "original_sha256": "99f3a3856b4174e640b95c48ac61230ae848163db775d971bbd81b6811e62d54",
+      "original_bytes": 12865,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          62,
+          62
+        ]
+      ]
+    },
+    {
+      "id": "C156",
+      "findings": [
+        "BC40"
+      ],
+      "title": "C6 preparation report: removed harness checks and CPU replay of run 046 traffic",
+      "original_sha256": "bb9376930dfcfcfb10a33074f50020f3079ce124c9f95eb59163297c18b75e02",
+      "original_bytes": 6177,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          3,
+          3
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          17,
+          23
+        ]
+      ]
+    },
+    {
+      "id": "C157",
+      "findings": [
+        "BC41"
+      ],
+      "title": "Diagnostic reuse design: re-serializing post path unsuitable for exact replay",
+      "original_sha256": "f8ac5a323923407aec411589930146711df1666687b9b7a870fa075c29a8da98",
+      "original_bytes": 14683,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          19,
+          19
+        ]
+      ]
+    },
+    {
+      "id": "C158",
+      "findings": [
+        "BC41"
+      ],
+      "title": "Replay fixture selection: equal JSON values with different bytes",
+      "original_sha256": "caea9c0c15fda3c56819fa7204bfaff2694c23a778d4bc8b14f4432fd7390af4",
+      "original_bytes": 7334,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          25,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "C159",
+      "findings": [
+        "BC41"
+      ],
+      "title": "Letter 170: editor auto-formatting changed pinned bytes",
+      "original_sha256": "aafe73d464b40f62ae7a6a2c827d317b9ec901197cafb1f0e08fcf8b3f75c9be",
+      "original_bytes": 13298,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          29,
+          30
+        ]
+      ]
+    },
+    {
+      "id": "C160",
+      "findings": [
+        "S30"
+      ],
+      "title": "A3 result report: one reused PID among 90 recorded identities",
+      "original_sha256": "6ffff5b3916a332d1b3df254200dbfe4cd6bfbee7a7bd062bbb5402d27859489",
+      "original_bytes": 17879,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "C161",
+      "findings": [
+        "S30"
+      ],
+      "title": "Stage 1 go163 receipt: identity check with one reused PID",
+      "original_sha256": "ea071325d1e445fd05f810d053e1883927e243d24b25c1c11cae70fd228bbf7b",
+      "original_bytes": 3676,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          22,
+          22
+        ]
+      ]
+    },
+    {
+      "id": "C162",
+      "findings": [
+        "S30"
+      ],
+      "title": "Stage 1 preparation 168: identity check with one reused PID",
+      "original_sha256": "393b58d360f1e013e6d679e9037e75bc45b2ea8ce0d7c4864085d7281a7b5312",
+      "original_bytes": 13119,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          69,
+          69
+        ]
+      ]
+    },
+    {
+      "id": "C163",
+      "findings": [
+        "S30"
+      ],
+      "title": "Stage 1 go170 receipt: identity check with two reused PIDs",
+      "original_sha256": "e41d5a06a510e699b15aaaeb6cd06c759a1084faa019d56bce091f0a04f3d04d",
+      "original_bytes": 4236,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          20,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "C164",
+      "findings": [
+        "S30"
+      ],
+      "title": "Run 170 report: identity check after the run",
+      "original_sha256": "cd73ce9e31cdc17dc2efb0e127953cf8a01eb367f2d9ec4cea39d382aca15e8e",
+      "original_bytes": 9970,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          53,
+          53
+        ]
+      ]
+    },
+    {
+      "id": "C165",
+      "findings": [
+        "S30"
+      ],
+      "title": "Preparation 175 report: identity check over 537 records",
+      "original_sha256": "8af26718e2fe3bdfa80e98d60aa51d57de78a4ba4a12d6569ed3be80375c14af",
+      "original_bytes": 9882,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          50,
+          50
+        ]
+      ]
+    },
+    {
+      "id": "C166",
+      "findings": [
+        "S30"
+      ],
+      "title": "Pre-launch inspection before run 177: identity counts",
+      "original_sha256": "2b66a8cd3010f508b2a1d29c421d8ba692f130ce4d78ef1f98d43f334a7b16d0",
+      "original_bytes": 1729,
+      "access": "Retained machine-readable record; selected lines reviewed. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "C167",
+      "findings": [
+        "BC42"
+      ],
+      "title": "C v3 result report: capability probe requested an undefined metrics path",
+      "original_sha256": "950cf59042ebd067500e23e529b1122a0ee0991fcabe2a3548a49eda423452be",
+      "original_bytes": 13330,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "C168",
+      "findings": [
+        "BC42"
+      ],
+      "title": "Letter 094: five boundary types of harness live failures",
+      "original_sha256": "f0fc087f1539f98b45e0ba391babc6b6368e8472cd847b75e5cb74afa583cda6",
+      "original_bytes": 6139,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          21,
+          21
+        ]
+      ]
+    },
+    {
+      "id": "C169",
+      "findings": [
+        "BC42",
+        "BC08"
+      ],
+      "title": "Letter 108: five C failures attributed to six harness-side boundaries",
+      "original_sha256": "a6eca3ec77df853f1e7172aea973a8141b23121395bcc0a94e53e6792dfd4230",
+      "original_bytes": 5384,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          17,
+          17
+        ]
+      ]
+    },
+    {
+      "id": "C170",
+      "findings": [
+        "BC42"
+      ],
+      "title": "Session record: harness-versus-real mismatches not caught by synthetic CPU fixtures",
+      "original_sha256": "0508f695afbc000a057d54991832127373b8d208609e47d3c906cfd1abb5ff98",
+      "original_bytes": 69040,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          148,
+          150
+        ],
+        [
+          153,
+          153
+        ]
+      ]
+    },
+    {
+      "id": "C171",
+      "findings": [
+        "BC43"
+      ],
+      "title": "Route-B comparison repair: boot identifier unchanged after restart",
+      "original_sha256": "1a038be13ec7716e4ce9350c07efabf6a056ef9fc389d236d7ea18b76e2e9230",
+      "original_bytes": 11935,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          33,
+          33
+        ]
+      ]
+    },
+    {
+      "id": "C172",
+      "findings": [
+        "BC44"
+      ],
+      "title": "Production results: reviewer-side CRLF parsing false negatives",
+      "original_sha256": "c7bb5169eb66a2013d3f624d1eb189bb190681649d5e3969c7758856c4e757ed",
+      "original_bytes": 4974,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          26,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "C173",
+      "findings": [
+        "BC44"
+      ],
+      "title": "Post-apply review: reviewer-only CRLF parser defect",
+      "original_sha256": "c81ba61f66d74f9cc7260b6781f8f9baf1ebaf02a4a9b786842d46d19bd26249",
+      "original_bytes": 2839,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "C174",
+      "findings": [
+        "BC45"
+      ],
+      "title": "Server source excerpt: cached_tokens defaults to zero when reuse is absent",
+      "original_sha256": "732026120bf4942ed91fd81e591c1c1ff518dc4d736d541194357a5cfa9e5358",
+      "original_bytes": 50553,
+      "access": "Retained source excerpt; selected lines reviewed. Correspondence with the executed binary was not verified.",
+      "reviewed_line_ranges": [
+        [
+          402,
+          408
+        ]
+      ]
+    },
+    {
+      "id": "C175",
+      "findings": [
+        "BC45"
+      ],
+      "title": "Independent research review: API zero cache count can be a missing-value fallback",
+      "original_sha256": "553930a161ad0ccef77d37f60d9586149a8d18fe976e6496a212f67cb6679c8d",
+      "original_bytes": 2222,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          13,
+          13
+        ]
+      ]
+    },
+    {
+      "id": "C176",
+      "findings": [
+        "BC45"
+      ],
+      "title": "A2 implementation notes: missing native cache fields not treated as cold",
+      "original_sha256": "bfb5a2575774b4ef29361b17261fa0cd739f17d7f2c0c2a814350683d989dcc8",
+      "original_bytes": 6627,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          11,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "C177",
+      "findings": [
+        "S31"
+      ],
+      "title": "Stage 1 preparation 157: CPU reproduction of replacement contention",
+      "original_sha256": "3ddf6a32f016313147abe62322110ccb9f63110e12cbb3a4ddfd52ac0ea9c8a3",
+      "original_bytes": 7180,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          18,
+          21
+        ]
+      ]
+    },
+    {
+      "id": "C178",
+      "findings": [
+        "S31"
+      ],
+      "title": "Stage 1 preparation 161: replacement failures before success",
+      "original_sha256": "718863a635e04cb6b8bf7568664ef57550a91eefe9e9429f809704d2429fcd24",
+      "original_bytes": 7017,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          24,
+          25
+        ]
+      ]
+    },
+    {
+      "id": "C179",
+      "findings": [
+        "BC46"
+      ],
+      "title": "Saved child answer: stated direction contradicts its own note",
+      "original_sha256": "ec9cb0ce9de55556f6bed3f7b91b52cddaacd9fb85b4b822a3e44f35c51e1519",
+      "original_bytes": 975,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          13,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "C180",
+      "findings": [
+        "BC46"
+      ],
+      "title": "Session record: direction-contradiction verifier",
+      "original_sha256": "0508f695afbc000a057d54991832127373b8d208609e47d3c906cfd1abb5ff98",
+      "original_bytes": 69040,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          27,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "C181",
+      "findings": [
+        "S32"
+      ],
+      "title": "Go letter 177: 4B VRAM requirement and stop-baseline margin",
+      "original_sha256": "ed1e076590ea7352d07f954c9e06b2fa3386a03ab85796c2328ac8edf72a6031",
+      "original_bytes": 14426,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          22,
+          22
+        ],
+        [
+          57,
+          57
+        ]
+      ]
+    },
+    {
+      "id": "C182",
+      "findings": [
+        "S32"
+      ],
+      "title": "Letter 184: margin after run 177 and missing post-release measurement",
+      "original_sha256": "3859725aba89661dd0ee95de0a44840c4e868b6aeaf7d2c9311eccea2fc9f967",
+      "original_bytes": 15461,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          57,
+          57
+        ]
+      ]
+    },
+    {
+      "id": "C183",
+      "findings": [
+        "S32"
+      ],
+      "title": "Run 186 report: stop-to-launch times and 4B load not reached",
+      "original_sha256": "a51dcf9ee18fd3ebdb9d80a3176d906d391ed314fe752fdaea469ac2be99ab0f",
+      "original_bytes": 10556,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          20,
+          20
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          59,
+          59
+        ]
+      ]
+    },
+    {
+      "id": "C184",
+      "findings": [
+        "S32"
+      ],
+      "title": "Preparation 184 report: run 177 phase times",
+      "original_sha256": "8ddbfd20ff3263a06f72ef7f92e8ecf416ee9c8892994a1b898dad42fc964962",
+      "original_bytes": 10259,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          41,
+          41
+        ]
+      ]
+    },
+    {
+      "id": "C185",
+      "findings": [
+        "S32"
+      ],
+      "title": "Preparation 175 report: weight verification time",
+      "original_sha256": "8af26718e2fe3bdfa80e98d60aa51d57de78a4ba4a12d6569ed3be80375c14af",
+      "original_bytes": 9882,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          38,
+          38
+        ]
+      ]
+    },
+    {
+      "id": "C186",
+      "findings": [
+        "S33"
+      ],
+      "title": "Input audit 146: rendered rule text and skill-overview counts",
+      "original_sha256": "1b1c7f5c60e10093117717a9527cbf38c2b0875f16bd79f4d6070764abd3d5c2",
+      "original_bytes": 9763,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          40,
+          40
+        ]
+      ]
+    },
+    {
+      "id": "C187",
+      "findings": [
+        "S33"
+      ],
+      "title": "Preparation 168 report: rule text growth and overview omissions",
+      "original_sha256": "dd1b9d701e6c16584cb91a427cc8165d5beba182c07eae14f480e74c2b4ee481",
+      "original_bytes": 9866,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          46,
+          46
+        ]
+      ]
+    },
+    {
+      "id": "C188",
+      "findings": [
+        "S34"
+      ],
+      "title": "Run 177 report: prefix reuse on the second request",
+      "original_sha256": "99f3a3856b4174e640b95c48ac61230ae848163db775d971bbd81b6811e62d54",
+      "original_bytes": 12865,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          46,
+          46
+        ]
+      ]
+    },
+    {
+      "id": "C189",
+      "findings": [
+        "S35"
+      ],
+      "title": "Run 154 report: guard sample gaps",
+      "original_sha256": "7865fb8707d6707b32c7e0ef437df74b119ad2a735920bcf81ffd33c31cb80cb",
+      "original_bytes": 11419,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          27,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "C190",
+      "findings": [
+        "S35"
+      ],
+      "title": "Run 163 report: guard sample gaps",
+      "original_sha256": "7388e0cc635bbb0d10a75f9017259ea83948afd1084d6b6a3bc3f059ebc3cc25",
+      "original_bytes": 12876,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          53,
+          53
+        ]
+      ]
+    },
+    {
+      "id": "C191",
+      "findings": [
+        "S35"
+      ],
+      "title": "Run 170 final review: guard sample gap check",
+      "original_sha256": "0638cb0faa5c909b688de69e66db1122037ce321cdf76cee14962f8b747a61cb",
+      "original_bytes": 8968,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          46,
+          46
+        ],
+        [
+          54,
+          54
+        ],
+        [
+          56,
+          56
+        ]
+      ]
+    },
+    {
+      "id": "C192",
+      "findings": [
+        "S35"
+      ],
+      "title": "Run 177 report: guard sample gaps and shutdown interval",
+      "original_sha256": "99f3a3856b4174e640b95c48ac61230ae848163db775d971bbd81b6811e62d54",
+      "original_bytes": 12865,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          66,
+          66
+        ],
+        [
+          68,
+          68
+        ]
+      ]
+    },
+    {
+      "id": "C193",
+      "findings": [
+        "S36",
+        "S08"
+      ],
+      "title": "Run 163 report: snapshot publication retry",
+      "original_sha256": "7388e0cc635bbb0d10a75f9017259ea83948afd1084d6b6a3bc3f059ebc3cc25",
+      "original_bytes": 12876,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          50,
+          51
+        ]
+      ]
+    },
+    {
+      "id": "C194",
+      "findings": [
+        "S36",
+        "S08"
+      ],
+      "title": "Run 170 report: snapshot publication retry",
+      "original_sha256": "cd73ce9e31cdc17dc2efb0e127953cf8a01eb367f2d9ec4cea39d382aca15e8e",
+      "original_bytes": 9970,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          41,
+          41
+        ]
+      ]
+    },
+    {
+      "id": "C195",
+      "findings": [
+        "S36",
+        "S08"
+      ],
+      "title": "Run 177 report: snapshot publication retries",
+      "original_sha256": "99f3a3856b4174e640b95c48ac61230ae848163db775d971bbd81b6811e62d54",
+      "original_bytes": 12865,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          70,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "C196",
+      "findings": [
+        "S36"
+      ],
+      "title": "Preparation 161 final review: CPU publication retries",
+      "original_sha256": "76a9c15d18e0782216b88d3e192d1d0b18e5426e83b0bb4d09043eaddb0bafab",
+      "original_bytes": 4362,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          33,
+          34
+        ]
+      ]
+    },
+    {
+      "id": "C197",
+      "findings": [
+        "S36"
+      ],
+      "title": "Preparation 166: CPU publication retries",
+      "original_sha256": "e7b827cdbdf7df8f890ad0fe0be27daa686d1d86fae9a687e8c37bb5347a8814",
+      "original_bytes": 12095,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          36,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "C198",
+      "findings": [
+        "S37",
+        "S04"
+      ],
+      "title": "Run 163 report: NoSuchProcess while reading an owned process",
+      "original_sha256": "7388e0cc635bbb0d10a75f9017259ea83948afd1084d6b6a3bc3f059ebc3cc25",
+      "original_bytes": 12876,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          45,
+          46
+        ]
+      ]
+    },
+    {
+      "id": "C199",
+      "findings": [
+        "S37",
+        "S04"
+      ],
+      "title": "Run 170 report: setup stopped by NoSuchProcess without traceback",
+      "original_sha256": "cd73ce9e31cdc17dc2efb0e127953cf8a01eb367f2d9ec4cea39d382aca15e8e",
+      "original_bytes": 9970,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          3,
+          3
+        ],
+        [
+          33,
+          33
+        ]
+      ]
+    },
+    {
+      "id": "C200",
+      "findings": [
+        "S37",
+        "S04"
+      ],
+      "title": "Run 170 cause review: probable cause candidate without call site",
+      "original_sha256": "38cb5deaef68da8d80721f754ae1293c88a7320da7fb751262b7916c7aac8df8",
+      "original_bytes": 7479,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          5,
+          5
+        ],
+        [
+          28,
+          28
+        ]
+      ]
+    },
+    {
+      "id": "C201",
+      "findings": [
+        "S37"
+      ],
+      "title": "Run 177 report: NoSuchProcess recorded as a capture error",
+      "original_sha256": "99f3a3856b4174e640b95c48ac61230ae848163db775d971bbd81b6811e62d54",
+      "original_bytes": 12865,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          64,
+          64
+        ]
+      ]
+    },
+    {
+      "id": "C202",
+      "findings": [
+        "S38"
+      ],
+      "title": "Stage 1 preparation report 138: synthetic tasks B and C",
+      "original_sha256": "23286b20e5e1979c856654b5f3707e7eddcf0710ce1a5bff35b7c9a17a648c41",
+      "original_bytes": 37066,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          356,
+          552
+        ]
+      ]
+    },
+    {
+      "id": "C203",
+      "findings": [
+        "A15"
+      ],
+      "title": "Stage 1 preparation 166: control vector on for Qwen and none for the 4B model",
+      "original_sha256": "e7b827cdbdf7df8f890ad0fe0be27daa686d1d86fae9a687e8c37bb5347a8814",
+      "original_bytes": 12095,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          24,
+          24
+        ]
+      ]
+    },
+    {
+      "id": "C204",
+      "findings": [
+        "README"
+      ],
+      "title": "DeepSeek configuration review (9 November): engine build without proof of upstream correspondence",
+      "original_sha256": "6c73b6ade56dde5327ff35fad9b43827abbffea8dd7f61ed7c81d856fb8ecbb0",
+      "original_bytes": 14915,
+      "access": "Retained original; selected lines reviewed for this addition. No new model experiment.",
+      "reviewed_line_ranges": [
+        [
+          77,
+          77
+        ]
+      ]
     }
   ]
 }

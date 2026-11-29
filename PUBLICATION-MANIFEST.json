@@ -44,8 +44,8 @@
     },
     {
       "path": "evidence/correction-sources.json",
-      "bytes": 42187,
-      "sha256": "64347b9d6ac001af319116671d44c5466cab7a46a28872f0ba9295a79d4d9b6b"
+      "bytes": 105419,
+      "sha256": "5f75f5409522d15f2fbfd9a50eb34b7d0bdb9b8d72f69d78f2096de80031435c"
     },
     {
       "path": "evidence/cross-run-request-comparison.json",
@@ -124,8 +124,8 @@
     },
     {
       "path": "NOTICE.md",
-      "bytes": 1344,
-      "sha256": "f4a6bc7764266f60bb0e890351fd71f42754cb0eb71e7a64c515a5b994a0b4b7"
+      "bytes": 1370,
+      "sha256": "5de2cacf15a7cce90aca08dc89f86832583a30a7ed01bd28b8c76b4ffc729d3d"
     },
     {
       "path": "patches/README.md",
@@ -144,8 +144,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9601,
-      "sha256": "451dca2048532bd1bd1e4761116b34af4844c504b08ac13d069504e4f7dff457"
+      "bytes": 10010,
+      "sha256": "00a4cfd660031e1611e3e69acfeab96b796dd49c2061f49ebbf2398a2159b61b"
     },
     {
       "path": "research/2026-report.md",
@@ -169,8 +169,8 @@
     },
     {
       "path": "research/expanded-findings.md",
-      "bytes": 38668,
-      "sha256": "d2ca2637c25407483ca6edd8ddd0d5b78056d06cafbffa347d48c0d45d8e064d"
+      "bytes": 59781,
+      "sha256": "a9d4a35c34f1ff20363efbeedfb5b73a7122aceb7f801df195c1e563979c8672"
     },
     {
       "path": "research/formatting-and-reproducibility.md",
@@ -194,13 +194,13 @@
     },
     {
       "path": "research/publication-corrections.md",
-      "bytes": 10920,
-      "sha256": "39ab61732573554a5a1aca4709fa9e7b5fff6226f45af298aa0bdfd28e360def"
+      "bytes": 14010,
+      "sha256": "bd344119338223fcda03f4daab53ded51b673ada8f07e0d1f89c238d40fbaff1"
     },
     {
       "path": "research/reliability-case-studies.md",
-      "bytes": 9167,
-      "sha256": "1ca714ae7f44012f80279967c348cf55de3c88aa825fb2a509fa26a28bf4d4bc"
+      "bytes": 10022,
+      "sha256": "c9dfb402de0db750460cae3c101dc07b03dfefb70065b5c2430042182cef9f1a"
     },
     {
       "path": "research/reported-observations.md",
@@ -239,8 +239,13 @@
     },
     {
       "path": "VALIDATION.md",
-      "bytes": 9192,
-      "sha256": "f83110c798c6ee9d52ce971465b0b9cf7e1b53f4d9aeb114f0bac482cd03a449"
+      "bytes": 9945,
+      "sha256": "60830f173043e1c340c7c981dc0cbae365d8d26957b805f063ee0a42dee2ed97"
+    },
+    {
+      "path": "evidence/stage1-tasks-bc.json",
+      "bytes": 8263,
+      "sha256": "8c96b0d9362e479704af0a05813be833ad5f6068bf9058cebb019e1f7ccfea2c"
     }
   ]
 }
