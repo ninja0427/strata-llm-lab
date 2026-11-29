@@ -8,9 +8,29 @@
       "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
     },
     {
+      "path": ".github/ISSUE_TEMPLATE/reproduction-report.md",
+      "bytes": 1166,
+      "sha256": "810c987a5c773922a531a289feebacd719e7d83c38d6ef6a7e98d6aceb530763"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/usage-report.md",
+      "bytes": 1088,
+      "sha256": "8301396d3f127cc44839185dc0036f11c8c2c03e54406ed8fdc8b810b68ec940"
+    },
+    {
       "path": ".gitignore",
       "bytes": 4858,
       "sha256": "67c4e3e07fe6fc1c0ea7b76e79f26605488ce9b139e9542de655bdb9e289f114"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 2126,
+      "sha256": "e13c0fe8b080bb7c9dc6e083282904c3f31eb24a5e8693d214b27e9e53f73b57"
+    },
+    {
+      "path": "docs/try-it.md",
+      "bytes": 2772,
+      "sha256": "70836296271246bcaeb8c1679a0cd1ca4c7f59f07378515e37620a58cb1a03af"
     },
     {
       "path": "evidence/bundle-coverage.json",
@@ -99,13 +119,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 4089,
-      "sha256": "c16879345266ae251d3f2179eec90d8004fc08eb3b5c647de442313b46ae9d27"
+      "bytes": 4699,
+      "sha256": "e28341e4bc215e2a85423180ea2bb1e6b82a4494934d80fe4ef0a679f69c2d03"
     },
     {
       "path": "research/2026-report.md",
       "bytes": 13040,
       "sha256": "3f85a40a81c9a29a8723895b3e9369033e40c58814c0a825470f2ef817ada844"
+    },
+    {
+      "path": "research/community-evidence.md",
+      "bytes": 1729,
+      "sha256": "7f73a6cdb0fcff0d39125143637835cb2aa2b1f33f7e00d400dc2a9e72bd605b"
     },
     {
       "path": "research/evidence-and-coverage.md",
@@ -146,6 +171,11 @@
       "path": "validation/unit-tests.txt",
       "bytes": 401,
       "sha256": "7c512bca51debe78db470d32f7e4b8027c3bc14958bb16f5ce3f332bea2f3b80"
+    },
+    {
+      "path": "validation/walkthrough.md",
+      "bytes": 669,
+      "sha256": "96dd466209c9b3be5e4ae8c126a9287d6c4c12be47176ff563d6662e44e1a01c"
     },
     {
       "path": "VALIDATION.md",

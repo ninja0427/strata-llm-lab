@@ -17,6 +17,10 @@ The main historical workstation used Windows, an Intel Core i9-13900K, an NVIDIA
 | [Data](evidence/) | Selected historical measurements and original synthetic inputs |
 | [Small upstream fix](patches/README.md) | A separately tested home-folder error-handling patch |
 
+## Try it and report what happened
+
+Start with the [CPU-only walkthrough](docs/try-it.md). You can check the published tables without installing Strata or a model. Then share a [reproduction result](https://github.com/ninja0427/strata-llm-lab/issues/new?template=reproduction-report.md) or a [real use case](https://github.com/ninja0427/strata-llm-lab/issues/new?template=usage-report.md). Failed and incomplete attempts are welcome. [Contribution guidance](CONTRIBUTING.md) explains what to include; the [community evidence register](research/community-evidence.md) separates reports from verified outcomes.
+
 ## Findings worth carrying forward
 
 - A memory guard stopped the lower-headroom long-input trial. A larger-headroom follow-up completed its scoped long and short tasks. This supports a local operating decision, not a universal configuration recommendation.
