@@ -2,11 +2,21 @@
 
 ## Research question
 
-Can a large-model local workstation complete useful work while keeping memory use, execution state, and the evidence behind each result understandable?
+Where do failures arise when local AI agents generate, delegate, and save work, and which boundaries let us detect a failure without turning it into apparent success?
 
 The work developed along two tracks: inference measurements using Strata, and a custom CLI that delegates work, carries source material to another agent, records tool operations, and distinguishes successful completion from interruption. An engine result and a custom-client result are identified separately throughout this report.
 
 This report is an English synthesis of archived research. Numerical evidence has been re-extracted from saved records for publication; the model experiments have not been rerun. Source identifiers refer to [the source catalog](../evidence/sources.json). Source hashes identify retained originals; a hash alone does not make a private original independently reproducible. [Additional historical observations](reported-observations.md) retain the reported timing distributions, Phase 0 failures, and experiment-specific settings where the complete raw logs are not public.
+
+## Central results: locating failure and preserving provenance
+
+The [reliability case studies](reliability-case-studies.md) present the main investigations in detail:
+
+- **Failure localization:** a malformed JSON ending was reproduced and compared from recorded native token IDs through detokenization, parsing, service output, API delivery, and saved assembly. The closing brace was already missing in the native sequence; the observed downstream content hashes matched. This localizes the observed deficiency, but does not explain the model's end-token choice. The selected fields are published in [failure-localization.json](../evidence/failure-localization.json). [S21, S22]
+- **Source-only delegation:** the accepted printed-image case records a child receiving the original question and image without the parent's generated answer, goal, tool results, or audit-only expected answer. Saved communication and separate content grading support this scoped input-boundary result. They do not establish statistically independent errors or a measured advantage over answer-sharing. [S08, S13, S24]
+- **Attributed fallback:** deliberately interrupting the parent's structured answer exercised a branch that kept the parent's result unverified while exposing eligible child measurements with an explicit child-origin and unverified-comparison label. The saved report also checked persistence and reopening. This was a custom-client experiment, not a Strata engine patch or a general accuracy improvement. [S23]
+
+The memory, timing and document studies below provide the operating conditions and additional findings. They remain part of the research collection, including rejected changes and unfinished work.
 
 ## Memory headroom
 

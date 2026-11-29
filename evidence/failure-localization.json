@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "evidence_level": "Selected fields from a saved review; no new model execution",
+  "study_date": "2026-10-31",
+  "source_ids": [
+    "S21",
+    "S22"
+  ],
+  "requests": [
+    {
+      "request_id": "a-json-20261031-01",
+      "input_group": "old",
+      "input_ids_sha256": "a3161e10ce90a55869a8695b47a98d94301f195ab2fba9bb711ef817d6416f7f",
+      "output_ids_sha256": "9f599414ce6ba081e7eaa93bb77b7a1bbce80d59a1029fcc9eb69acf8339e5f1",
+      "generated_tokens": 360,
+      "final_token_id": 248046,
+      "final_token_text": "<|im_end|>",
+      "tail_token_ids": [
+        202890,
+        97337,
+        36298,
+        1710,
+        29958,
+        248046
+      ],
+      "json_valid": false,
+      "content_sha256_by_stage": {
+        "native_vocabulary_decoded": "bcde6b8c865b2197312370187f7d7f7040e7f309e2c9b51473648afba128966d",
+        "detokenizer_output": "bcde6b8c865b2197312370187f7d7f7040e7f309e2c9b51473648afba128966d",
+        "parser_input": "bcde6b8c865b2197312370187f7d7f7040e7f309e2c9b51473648afba128966d",
+        "parser_output": "bcde6b8c865b2197312370187f7d7f7040e7f309e2c9b51473648afba128966d",
+        "service_output": "bcde6b8c865b2197312370187f7d7f7040e7f309e2c9b51473648afba128966d",
+        "openai_content": "bcde6b8c865b2197312370187f7d7f7040e7f309e2c9b51473648afba128966d",
+        "received_sse_content": "bcde6b8c865b2197312370187f7d7f7040e7f309e2c9b51473648afba128966d",
+        "assembled_content": "bcde6b8c865b2197312370187f7d7f7040e7f309e2c9b51473648afba128966d"
+      },
+      "sse_sha256": {
+        "send_sha256": "642be9d5865ab1ec1abdc962afe07e3e4a3ef9d8197a28f0de1dd4ae274fc67f",
+        "receive_sha256": "642be9d5865ab1ec1abdc962afe07e3e4a3ef9d8197a28f0de1dd4ae274fc67f",
+        "saved_event_sha256": "642be9d5865ab1ec1abdc962afe07e3e4a3ef9d8197a28f0de1dd4ae274fc67f",
+        "saved_file_sha256": "642be9d5865ab1ec1abdc962afe07e3e4a3ef9d8197a28f0de1dd4ae274fc67f"
+      },
+      "sse_done_count": 1,
+      "api_finish": "stop",
+      "native_finish": "stop",
+      "raw_native_pipe_bytes_captured": false,
+      "logits_captured": false
+    },
+    {
+      "request_id": "a-json-20261031-02",
+      "input_group": "old",
+      "input_ids_sha256": "a3161e10ce90a55869a8695b47a98d94301f195ab2fba9bb711ef817d6416f7f",
+      "output_ids_sha256": "c126fcfc24fc94ca026bf4265ed4b0df57ee8f9f276083c7411bfe17a7b974df",
+      "generated_tokens": 284,
+      "final_token_id": 248046,
+      "final_token_text": "<|im_end|>",
+      "tail_token_ids": [
+        97337,
+        36298,
+        1710,
+        29958,
+        92,
+        248046
+      ],
+      "json_valid": true,
+      "content_sha256_by_stage": {
+        "native_vocabulary_decoded": "3f21d35b5570aaca9a3aead1a0e5add304b570dd2bc3542357e72ee33f15e695",
+        "detokenizer_output": "3f21d35b5570aaca9a3aead1a0e5add304b570dd2bc3542357e72ee33f15e695",
+        "parser_input": "3f21d35b5570aaca9a3aead1a0e5add304b570dd2bc3542357e72ee33f15e695",
+        "parser_output": "3f21d35b5570aaca9a3aead1a0e5add304b570dd2bc3542357e72ee33f15e695",
+        "service_output": "3f21d35b5570aaca9a3aead1a0e5add304b570dd2bc3542357e72ee33f15e695",
+        "openai_content": "3f21d35b5570aaca9a3aead1a0e5add304b570dd2bc3542357e72ee33f15e695",
+        "received_sse_content": "3f21d35b5570aaca9a3aead1a0e5add304b570dd2bc3542357e72ee33f15e695",
+        "assembled_content": "3f21d35b5570aaca9a3aead1a0e5add304b570dd2bc3542357e72ee33f15e695"
+      },
+      "sse_sha256": {
+        "send_sha256": "d6c54a12795fb5b98749ed2eba759d5d0fad4fa0c6023a832798c8f9b7cf8271",
+        "receive_sha256": "d6c54a12795fb5b98749ed2eba759d5d0fad4fa0c6023a832798c8f9b7cf8271",
+        "saved_event_sha256": "d6c54a12795fb5b98749ed2eba759d5d0fad4fa0c6023a832798c8f9b7cf8271",
+        "saved_file_sha256": "d6c54a12795fb5b98749ed2eba759d5d0fad4fa0c6023a832798c8f9b7cf8271"
+      },
+      "sse_done_count": 1,
+      "api_finish": "stop",
+      "native_finish": "stop",
+      "raw_native_pipe_bytes_captured": false,
+      "logits_captured": false
+    },
+    {
+      "request_id": "a-json-20261031-03",
+      "input_group": "039",
+      "input_ids_sha256": "b8257c00ef9d5d738c763e8150e4d06d33347734b4f6cd0e733d8524552a9178",
+      "output_ids_sha256": "c6b9017a5d9d8905a14f590b74c4b91f44f3a61fd9c2a5f06ae856e1b39dc3cf",
+      "generated_tokens": 257,
+      "final_token_id": 248046,
+      "final_token_text": "<|im_end|>",
+      "tail_token_ids": [
+        97337,
+        36298,
+        1710,
+        29958,
+        92,
+        248046
+      ],
+      "json_valid": true,
+      "content_sha256_by_stage": {
+        "native_vocabulary_decoded": "59ef9f6657636fa3d147b0378be0d5a5be546044e1d315246c430490a6e0b1e3",
+        "detokenizer_output": "59ef9f6657636fa3d147b0378be0d5a5be546044e1d315246c430490a6e0b1e3",
+        "parser_input": "59ef9f6657636fa3d147b0378be0d5a5be546044e1d315246c430490a6e0b1e3",
+        "parser_output": "59ef9f6657636fa3d147b0378be0d5a5be546044e1d315246c430490a6e0b1e3",
+        "service_output": "59ef9f6657636fa3d147b0378be0d5a5be546044e1d315246c430490a6e0b1e3",
+        "openai_content": "59ef9f6657636fa3d147b0378be0d5a5be546044e1d315246c430490a6e0b1e3",
+        "received_sse_content": "59ef9f6657636fa3d147b0378be0d5a5be546044e1d315246c430490a6e0b1e3",
+        "assembled_content": "59ef9f6657636fa3d147b0378be0d5a5be546044e1d315246c430490a6e0b1e3"
+      },
+      "sse_sha256": {
+        "send_sha256": "74b51121af592e73d9bf1b9b5db83f0eb94fc1be25a4047b3ace802d4f8ab392",
+        "receive_sha256": "74b51121af592e73d9bf1b9b5db83f0eb94fc1be25a4047b3ace802d4f8ab392",
+        "saved_event_sha256": "74b51121af592e73d9bf1b9b5db83f0eb94fc1be25a4047b3ace802d4f8ab392",
+        "saved_file_sha256": "74b51121af592e73d9bf1b9b5db83f0eb94fc1be25a4047b3ace802d4f8ab392"
+      },
+      "sse_done_count": 1,
+      "api_finish": "stop",
+      "native_finish": "stop",
+      "raw_native_pipe_bytes_captured": false,
+      "logits_captured": false
+    },
+    {
+      "request_id": "a-json-20261031-04",
+      "input_group": "039",
+      "input_ids_sha256": "b8257c00ef9d5d738c763e8150e4d06d33347734b4f6cd0e733d8524552a9178",
+      "output_ids_sha256": "0516a41340b9cd0a637e1e2b4b3ec6c7397a04ce61ecf5926f4a1f990b13199a",
+      "generated_tokens": 286,
+      "final_token_id": 248046,
+      "final_token_text": "<|im_end|>",
+      "tail_token_ids": [
+        97337,
+        36298,
+        1710,
+        29958,
+        92,
+        248046
+      ],
+      "json_valid": true,
+      "content_sha256_by_stage": {
+        "native_vocabulary_decoded": "f5ece70238de3e498abb24f1071572ac676d0819aaa70511476d9d178907ccc3",
+        "detokenizer_output": "f5ece70238de3e498abb24f1071572ac676d0819aaa70511476d9d178907ccc3",
+        "parser_input": "f5ece70238de3e498abb24f1071572ac676d0819aaa70511476d9d178907ccc3",
+        "parser_output": "f5ece70238de3e498abb24f1071572ac676d0819aaa70511476d9d178907ccc3",
+        "service_output": "f5ece70238de3e498abb24f1071572ac676d0819aaa70511476d9d178907ccc3",
+        "openai_content": "f5ece70238de3e498abb24f1071572ac676d0819aaa70511476d9d178907ccc3",
+        "received_sse_content": "f5ece70238de3e498abb24f1071572ac676d0819aaa70511476d9d178907ccc3",
+        "assembled_content": "f5ece70238de3e498abb24f1071572ac676d0819aaa70511476d9d178907ccc3"
+      },
+      "sse_sha256": {
+        "send_sha256": "d547b77ef43704c5d0a95779d27e7f83ebdf8743ba5b4c98625711142febb1b1",
+        "receive_sha256": "d547b77ef43704c5d0a95779d27e7f83ebdf8743ba5b4c98625711142febb1b1",
+        "saved_event_sha256": "d547b77ef43704c5d0a95779d27e7f83ebdf8743ba5b4c98625711142febb1b1",
+        "saved_file_sha256": "d547b77ef43704c5d0a95779d27e7f83ebdf8743ba5b4c98625711142febb1b1"
+      },
+      "sse_done_count": 1,
+      "api_finish": "stop",
+      "native_finish": "stop",
+      "raw_native_pipe_bytes_captured": false,
+      "logits_captured": false
+    }
+  ],
+  "limits": [
+    "Original request bodies, images and full payloads are not redistributed.",
+    "Hash equality is checkable within this selection, but original payload hashes cannot be independently recomputed from it.",
+    "The observation localizes the missing content; it does not identify why the model selected its end token.",
+    "The instrumentation is historical custom instrumentation, not a standard feature of the current Strata release."
+  ]
+}

@@ -1,5 +1,13 @@
 # Publication validation
 
+## Reliability case-study update
+
+The README and main report now foreground failure localization, source-only child input and attributed fallback. The earlier memory, timing and document findings remain available. New source entries S21-S24 identify the retained diagnostic and workflow records; `failure-localization.json` exports an allowlist of saved stage-review fields without source bodies or operational identities.
+
+`python tools/check_failure_evidence.py` was run on Windows with Python 3.10.11. It checked the selected content/transport hash relationships and displayed the recorded JSON validity and finish status. Isolated negative checks removed a transport boundary and changed a content hash; both were rejected. These checks did not recompute withheld payload hashes, rerun the historical model or test a current Strata release. Existing table checks and unit tests also passed.
+
+A separate read-only reviewer compared the selected fields with the retained source, checked the source hashes and narrative limits, and confirmed preservation of the earlier research. A missing-transport-boundary check was added following that review. This is publication preparation review, not independent reproduction of the original model experiments or upstream acceptance.
+
 ## Checks run for this release
 
 Environment: Windows, Python 3.10.11. No GPU, model, remote API, or live service was started for these checks.

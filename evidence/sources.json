@@ -158,5 +158,37 @@
     "original_sha256": "22f0b5cf9f603a2b79fe66411d729633bcdbc4cc050aebaea273263a5e910633",
     "original_bytes": 1818,
     "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S21",
+    "title": "Layer-by-layer malformed JSON diagnosis",
+    "study_date": "2026-10-31",
+    "original_sha256": "649beec0a8f1d1571d203a49ea686884d1082159ca93ada76ed99bd41014ed56",
+    "original_bytes": 10106,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S22",
+    "title": "Saved independent stage-by-stage diagnostic review",
+    "study_date": "2026-10-31",
+    "original_sha256": "0a122a07116dfe493c21f15c3ee2e74a8e2530e9a89138fe8d8b410871568612",
+    "original_bytes": 40040,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S23",
+    "title": "Deliberate parent interruption and attributed child-reference branch",
+    "study_date": "2026-10-30",
+    "original_sha256": "6f2ac684a9832cc546492c5e6de6fe77995d37c8d92fc06adc7fe7a98014c5eb",
+    "original_bytes": 13594,
+    "access": "Private original; selected fields or English synthesis published here"
+  },
+  {
+    "id": "S24",
+    "title": "Saved review of source-only child input and printed-image reading",
+    "study_date": "2026-11-04",
+    "original_sha256": "c0bd686e82f203ea8a4233fe6c242c4ac521d309640f8c912da61aed5d4bc145",
+    "original_bytes": 8654,
+    "access": "Private original; selected fields or English synthesis published here"
   }
 ]

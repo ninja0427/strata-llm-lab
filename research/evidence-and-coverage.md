@@ -13,6 +13,8 @@
 
 | Research family | Public treatment |
 |---|---|
+| Layer-by-layer failure localization | Selected native token endings and content/transport hashes; generation root cause unresolved |
+| Source-only child input and attributed fallback | Detailed case studies; historical communication/grading reports; causal benefit comparison still planned |
 | Headroom 12/19 and production-setting review | Aborted and completed trials; request inputs; scope limits |
 | PDF baseline, C/D, final narration experiment | All compared workflow totals and the non-adoption decision |
 | Native vision conversion and preprocessing | Selected checks and limited functional scope; no model or image redistribution |

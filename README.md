@@ -1,8 +1,20 @@
 # Strata LLM Lab
 
-**A 2026 research collection on making local AI workloads measurable, recoverable, and honest about failure.**
+**Tracing failures across local AI systems: from generated tokens to delegated work and saved results.**
 
-This independent project by [ninja0427](https://github.com/ninja0427) documents research using [Strata](https://github.com/Niko1221/Strata) and a custom local AI CLI. It covers memory headroom, latency variation, PDF workflows, native vision, structured output, parent/child task execution, and the boundary between a completed response and a completed task.
+This independent project by **Tsumugi / [ninja0427](https://github.com/ninja0427)** studies how failures arise, cross component boundaries, and reach the user when local AI agents delegate work. The research uses [Strata](https://github.com/Niko1221/Strata) and a custom local AI CLI.
+
+The main studies trace a malformed answer back through the inference and delivery path, verify that a child receives original source material rather than its parent's answer, and exercise a fallback that preserves the origin and uncertainty of a child's result after the parent fails. Memory, latency, PDF and vision experiments supply the operating context.
+
+## Central studies
+
+| Question | Recorded result | Still unproven |
+|---|---|---|
+| Where did an incomplete answer first appear? | A missing closing brace was already absent in the recorded native token sequence; observed downstream content matched. | Why the model selected its end token; whether the issue occurs in a current release. |
+| Did the child inspect the source, or inherit the parent's answer? | The saved reading run records source-only child input and separately graded parent/child outputs. | A causal accuracy benefit over showing the parent's answer; statistical independence. |
+| What can be returned when the parent fails? | A deliberate interruption exercised a child-reference branch that retained an unverified status and explicit attribution. | General recovery reliability, natural failure rate, or an accuracy/speed improvement. |
+
+Read the [reliability case studies](research/reliability-case-studies.md) for the observation boundaries, evidence, and proposed comparisons. These are scoped engineering investigations, not a claim of a new general theory or a fully validated agent system.
 
 The main historical workstation used Windows, an Intel Core i9-13900K, an NVIDIA RTX 3090 Ti with 24 GB VRAM, and 128 GiB installed RAM. Hardware facts are historical records, not a fresh measurement of the reader's machine. These experiments used the then-installed model packages and engine builds. They are **not a benchmark of today's Strata release**.
 
@@ -10,6 +22,8 @@ The main historical workstation used Windows, an Intel Core i9-13900K, an NVIDIA
 
 | Resource | What it contains |
 |---|---|
+| [Reliability case studies](research/reliability-case-studies.md) | Failure localization, source-only delegation, and attributed fallback |
+| [Selected stage evidence](evidence/failure-localization.json) | Token endings and recorded content/transport hashes; no private payloads |
 | [2026 research report](research/2026-report.md) | Findings, unsuccessful approaches, and unfinished work |
 | [Measurement tables](research/measurement-tables.md) | Tables calculated from the published historical evidence |
 | [Measurement protocol](research/measurement-protocol.md) | Clock boundaries, cache state, memory accounting, and stopping conditions |
@@ -23,6 +37,9 @@ Start with the [CPU-only walkthrough](docs/try-it.md). You can check the publish
 
 ## Findings worth carrying forward
 
+- A response can report a normal end and still contain malformed JSON. In the recorded diagnostic, the missing brace was already absent before delivery; downstream equality narrowed the location without establishing the generation root cause.
+- Source-only child input is an observable interface condition. Agreement between agents is not, by itself, proof of independent reasoning or correct reading.
+- When the parent fails, returning an attributed child reference is different from declaring the parent successful. The deliberate-interruption case preserves that distinction through storage and reopening.
 - A memory guard stopped the lower-headroom long-input trial. A larger-headroom follow-up completed its scoped long and short tasks. This supports a local operating decision, not a universal configuration recommendation.
 - Shortening intermediate narration did not improve the final PDF workflow and was not adopted. The slower result is retained.
 - Preserving converted vision values, returning valid JSON, reading a particular image correctly, and completing the parent/child workflow are separate acceptance questions.
@@ -36,6 +53,7 @@ Python 3.10+ and the standard library are sufficient. These commands read saved 
 
 ```sh
 python tools/summarize.py --check
+python tools/check_failure_evidence.py
 python -m unittest discover -s tests -v
 python tools/verify_manifest.py
 ```

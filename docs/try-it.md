@@ -19,11 +19,14 @@ If Python is named `python3` on your system, use that name for the Python comman
 
 ```sh
 python tools/summarize.py --check
+python tools/check_failure_evidence.py
 python -m unittest discover -s tests -v
 python tools/verify_manifest.py
 ```
 
 The summary check should print `PASS: tables match archived evidence and rate arithmetic`. The tests should end with `OK`, and the manifest check should report that the listed files match. A mismatch is useful evidence: keep the error and the tested commit rather than editing the tables until the check passes.
+
+The failure-evidence check displays the recorded JSON validity and completion status, then checks the selected hash relationships. It does not recompute hashes of withheld original payloads or reproduce the model failure. Read the [reliability case studies](../research/reliability-case-studies.md) alongside this output.
 
 Read [measurement tables](../research/measurement-tables.md) alongside the [measurement protocol](../research/measurement-protocol.md). Choose one result and check whether its timer, cache state, success condition, and limits are clear enough to interpret. An unclear explanation is worth reporting even when every command passes.
 
