@@ -1,5 +1,15 @@
 # Publication validation
 
+## Expanded archive revision
+
+The expanded register restores the original finding set and adds archive-derived context. It keeps historical results, reports, CPU fixtures, static inspection and unrun designs separate. The earlier studies and executable examples remain intact.
+
+For this revision, `python tools/summarize.py --check`, `python tools/check_failure_evidence.py`, and `python -m unittest discover -s tests -v` passed; the unit suite ran four tests. A private preparation check matched the original finding IDs to public rows, recalculated retained-source hashes and sizes, checked selected A2/A3 arithmetic, and verified that the original source inventory metadata had not changed. Secret-pattern, English-narrative, syntax and relative-link scans also passed on the candidate.
+
+The broader source review used five perspectives: coverage, failures/corrections, evidence, publication mapping and independent challenge. Safe archive members received byte/structure dispositions, and previously unseen Markdown was read directly or compared in full with an already-read representative. Selected native/transport records were reconstructed separately. This is not a claim that all raw code, logs, binary content or image frames were semantically read five times. The known sensitive bundle and private databases remained excluded. No historical inference experiment was rerun.
+
+Separate read-only reviewers accepted the expanded public candidate after corrections to group denominators, duplicate-record wording, test-file changes, handled errors and vision-request counts. They checked the prose against retained evidence and preserved the earlier results. This acceptance covers publication content; GitHub delivery and upstream acceptance are separate checks.
+
 ## Reliability case-study update
 
 The README and main report now foreground failure localization, source-only child input and attributed fallback. The earlier memory, timing and document findings remain available. New source entries S21-S24 identify the retained diagnostic and workflow records; `failure-localization.json` exports an allowlist of saved stage-review fields without source bodies or operational identities.

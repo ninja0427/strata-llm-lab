@@ -24,6 +24,8 @@ It is a concrete localization result for the captured requests. It does **not** 
 
 The public export contains selected review fields, not the original request bodies, source image, vocabulary package or complete layer payloads. Readers can inspect the recorded relationships, but cannot independently recompute the original content hashes from this selection.
 
+The [expanded formatting study](formatting-and-reproducibility.md) restores the child/parent line-break observation, A2's contradictory same-request outcomes and corrected A3 denominators. A separate reviewer reconstructed the retained layer data during the expanded publication review; this was a check of saved evidence, not a rerun of inference.
+
 ```sh
 python tools/check_failure_evidence.py
 ```
@@ -58,7 +60,7 @@ If a parent fails after a child returns, retrying or silently repairing the pare
 
 The historical route-B test changed only the final parent's stop condition to interrupt its structured answer. The other request bodies and original source binding were retained. The report records a malformed parent answer, an eligible completed child, and the `parent_invalid_child_reference` branch. The parent remained unverified; eligible child measurements were displayed with a label meaning **child-origin; comparison with parent unverified**. [S23]
 
-The saved report compared the displayed text with stored history and a fresh reopening, while retaining the original parent/child responses. Retrospective content grading did not rewrite the application's unverified status. The test establishes that this branch ran under the recorded conditions; it does not measure the natural frequency of malformed output or a general recovery benefit.
+The saved report compared the displayed text with stored history and a new CLI invocation within the same OS process, while retaining the original parent/child responses. The eligible child reference covered numeric fields q3/q4. A `length` cutoff was outside this branch's eligibility and was not used. Retrospective content grading did not rewrite the application's unverified status. The test establishes that this branch ran under the recorded conditions; it does not measure the natural frequency of malformed output, cross-process recovery or a general recovery benefit.
 
 ### Next comparison, not a completed result
 

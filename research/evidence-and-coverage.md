@@ -9,6 +9,8 @@
 
 [sources.json](../evidence/sources.json) identifies the retained originals by hash and gives an English title. Public JSON exports intentionally have different bytes from the originals because free-form operational content is omitted. Original hashes support provenance and later comparison; they are not proof of public reproducibility.
 
+The expanded revision adds [a finding register](expanded-findings.md), [source metadata](../evidence/expanded-sources.json) and [selected diagnostic values](../evidence/expanded-diagnostics.json). Its identifiers track observations and corrections, not independent trials. Source groups contain both original records and contemporary reviews; a reported claim remains reported when the original measurement is unavailable.
+
 ## Coverage map
 
 | Research family | Public treatment |
@@ -22,17 +24,24 @@
 | Qwen timing and overclocking plan | Diagnostic findings; incomplete raw-log availability; no OC benefit claim |
 | Phase 0 document CLI | Source grounding, invalid documents, fixture-limited grading |
 | Route B and T01 | Completion handling, isolated promotion/rollback and request-state distinctions |
-| A/A2/A3 diagnostics | Malformed JSON history and complete published cold/warm pair outcomes |
+| A/A2/A3 diagnostics | Layer reconstruction, child/parent formatting, A2 counterexample, A3 pair/group outcomes and corrected pooled denominators |
 | C/C2–C6 reading | Failed controller/guard attempts, final limited acceptance, remaining modalities |
 | API adapter and Stage 1 | Failed/successful limited adapter checks; local integration still unfinished |
 | Evidence preservation and monitor work | Identity, source binding, archive restoration, and their limits |
+| Peripheral voice and display prototypes | Historical reports and static checks, kept separate from inference-quality claims |
 | Episodic execution | [Separate architecture collection](https://github.com/ninja0427/Episodic-Agent-Architecture) |
 
 [bundle-coverage.json](../evidence/bundle-coverage.json) lists the inventoried artifact groups, including receipts, preparation revisions, duplicate exports, and failed attempts. An inventory entry does not mean every nested payload was audited or republished. The English synthesis relies on the named primary and consolidated records. It must not be read as a claim that every historical source file is public.
 
 ## Material not distributed
 
-Credentials, workspace/account identifiers, private conversations, operational approval messages, live configuration, absolute personal paths, process identities, raw session databases, and mixed compressed archives are excluded. A known credential-bearing bundle was not opened for this publication. Third-party image collections and model weights are not relicensed or copied. Peripheral display/branding work and unrelated business discussions are outside these research results.
+Credentials, workspace/account identifiers, private conversations, operational approval messages, live configuration, absolute personal paths, process identities, raw session databases, and mixed compressed archives are excluded. A known credential-bearing bundle was not opened for this publication. Third-party image collections and model weights are not relicensed or copied. Display/voice observations are synthesized without private assets; branding and unrelated business discussions remain excluded.
+
+## Expanded review method
+
+The review used five passes: inventory/coverage, failures and corrections, evidence correspondence, public coverage mapping, and independent challenge. Documents were read directly or linked to byte-identical or line-compared representatives. Safe archive members were streamed for hashes and structure; previously unseen research text was then reviewed. Selected A/A2/A3 and B/C raw records were independently reconstructed, and Stage 1 and performance values were checked against retained records.
+
+Every file received a disposition, but this does not mean every binary, every video frame, every code path or every private log was semantically audited. Structure parsing is not full text review, and duplicate files are not new measurements. Operational snapshots were reviewed for research relevance without republishing their instructions. Sensitive members and private databases were excluded. The completed publication revision does not claim five verbatim readings of every byte or acceptance of the unfinished historical system.
 
 Duplicate preservation exports are not counted as new experiments. Internal review counts are not added to product-test counts. A completed packaging or restoration check is not a completed model experiment. Content unavailable on this PC is identified as unavailable rather than reconstructed.
 

@@ -10,6 +10,10 @@ This report is an English synthesis of archived research. Numerical evidence has
 
 ## Central results: locating failure and preserving provenance
 
+Bracketed IDs such as [S21] in this report refer to the source catalog. The expanded register uses a separate namespace for finding IDs.
+
+The [expanded register](expanded-findings.md) restores omitted observations across the archive, including the [child's spontaneous multiline JSON and same-input counterexample](formatting-and-reproducibility.md), and [completed transport with an incorrect answer](integration-case-studies.md). It retains original failures, corrected classifications, CPU-only work and unrun plans as separate evidence.
+
 The [reliability case studies](reliability-case-studies.md) present the main investigations in detail:
 
 - **Failure localization:** a malformed JSON ending was reproduced and compared from recorded native token IDs through detokenization, parsing, service output, API delivery, and saved assembly. The closing brace was already missing in the native sequence; the observed downstream content hashes matched. This localizes the observed deficiency, but does not explain the model's end-token choice. The selected fields are published in [failure-localization.json](../evidence/failure-localization.json). [S21, S22]
@@ -84,7 +88,7 @@ An earlier parent response contained incomplete JSON. The investigation preserve
 
 In the recorded A3 pairs, valid JSON did not imply byte-identical content across a cold/warm pair. The original malformed ending did not recur in that particular sample. This is neither a proven fix nor a proven cause. The [pair table](measurement-tables.md#structured-output) retains both matching and nonmatching pairs.
 
-The ordering was cold then warm. Cache and order effects were therefore not separated. Temperature zero and a fixed seed were not treated as guarantees of identical output. Syntax validity was also kept separate from correct reading of the source image. A native token count, an API usage field, and a parsed document each answer different questions.
+The ordering was cold then warm. Cache and order effects were therefore not separated. Here, cold means zero observed prefix reuse, not cold state for every system cache. Temperature zero and a fixed seed were not treated as guarantees of identical output. Syntax validity was also kept separate from correct reading of the source image. A native token count, an API usage field, and a parsed document each answer different questions. The [expanded comparison](formatting-and-reproducibility.md#correcting-the-denominator) corrects an older six-response cold classification and shows the separate A2/A3 group denominators.
 
 ## Stream completion and controlled changes
 
@@ -104,7 +108,9 @@ The local integration sequence included preflight holds, repeated preparation re
 
 Monitoring and guard work also distinguished a process ID from a process identity, a reused ID from a surviving owned process, and resource release from a merely written success flag. Packaging and restoring an evidence archive verified preservation; it did not complete the feature being studied.
 
-Still unfinished in the reviewed records: general multimodel acceptance, arbitrary GUI/TUI inputs, handwriting, audio/video, long-term reliability, and a controlled measurement of the episodic architecture's cost or quality benefit. The peripheral USB status-display and visual-branding work is outside the inference research results, and no performance claim is imported from it.
+Still unfinished in the reviewed records: general multimodel acceptance, arbitrary GUI/TUI inputs, handwriting, audio/video, long-term reliability, and a controlled measurement of the episodic architecture's cost or quality benefit. Peripheral voice and USB-display findings are retained as [separate technical notes in the register](expanded-findings.md#performance-earlier-venice-work-and-peripheral-prototypes); no inference-accuracy claim is imported from them. Private branding assets are not distributed.
+
+The project also drafted a separate evaluation for Japanese handwriting and mixed printed pages: independent human transcripts, source-level development/unseen splits, character error rate, exact number/unit/sign checks, and separate counts for false confirmation and appropriate abstention. The reviewed records do not show this evaluation being run. Crops from the same original page were to stay in the same split.
 
 ## Small reproducible improvement
 

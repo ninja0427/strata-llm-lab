@@ -1,6 +1,6 @@
 # Strata LLM Lab
 
-> **Research update in progress.** We are reviewing the archived research and expanding these reports to include omitted observations, counterexamples, and limitations. The current publication covers selected evidence; the coverage map will be revised after this review.
+> **Expanded research revision.** The [research register](research/expanded-findings.md) now includes omitted observations, counterexamples and corrections, with evidence levels and limits. Start with [child/parent formatting](research/formatting-and-reproducibility.md) and [integration failures](research/integration-case-studies.md).
 
 **Tracing failures across local AI systems: from generated tokens to delegated work and saved results.**
 
@@ -24,6 +24,9 @@ The main historical workstation used Windows, an Intel Core i9-13900K, an NVIDIA
 
 | Resource | What it contains |
 |---|---|
+| [Expanded research register](research/expanded-findings.md) | Generation, delegation, monitoring, recovery, performance and peripheral findings |
+| [Child/parent formatting](research/formatting-and-reproducibility.md) | Spontaneous child line breaks, the same-input counterexample and corrected cache denominators |
+| [Integration cases](research/integration-case-studies.md) | Complete transport with a wrong answer, setup failures and cumulative API accounting |
 | [Reliability case studies](research/reliability-case-studies.md) | Failure localization, source-only delegation, and attributed fallback |
 | [Selected stage evidence](evidence/failure-localization.json) | Token endings and recorded content/transport hashes; no private payloads |
 | [2026 research report](research/2026-report.md) | Findings, unsuccessful approaches, and unfinished work |
@@ -40,6 +43,7 @@ Start with the [CPU-only walkthrough](docs/try-it.md). You can check the publish
 ## Findings worth carrying forward
 
 - A response can report a normal end and still contain malformed JSON. In the recorded diagnostic, the missing brace was already absent before delivery; downstream equality narrowed the location without establishing the generation root cause.
+- A child used line breaks without an explicit instruction while a parent failure used one line. A same-request formatting counterexample prevents treating indentation or the child role as a demonstrated fix.
 - Source-only child input is an observable interface condition. Agreement between agents is not, by itself, proof of independent reasoning or correct reading.
 - When the parent fails, returning an attributed child reference is different from declaring the parent successful. The deliberate-interruption case preserves that distinction through storage and reopening.
 - A memory guard stopped the lower-headroom long-input trial. A larger-headroom follow-up completed its scoped long and short tasks. This supports a local operating decision, not a universal configuration recommendation.

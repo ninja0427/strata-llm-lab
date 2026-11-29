@@ -1,0 +1,525 @@
+{
+  "scope": "Selected retained sources for the expanded register; source groups are provenance, not independent experiment counts.",
+  "sources": [
+    {
+      "id": "X001",
+      "group": "generation",
+      "title": "Parent and child formatting and vocabulary inspection",
+      "original_sha256": "94966856cbb9f8f96a614854e7aaad92f8cbd050a75de07b69ba53a022777b0c",
+      "original_bytes": 9376,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X002",
+      "group": "generation",
+      "title": "A layer reconstruction review",
+      "original_sha256": "bbb1081ba11d2f581da74b39b2af9a18891950b96628151588935023f58939ae",
+      "original_bytes": 6754,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X003",
+      "group": "generation",
+      "title": "A2 selected run records",
+      "original_sha256": "476a78b394d377db48b2c67188bbcc44943255622e2fbe20fecd26112cab22fd",
+      "original_bytes": 53772,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X004",
+      "group": "generation",
+      "title": "A2 shutdown analysis",
+      "original_sha256": "fd6f42f3cc41c7a584c3890c1c51099c7d3ed99f8abe7e2b83c677c8a133a200",
+      "original_bytes": 4426,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X005",
+      "group": "generation",
+      "title": "A3 paired requests",
+      "original_sha256": "e0dfaa047b695b2739d3a86acedf380d3f89d6c77f6ea8f79757b5905fc94204",
+      "original_bytes": 39775,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X006",
+      "group": "generation",
+      "title": "A replay fixture selection",
+      "original_sha256": "caea9c0c15fda3c56819fa7204bfaff2694c23a778d4bc8b14f4432fd7390af4",
+      "original_bytes": 7334,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X007",
+      "group": "generation",
+      "title": "A2 diagnostic hypotheses",
+      "original_sha256": "ddb2a231bb462de1c541c9e7d224bfeb2bde78db5f1cfa89da2b1001ee04ead0",
+      "original_bytes": 10645,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X008",
+      "group": "workflow",
+      "title": "Reading workflow development and correction log",
+      "original_sha256": "02d26c0427cec51a47653871203e51e9fe78c84ce495001a93a5229aa705bdec",
+      "original_bytes": 74236,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X009",
+      "group": "workflow",
+      "title": "Deliberate parent interruption plan",
+      "original_sha256": "449a24cd372cf43b315678dcbc88ee9cd0bffcecf91ffc5029e45c83b21b0b0e",
+      "original_bytes": 4914,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X010",
+      "group": "workflow",
+      "title": "Early B freshness and reopen failure",
+      "original_sha256": "1a4d2f21564d930bda292a99ee72648227d0cdf23c5135ba902a1b121dc7157a",
+      "original_bytes": 11666,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X011",
+      "group": "workflow",
+      "title": "B authorization comparison repair",
+      "original_sha256": "3a7cd8aca090d33725361845d5b42d37662780230b4a22a9853318f518cdde78",
+      "original_bytes": 9031,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X012",
+      "group": "workflow",
+      "title": "B initial-load lifecycle review",
+      "original_sha256": "2a1684ddd261dcaacf2e69b19f0c2eb232dd1cc6636e96eaec51f16eae04eeff",
+      "original_bytes": 4556,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X013",
+      "group": "workflow",
+      "title": "Production-entry deliberate interruption review",
+      "original_sha256": "7312fa6cf5b1364eb36146b0930fd30c1797ac5077693b2c5f8dd6edaa99e0ef",
+      "original_bytes": 2669,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X014",
+      "group": "workflow",
+      "title": "C5 pre-send contract rejection",
+      "original_sha256": "90bc8e2dd2fc2fd5794ee56a0539a54518ad848ff9d58bb1bb1827f4ae6872ba",
+      "original_bytes": 15769,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X015",
+      "group": "workflow",
+      "title": "C6 live independent reconstruction",
+      "original_sha256": "c0bd686e82f203ea8a4233fe6c242c4ac521d309640f8c912da61aed5d4bc145",
+      "original_bytes": 8654,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X016",
+      "group": "workflow",
+      "title": "C6 preparation final review",
+      "original_sha256": "86ec07c73bec46a77738acf45c804460215191204985f4fe9ec9ebd1beda7efe",
+      "original_bytes": 2465,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X017",
+      "group": "workflow",
+      "title": "C6 single printed-image run",
+      "original_sha256": "44c61f3ec91356a8ffc641a18b3733d06ce5415c7c6992d7d88d33c5bd6c6cd7",
+      "original_bytes": 16685,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X018",
+      "group": "stage1",
+      "title": "Stage 1 first live case summary",
+      "original_sha256": "51c0a9222ce9da67b9edeee9b7b15f03be0c2e774d2666178989daea27188919",
+      "original_bytes": 5864,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X019",
+      "group": "stage1",
+      "title": "Stage 1 safe live exchange selection",
+      "original_sha256": "35c95bc14b2a569b94d3ad21407df17b7b2136f484d63dc0b5aab5c050905c7e",
+      "original_bytes": 8428,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X020",
+      "group": "stage1",
+      "title": "Stage 1 retained ledger and release review",
+      "original_sha256": "b28cae55d477f8bb60bfbd2b1c7f260235eeea89f3ced7323558222455ce793c",
+      "original_bytes": 18153,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X021",
+      "group": "stage1",
+      "title": "Shared input hold report",
+      "original_sha256": "a4129802ea5c74a0a3c51471b34485f2193c791ad10080cbbc58700de14b50da",
+      "original_bytes": 4541,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X022",
+      "group": "stage1",
+      "title": "Controller setup failure cause review",
+      "original_sha256": "38cb5deaef68da8d80721f754ae1293c88a7320da7fb751262b7916c7aac8df8",
+      "original_bytes": 7479,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X023",
+      "group": "stage1",
+      "title": "Short-lived process diagnostic report",
+      "original_sha256": "b01c5ab2a1703e0f7caad9c2daae063c7ac02ef05ce50d3a02abaee14f7fd256",
+      "original_bytes": 9836,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X024",
+      "group": "stage1",
+      "title": "Blocked capability probe rehearsal",
+      "original_sha256": "8af26718e2fe3bdfa80e98d60aa51d57de78a4ba4a12d6569ed3be80375c14af",
+      "original_bytes": 9882,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X025",
+      "group": "stage1",
+      "title": "Snapshot reader setup failure",
+      "original_sha256": "a51dcf9ee18fd3ebdb9d80a3176d906d391ed314fe752fdaea469ac2be99ab0f",
+      "original_bytes": 10556,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X026",
+      "group": "stage1",
+      "title": "Task-bound input design",
+      "original_sha256": "dbc861e122ebcda51dd78f7066b302288cf0cc03a7af1227b8cc25a875655940",
+      "original_bytes": 14891,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X027",
+      "group": "stage1",
+      "title": "Shared input inventory audit",
+      "original_sha256": "29f4dd8597e549d088606747f9ed0a1fa085cc6a9aeb157f4ca84065f122032f",
+      "original_bytes": 3406,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X028",
+      "group": "adapters",
+      "title": "First remote adapter rejection",
+      "original_sha256": "88c7e4f5d142cd5e66a2a0dcbad834d0f5968149bd4722c3a10612597df6d389",
+      "original_bytes": 5736,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X029",
+      "group": "adapters",
+      "title": "Workspace-bound remote adapter result",
+      "original_sha256": "8d2e691231d9d7c7d51b2aab3427dc35e4dba052deeb38521956fff7c0264b09",
+      "original_bytes": 11471,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X030",
+      "group": "adapters",
+      "title": "Cumulative remote accounting",
+      "original_sha256": "290356e63942cfefa11eecea627512c4fc63ea1282663e8aef8a5fd4941a00f8",
+      "original_bytes": 1292,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X031",
+      "group": "adapters",
+      "title": "Durable CPU broker and transport results",
+      "original_sha256": "b976501fda979c999a2246043fe177b689d59dbabc27b4f914dbbe1194073cd2",
+      "original_bytes": 10649,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X032",
+      "group": "adapters",
+      "title": "Saved-response recovery CPU results",
+      "original_sha256": "2e1745eb93b244f82cfad1d3d1bb68dba61f4a135873766fb517aa9709f9ec83",
+      "original_bytes": 6667,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X033",
+      "group": "adapters",
+      "title": "Saved-schema adapter review",
+      "original_sha256": "2738fc21efd378513e2d0190eadb6caa4ec941a93ae73e4151d8e0199792b13b",
+      "original_bytes": 2934,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X034",
+      "group": "adapters",
+      "title": "Report delivery claim review",
+      "original_sha256": "43aee09855050c54b4cdd82995b7887f4cb67c0d8f70c4da87832c44792ecb5a",
+      "original_bytes": 3333,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X035",
+      "group": "operations",
+      "title": "Controlled RAM reload measurements",
+      "original_sha256": "e70ab767083ee8b48d9eee7d85f932f94c1b6e507131895b6de392947e9720b3",
+      "original_bytes": 50819,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X036",
+      "group": "operations",
+      "title": "Same-process RAM recovery account",
+      "original_sha256": "673f743ae52cdc5d5944f6871c36e9c65c1ecb6c02284b731ad2da52176c7b9a",
+      "original_bytes": 10935,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X037",
+      "group": "operations",
+      "title": "Qwen baseline timing account",
+      "original_sha256": "3a5d662d1b1e7381a53d05448f6211c4fad32aebdb35dcd1484446b1ebb01e66",
+      "original_bytes": 11915,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X038",
+      "group": "operations",
+      "title": "Qwen detailed timing account",
+      "original_sha256": "5d43faadc0f8e70147ca6e754042dd5eff1ad7da5c075909ac158dbebc53b6cf",
+      "original_bytes": 15787,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X039",
+      "group": "operations",
+      "title": "Historical configuration and pagefile observations",
+      "original_sha256": "43b074ed3cd3d5edf844b3f42a3e9b357cd768f37e9dddb6c7a4918d383a86ff",
+      "original_bytes": 28392,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X040",
+      "group": "operations",
+      "title": "Venice cycle ledger and resets",
+      "original_sha256": "f5c00b5934666d3150467c10391155f0935600ccd1d22bf805bea16c7f1bf305",
+      "original_bytes": 13054,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X041",
+      "group": "operations",
+      "title": "Venice parser and persistence reference",
+      "original_sha256": "687baeef13f58612776047a65ab49c98039baee9dd26830f8edbe5fbd865cf78",
+      "original_bytes": 35655,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X042",
+      "group": "operations",
+      "title": "Delegation conversion patch",
+      "original_sha256": "ae38eb32414e6499e75b08617e0e4bb6c8fda4224f436039e6284382b579430f",
+      "original_bytes": 3337,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X043",
+      "group": "operations",
+      "title": "Delegation omission investigation",
+      "original_sha256": "c4ffbf224e0d4443afc29dc558fdaf1cdcc9e686c5bc53a81002743f6e684553",
+      "original_bytes": 5106,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X044",
+      "group": "operations",
+      "title": "Custom CLI resume and architecture account",
+      "original_sha256": "e1dc92c14ff6678dd2c0dd7409a85090d2e00ed97c0f598ee0fe0e989d6eebca",
+      "original_bytes": 28656,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X045",
+      "group": "operations",
+      "title": "Printed-image acceptance attempt timing, overall failed",
+      "original_sha256": "a81831ea0578549b36d0ed5a42ad558413b3a410d4fa40a9f51b6fd5fd7a67d8",
+      "original_bytes": 16971,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X046",
+      "group": "operations",
+      "title": "Historical multimodel plan",
+      "original_sha256": "3a1de658c9c70ba682d33db62f25fc1e48b325a535e7d03787ce257cdf4f68ae",
+      "original_bytes": 31526,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X047",
+      "group": "operations",
+      "title": "Plan timing attribution correction",
+      "original_sha256": "2be8e131d1a0e0e15e17d656d8148e884f47c084d002ba80b00eb82a14fd576f",
+      "original_bytes": 1197,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X048",
+      "group": "operations",
+      "title": "Conditional context-memory calculation",
+      "original_sha256": "ffa775c22cb32d82f23d2d3d6b071a8836be6c706acd3f1d9d7ed2b9621a0201",
+      "original_bytes": 1442,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X049",
+      "group": "peripheral",
+      "title": "Historical voice and persona observations",
+      "original_sha256": "5f661abb49822b925a030c586113b4bd9ed2aa0a940af95e69c68dd53b5667c4",
+      "original_bytes": 10650,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X050",
+      "group": "peripheral",
+      "title": "Bounded local voice worker source",
+      "original_sha256": "7d01b6cc3bf255e20c7d4c3560dbc6896bbdf02dd103995fc357bd5c7f3d664f",
+      "original_bytes": 9177,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X051",
+      "group": "peripheral",
+      "title": "Terminal voice input bindings source",
+      "original_sha256": "2ce81c379ff47702976dc18439b8df1661457bc0986ea901f8290cb5744302e2",
+      "original_bytes": 5469,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X052",
+      "group": "peripheral",
+      "title": "Display prototype overview",
+      "original_sha256": "938d270265c9ae58977ee2685662d9f491cad1154b822f3ed84e9a1687679468",
+      "original_bytes": 5235,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X053",
+      "group": "peripheral",
+      "title": "Display and acknowledgment design",
+      "original_sha256": "425d7126582567e08e94205a0b9c99d346dd92a6afd9beac2b1a11c0a39fe974",
+      "original_bytes": 9116,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X054",
+      "group": "peripheral",
+      "title": "Package and projector capability observation",
+      "original_sha256": "79276f97f4614fcf79f6146d333c064e122056f1453a3a94c56544e866ecbf86",
+      "original_bytes": 94683,
+      "access": "Private retained original; English synthesis and selected safe values are public."
+    },
+    {
+      "id": "X055",
+      "group": "generation",
+      "title": "CPU extraction proposal and boundary",
+      "original_sha256": "86ce97b70baddbb895857b752b4b35fdd44a60f7f7df583a3d94697c5159c080",
+      "original_bytes": 7094,
+      "access": "Private archive member; English synthesis only."
+    },
+    {
+      "id": "X056",
+      "group": "workflow",
+      "title": "Unverified memory candidate from the C6 run",
+      "original_sha256": "832282b566db96f6c3506d2a79930dea5bf216d85e2b0e094c45cb66bc4aa789",
+      "original_bytes": 1180,
+      "access": "Private archive member; English synthesis only."
+    },
+    {
+      "id": "X057",
+      "group": "operations",
+      "title": "Historical model-comparison search scope",
+      "original_sha256": "82307da8e4db1c6dfea2558691a8d03ba9abf90bf27d38595733f3f0e526b432",
+      "original_bytes": 1598,
+      "access": "Private archive member; English synthesis only."
+    },
+    {
+      "id": "X058",
+      "group": "operations",
+      "title": "Historical weight preservation and conversion account",
+      "original_sha256": "2426c7125fb65b5f255aaed9d38d5e235d42a055bbc8b52b45dbf6ddadb79883",
+      "original_bytes": 5673,
+      "access": "Private archive member; English synthesis only."
+    },
+    {
+      "id": "X059",
+      "group": "peripheral",
+      "title": "Early limited native-vision checks",
+      "original_sha256": "e25228d9b9bd79043b8e9f7c9fd39fcc41320c03208b0127adc2bc682da16ba9",
+      "original_bytes": 2513,
+      "access": "Private archive member; English synthesis only."
+    },
+    {
+      "id": "X060",
+      "group": "operations",
+      "title": "Historical model role decision and timing conditions",
+      "original_sha256": "2a6c6cef683f1d062fd4d080d2db55d1c204d5cab251eec36e6361ad6a6a765d",
+      "original_bytes": 5424,
+      "access": "Private archive member; English synthesis only."
+    },
+    {
+      "id": "X061",
+      "group": "stage1",
+      "title": "Historical multimodal and handwriting evaluation plan",
+      "original_sha256": "5a4fc6f7235b4962251e17136899ddbc4ad116cd74e626f09110866eca9d1dc5",
+      "original_bytes": 54587,
+      "access": "Private archive member; English synthesis only."
+    },
+    {
+      "id": "X062",
+      "group": "stage1",
+      "title": "Cleanup identity coverage correction",
+      "original_sha256": "2d89ce80c7796268011a065bb2c62a9b6fbc6cea7c4c035b6d5f66ba96236c6d",
+      "original_bytes": 848,
+      "access": "Private archive member; English synthesis only."
+    },
+    {
+      "id": "X063",
+      "group": "stage1",
+      "title": "Setup installation and incomplete dependency checks",
+      "original_sha256": "91c900bf7264df5f6b6393896a178c16f9f0ca39ff8a32c510db23966eacc0b5",
+      "original_bytes": 6233,
+      "access": "Private archive member; English synthesis only."
+    },
+    {
+      "id": "X064",
+      "group": "stage1",
+      "title": "Installation receipt and process-failure boundaries",
+      "original_sha256": "793c943d05aabca7d97a21be2fb13a677bea7bc0ce9a04ac1c26bb146f0db4d7",
+      "original_bytes": 15947,
+      "access": "Private archive member; English synthesis only."
+    },
+    {
+      "id": "X065",
+      "group": "stage1",
+      "title": "Fixed-case isolation versus general dynamic inputs",
+      "original_sha256": "a00901e3458136c511a496b996658e3b8316bc6405d389245054168783d4b3d9",
+      "original_bytes": 16127,
+      "access": "Private archive member; English synthesis only."
+    }
+  ]
+}

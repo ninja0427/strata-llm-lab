@@ -1,0 +1,65 @@
+{
+  "scope": "Selected historical fields and recalculation; no new inference. Private source bytes are not included.",
+  "source_sha256": {
+    "A2": "476a78b394d377db48b2c67188bbcc44943255622e2fbe20fecd26112cab22fd",
+    "A3": "e0dfaa047b695b2739d3a86acedf380d3f89d6c77f6ea8f79757b5905fc94204"
+  },
+  "definitions": {
+    "B": "Recorded default presence penalty",
+    "P": "Presence penalty set to zero",
+    "F": "Only the example changed to indented multiline JSON",
+    "zero_reuse": "Observed request-prefix reuse counter is zero; not all system caches"
+  },
+  "A2": {
+    "saved_responses": 8,
+    "json_valid": 5,
+    "runtime_pass": false,
+    "formatting_request_bytes_equal": true,
+    "formatting_responses": [
+      {
+        "label": "F1",
+        "lf_characters": 41,
+        "json_valid": true,
+        "reused_prefix_tokens": 0
+      },
+      {
+        "label": "F2",
+        "lf_characters": 0,
+        "json_valid": false,
+        "reused_prefix_tokens": 12327
+      }
+    ]
+  },
+  "A3_groups": {
+    "B": {
+      "pairs": 4,
+      "cold_distinct_outputs": 3,
+      "warm_distinct_outputs": 1,
+      "equal_pairs": 1,
+      "all_json_valid": true
+    },
+    "P": {
+      "pairs": 4,
+      "cold_distinct_outputs": 1,
+      "warm_distinct_outputs": 2,
+      "equal_pairs": 1,
+      "all_json_valid": true
+    }
+  },
+  "selected_six": {
+    "zero_reuse": 5,
+    "positive_reuse": 1,
+    "selection": "A2 P1/P2 and four A3 P zero-reuse responses"
+  },
+  "all_P": {
+    "responses": 10,
+    "matching_content_hash": 7,
+    "matching_zero_reuse": 5,
+    "matching_positive_reuse": 2
+  },
+  "limits": [
+    "Fixed run order confounds reuse with order.",
+    "Response validity and shutdown acceptance are separate.",
+    "Child/parent full system messages differ; the two saved child records contain byte-identical request bodies and assembled answers, which does not establish statistical independence or raw SSE equality."
+  ]
+}
